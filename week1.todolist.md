@@ -30,8 +30,8 @@
 
 **基本工作**：在 PYNQ-Z2 的 ARM Cortex-A9 上，使用 `scikit-learn` 跑通 `CIDDS-001` 網路入侵偵測推論，量測純軟體基準數據。
 
-- [ ] 取得 `CIDDS-001` 資料集（Week 1 可先取子集加速開發），完成資料清洗、特徵標準化與標籤編碼，輸出為 `.csv` 或 `.npy` 檔（`preprocess.py`）
-- [ ] 使用 `scikit-learn` 訓練基礎 MLP 分類器（`MLPClassifier`），並透過 `joblib` 或 `pickle` 存檔（`train_baseline.py`、`mlp_baseline.joblib`）
+- [x] 取得 `CIDDS-001` 資料集（Week 1 可先取子集加速開發），完成資料清洗、特徵標準化與標籤編碼，輸出為 `.csv` 或 `.npy` 檔（`preprocess.py`）
+- [x] 使用 `scikit-learn` 訓練基礎 MLP 分類器（`MLPClassifier`），並透過 `joblib` 或 `pickle` 存檔（`train_baseline.py`、`mlp_baseline.joblib`）
 - [ ] 將模型檔案與測試資料上傳至 PYNQ-Z2 的 Jupyter Notebook 環境
 - [ ] 在 PYNQ-Z2 上撰寫並執行推論腳本（`benchmark_sw.py`），使用 `time.perf_counter()` 量測並記錄以下數據：
   - 單筆推論平均延遲（Latency）：`____ ms`
