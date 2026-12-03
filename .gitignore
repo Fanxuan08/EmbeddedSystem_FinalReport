@@ -1,0 +1,7 @@
+*.parquet
+*.npy
+__pycache__/
+*.pyc
+*.jou
+*.log
+*.str
