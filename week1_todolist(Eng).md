@@ -8,21 +8,29 @@
 
 ## 1. Reference Paper Review & 5-Minute Summary
 
-**Objective**: Read the assigned reference paper and prepare a 5-minute oral presentation and slide deck.
+**Objective**: Read the assigned reference paper (*FPGA-Accelerated Neural Networks for Real-Time Anomaly Detection using High-Level Synthesis*, Hoxha et al., CPSWS'25) and prepare a 5-minute oral presentation and slide deck.
 
 - [x] Download the paper, divide reading sections among team members, and summarize the following key points:
-  - Feature preprocessing methods for the `CIDDS-001` dataset
-  - Model architectures (number of layers and parameters for MLP and 1D-CNN)
-  - `hls4ml` quantization configurations (fixed-point bit widths, Reuse Factor)
+  - **Feature preprocessing methods for the `CIDDS-001` dataset**:
+    - The full dataset contains ~32M flows and 92 attack instances (Port Scan, Ping Scan, DoS, Brute Force) across 4 weeks. Because 60% of OpenStack attacks occur in Week 1 and Weeks 3–4 worsen class imbalance, the paper only uses **OpenStack Week 1** traffic.
+    - Uses a partially cleaned Kaggle version with **14 input features**, applies dataset balancing and normalization, and splits **75% train / 25% test** (`15,000` test samples) across 3 classes (`Normal`, `Attacker`, `Victim`).
+  - **Model architectures (FCNN / MLP and 1D-CNN) & compression**:
+    - **FCNN (4 layers)**: `Input (14) -> Dense (32, ReLU) -> Dense (16, ReLU) -> Output (3, Softmax)` (~`1,059` parameters).
+    - **1D-CNN (5 layers)**: `Input (14, 1) -> Conv1D (4 filters, kernel=3, ReLU; output 12x4) -> Flatten (48) -> Dense (8, ReLU) -> Output (3, Softmax)` (~`435` parameters).
+    - Both models use **QKeras 6-bit quantization-aware training (QAT)** and **80% target sparsity pruning**, trained with Adam (`lr=0.001`), batch size `32`, `10` epochs, plus L1 regularization, `EarlyStopping`, and `ReduceLROnPlateau`.
+  - **`hls4ml` quantization & optimization configurations**:
+    - **FCNN**: Fixed-point `<16, 6>`, Reuse Factor = `16` across all layers, strategy = `Latency` (Softmax LUTs: exp `<18, 8>`, inv `<18, 4>`).
+    - **1D-CNN**: Fixed-point `<12, 4>`, default Reuse Factor = `1` with strategy = `Latency`, except dense layer `hd11` set to Reuse Factor = `64` and strategy = `Resource` to reduce hardware area (Softmax LUTs: exp `<14, 6>`, inv `<14, 8>`).
 - [x] Record the paper's experimental metrics on PYNQ-Z2 and organize them into a comparison table as a reference benchmark:
 
-| Metric | Paper Results (MLP / 1D-CNN) | Team Target / Measured Results |
+| Metric | Paper Results on PYNQ-Z2 (FCNN / 1D-CNN) | Team Target / Measured Results |
 | :--- | :---: | :---: |
-| Accuracy / F1-score | TBD | TBD |
-| Inference Latency | TBD | TBD |
-| LUT Utilization | TBD | TBD |
-| DSP Utilization | TBD | TBD |
-| BRAM Utilization | TBD | TBD |
+| **Accuracy / F1-score** | **FPGA Acc**: `91.64%` / `86.91%`<br>*(CPU Float32 Acc: `98.16%` / `98.21%`; CPU Float32 Macro F1: `92.45%` / `92.76%`; CPU 6-bit QKeras Acc: `93.10%` / `91.41%`; FPGA F1 not reported)*<br>**FPGA ROC AUC (Attacker / Normal / Victim)**: `100.0% / 98.1% / 98.5%` (FCNN) vs. `95.5% / 88.3% / 96.6%` (CNN) | **A9 SW Baseline**: Acc `97.58%` / Macro F1 `0.5390`<br>**PL Measured**: TBD *(Target Acc > 95%)* |
+| **Inference Latency** | **Total (15k samples)**: `0.02 s` / `0.03 s`<br>**Avg per flow (from throughput)**: `1.51 µs` / `1.76 µs`<br>*(Speedup vs. i7-9750H CPU: `193.50×` / `64.00×`; vs. RTX 2080 Ti GPU: `898.50×` / `574.00×`)* | **A9 SW Baseline**: Batch `9.36 µs/flow` (`187.2 ms` / 20k); Single `327.72 µs/flow`<br>**PL Measured**: TBD *(Target < 5 µs/flow)* |
+| **Throughput** | `661,404.82` / `566,615.04` inferences/s<br>*(vs. i7-9750H CPU: `170.56×` / `72.67×`; vs. RTX 2080 Ti GPU: `792.07×` / `650.58×`)* | **A9 SW Baseline**: `106,809.2` flows/s<br>**PL Measured**: TBD *(Target > 500k flows/s)* |
+| **LUT Utilization** | Not reported in paper | TBD (Vivado Post-Implementation) |
+| **DSP Utilization** | Not reported in paper | TBD (Vivado Post-Implementation) |
+| **BRAM Utilization** | Not reported in paper | TBD (Vivado Post-Implementation) |
 
 ---
 
