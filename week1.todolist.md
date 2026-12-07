@@ -10,19 +10,27 @@
 
 **基本工作**：讀完指定論文，並整理成 5 分鐘口頭報告與簡報。
 
-- [ ] 下載論文並分工閱讀，整理以下重點：
-  - 資料集（`CIDDS-001`）的特徵前處理方式
-  - 模型架構（MLP 與 1D-CNN 的層數與參數量）
-  - `hls4ml` 量化設定（固定點位元寬度、Reuse Factor）
-- [ ] 記錄論文在 PYNQ-Z2 上的實驗數據並整理成對照表，作為後續比較基準：
+- [x] 下載論文並分工閱讀，整理以下重點：
+  - **資料集（`CIDDS-001`）的前處理方式**：
+    - 完整資料集含約 3,200 萬筆流量（4 週、92 次攻擊事件，涵蓋 Port Scan、Ping Scan、DoS、Brute Force）。考量攻擊分布（OpenStack 環境 60% 攻擊集中於第 1 週）與硬體資源限制，論文僅取 **OpenStack 環境第 1 週（Week 1）**流量，忽略第 3、4 週以避免類別極度不平衡。
+    - 採用 Kaggle 初步清理版資料（14 個輸入特徵），進行資料平衡（Dataset Balancing）、正規化（Normalization）與格式轉換，依 **75% 訓練 / 25% 測試**切分（測試集共 `15,000` 筆），分為 `Normal`、`Attacker`、`Victim` 三類。
+  - **模型架構（MLP / FCNN 與 1D-CNN）與訓練壓縮**：
+    - **FCNN (MLP)**：共 4 層，`Input (14) -> Dense (32, ReLU) -> Dense (16, ReLU) -> Output (3, Softmax)`（總參數量約 `1,059`）。
+    - **1D-CNN**：共 5 層，`Input (14, 1) -> Conv1D (4 filters, kernel=3, ReLU, 輸出 12×4) -> Flatten (48) -> Dense (8, ReLU) -> Output (3, Softmax)`（總參數量約 `435`）。
+    - 兩者皆採用 **QKeras 進行 6-bit 量化感知訓練（QAT）**並搭配 **80% 稀疏度剪枝（Pruning）**；使用 Adam（`lr=0.001`）、Batch Size `32` 訓練 `10` 個 Epochs。
+  - **`hls4ml` 量化與硬體最佳化設定**：
+    - **FCNN**：全層固定點精度 `<16, 6>`、Reuse Factor = `16`、最佳化策略為 `Latency`（Softmax 查找表 exp `<18, 8>`、inv `<18, 4>`）。
+    - **1D-CNN**：固定點精度 `<12, 4>`、預設 Reuse Factor = `1` 且策略為 `Latency`，但針對較耗資源的全連接層 `hd11` 設為 Reuse Factor = `64` 並改用 `Resource` 策略以節省邏輯面積（Softmax 查找表 exp `<14, 6>`、inv `<14, 8>`）。
+- [x] 記錄論文在 PYNQ-Z2 上的實驗數據並整理成對照表，作為後續比較基準：
 
-| 指標 | 論文數據 (MLP / 1D-CNN) | 本組目標 / 實測數據 |
+| 指標 | 論文數據 (FCNN / 1D-CNN) | 本組目標 / 實測數據 |
 | :--- | :---: | :---: |
-| Accuracy / F1-score | 待補 | 待補 |
-| 推論延遲 (Latency) | 待補 | 待補 |
-| LUT 使用率 | 待補 | 待補 |
-| DSP 使用率 | 待補 | 待補 |
-| BRAM 使用率 | 待補 | 待補 |
+| **Accuracy / F1-score** | **FPGA 實測 Acc**：`91.64%` / `86.91%`<br>*(CPU Float32 Acc：`98.16%` / `98.21%`；CPU QKeras 6-bit Acc：`93.10%` / `91.41%`；論文未提供 FPGA 端 F1-score)* | **A9 軟體基準**：`97.58%` / Macro F1 `0.5390`<br>**PL 端實測**：待補 *(目標維持 > 95%)* |
+| **推論延遲 (Latency)** | **15,000 筆總延遲**：`0.02 s` (`20 ms`) / `0.03 s` (`30 ms`)<br>**換算單筆平均**：`1.33 µs/flow` / `2.00 µs/flow`<br>*(較 i7-9750H CPU 快 `193.50×` / `64.00×`)* | **A9 軟體基準**：Batch `9.36 µs/flow` (`187.2 ms` / 20k 筆)；Single `327.72 µs/flow`<br>**PL 端實測**：待補 *(目標 < 5 µs/flow)* |
+| **吞吐量 (Throughput)** | `661,404.82` / `566,615.04` inferences/s<br>*(較 i7-9750H CPU 高 `170.56×` / `72.67×`)* | **A9 軟體基準**：`106,809.2` flows/s<br>**PL 端實測**：待補 *(目標 > 500k flows/s)* |
+| **LUT 使用率** | 論文未揭露 *(僅聚焦於延遲與吞吐量評估)* | 待 Vivado Synthesis 實測 |
+| **DSP 使用率** | 論文未揭露 *(僅聚焦於延遲與吞吐量評估)* | 待 Vivado Synthesis 實測 |
+| **BRAM 使用率** | 論文未揭露 *(僅聚焦於延遲與吞吐量評估)* | 待 Vivado Synthesis 實測 ||
 
 ---
 
