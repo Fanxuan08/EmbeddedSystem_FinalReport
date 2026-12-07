@@ -10,11 +10,11 @@
 
 **Objective**: Read the assigned reference paper and prepare a 5-minute oral presentation and slide deck.
 
-- [ ] Download the paper, divide reading sections among team members, and summarize the following key points:
+- [x] Download the paper, divide reading sections among team members, and summarize the following key points:
   - Feature preprocessing methods for the `CIDDS-001` dataset
   - Model architectures (number of layers and parameters for MLP and 1D-CNN)
   - `hls4ml` quantization configurations (fixed-point bit widths, Reuse Factor)
-- [ ] Record the paper's experimental metrics on PYNQ-Z2 and organize them into a comparison table as a reference benchmark:
+- [x] Record the paper's experimental metrics on PYNQ-Z2 and organize them into a comparison table as a reference benchmark:
 
 | Metric | Paper Results (MLP / 1D-CNN) | Team Target / Measured Results |
 | :--- | :---: | :---: |
