@@ -56,21 +56,21 @@
 
 **基本工作**：先不追求完整模型與高準確率，優先用 `hls4ml` 走通 `小型模型 -> HLS IP -> C/RTL Co-simulation -> Vivado Block Design` 完整硬體工具鏈。
 
-- [ ] 在本機（或 WSL 環境）安裝 Python、TensorFlow / Keras 與 `hls4ml`
-- [ ] 建立極簡測試用 Keras MLP 模型（輸入維度對應特徵數，中間 1 層 8~16 個神經元，輸出 2 類），確認可正常轉檔
-- [ ] 使用 `hls4ml` 轉換為 Vitis HLS / Vivado HLS 專案：
+- [x] 在本機（或 WSL 環境）安裝 Python、TensorFlow / Keras 與 `hls4ml`
+- [x] 建立極簡測試用 Keras MLP 模型（輸入維度對應特徵數，中間 1 層 8~16 個神經元，輸出 2 類），確認可正常轉檔
+- [x] 使用 `hls4ml` 轉換為 Vitis HLS / Vivado HLS 專案：
   - 目標板子：PYNQ-Z2 (`xc7z020clg400-1`)
   - 介面設定：`AXI-Stream`（搭配 DMA）或 `hls4ml` 內建 `VivadoAccelerator` 後端
-- [ ] 在 HLS 工具中依序執行並確認通過：
-  - [ ] C Simulation
-  - [ ] C Synthesis
-  - [ ] C/RTL Co-simulation（確認 `PASS` 且無報錯）
-  - [ ] Export RTL 匯出 IP
-- [ ] 開啟 Vivado 建立專案並完成 Block Design：
-  - [ ] 將匯出的 Hello-IP 加入 IP Catalog
-  - [ ] 放入 `ZYNQ7 Processing System`、`AXI DMA` 與 `Hello-IP`
-  - [ ] 執行 `Run Block Automation` / `Run Connection Automation` 完成連線
-  - [ ] 執行 `Validate Design` 確認設計無誤
+- [x] 在 HLS 工具中依序執行並確認通過：
+  - [x] C Simulation
+  - [x] C Synthesis
+  - [x] C/RTL Co-simulation（確認 `PASS` 且無報錯）
+  - [x] Export RTL 匯出 IP
+- [x] 開啟 Vivado 建立專案並完成 Block Design：
+  - [x] 將匯出的 Hello-IP 加入 IP Catalog
+  - [x] 放入 `ZYNQ7 Processing System`、`AXI DMA` 與 `Hello-IP`
+  - [x] 執行 `Run Block Automation` / `Run Connection Automation` 完成連線
+  - [x] 執行 `Validate Design` 確認設計無誤
 
 ---
 
@@ -78,7 +78,7 @@
 
 **基本工作**：整理本週產出，準備向老師或助教展示。
 
-- [ ] 5 分鐘論文摘要簡報
-- [ ] A9 上 `scikit-learn` 軟體基準數據截圖或整理表格（延遲、吞吐量、準確率）
-- [ ] HLS 的 C/RTL Co-simulation 通過（`PASS`）截圖
-- [ ] Vivado 完成連線且驗證無誤的 Block Design 系統方塊圖截圖
+- [x] 5 分鐘論文摘要簡報
+- [x] A9 上 `scikit-learn` 軟體基準數據截圖或整理表格（延遲、吞吐量、準確率）
+- [x] HLS 的 C/RTL Co-simulation 通過（`PASS`）截圖
+- [x] Vivado 完成連線且驗證無誤的 Block Design 系統方塊圖截圖
