@@ -5,3 +5,6 @@ __pycache__/
 *.jou
 *.log
 *.str
+venv/
+*.parquet
+*.npy

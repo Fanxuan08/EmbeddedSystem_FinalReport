@@ -1,0 +1,271 @@
+
+
+================================================================
+== Vitis HLS Report for 'myproject'
+================================================================
+* Date:           Thu Dec  3 19:10:17 2026
+
+* Version:        2023.2 (Build 4023990 on Oct 11 2023)
+* Project:        myproject_prj
+* Solution:       solution1 (Vivado IP Flow Target)
+* Product family: zynq
+* Target device:  xc7z020-clg400-1
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+---------+----------+------------+
+    |  Clock |  Target | Estimated| Uncertainty|
+    +--------+---------+----------+------------+
+    |ap_clk  |  5.00 ns|  4.166 ns|     0.62 ns|
+    +--------+---------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |  Latency (cycles) |   Latency (absolute)  |  Interval | Pipeline|
+    |   min   |   max   |    min    |    max    | min | max |   Type  |
+    +---------+---------+-----------+-----------+-----+-----+---------+
+    |       15|       15|  75.000 ns|  75.000 ns|    1|    1|      yes|
+    +---------+---------+-----------+-----------+-----+-----+---------+
+
+    + Detail: 
+        * Instance: 
+        N/A
+
+        * Loop: 
+        N/A
+
+============================================================
++ Verbose Summary: Synthesis Manager
+============================================================
+InlineROM: 1
+ExposeGlobal: 0
+============================================================
++ Verbose Summary: CDFG Model
+============================================================
+IsTopModel: 1
+ResetActiveHigh: 1
+IsCombinational: 0
+IsDatapathOnly: 0
+HasWiredReturn: 1
+HasMFsm: 2
+HasVarLatency: 0
+IsPipeline: 1
+IsRtlPipelined: 1
+IsInstanceOverlapped: 0
+IsDontTouch: 0
+HasImplIP: 0
+IsGatedGlobalClock: 0
+
++ Individual pipeline summary: 
+  * Pipeline-0: initiation interval (II) = 1, depth = 16
+
+
+============================================================
++ Verbose Summary: Schedule
+============================================================
+* Number of FSM states : 16
+* Pipeline : 1
+  Pipeline-0 : II = 1, D = 16, States = { 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 }
+* Dataflow Pipeline: 0
+
+* FSM state transitions: 
+1 --> 2 
+2 --> 3 
+3 --> 4 
+4 --> 5 
+5 --> 6 
+6 --> 7 
+7 --> 8 
+8 --> 9 
+9 --> 10 
+10 --> 11 
+11 --> 12 
+12 --> 13 
+13 --> 14 
+14 --> 15 
+15 --> 16 
+16 --> 
+
+* FSM state operations: 
+
+State 1 <SV = 0> <Delay = 3.34>
+ST_1 : Operation 17 [1/1] (0.00ns)   --->   "%input_1_read = read i64 @_ssdm_op_Read.ap_vld.i64P0A, i64 %input_1"   --->   Operation 17 'read' 'input_1_read' <Predicate = true> <Delay = 0.00>
+ST_1 : Operation 18 [5/5] (3.34ns)   --->   "%call_ret1 = call i128 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>, i64 %input_1_read" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 18 'call' 'call_ret1' <Predicate = true> <Delay = 3.34> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 2 <SV = 1> <Delay = 4.16>
+ST_2 : Operation 19 [4/5] (4.16ns)   --->   "%call_ret1 = call i128 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>, i64 %input_1_read" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 19 'call' 'call_ret1' <Predicate = true> <Delay = 4.16> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 3 <SV = 2> <Delay = 4.16>
+ST_3 : Operation 20 [3/5] (4.16ns)   --->   "%call_ret1 = call i128 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>, i64 %input_1_read" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 20 'call' 'call_ret1' <Predicate = true> <Delay = 4.16> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 4 <SV = 3> <Delay = 4.16>
+ST_4 : Operation 21 [2/5] (4.16ns)   --->   "%call_ret1 = call i128 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>, i64 %input_1_read" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 21 'call' 'call_ret1' <Predicate = true> <Delay = 4.16> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 5 <SV = 4> <Delay = 3.90>
+ST_5 : Operation 22 [1/5] (3.90ns)   --->   "%call_ret1 = call i128 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>, i64 %input_1_read" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 22 'call' 'call_ret1' <Predicate = true> <Delay = 3.90> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_5 : Operation 23 [1/1] (0.00ns)   --->   "%layer2_out = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 23 'extractvalue' 'layer2_out' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 24 [1/1] (0.00ns)   --->   "%layer2_out_1 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 24 'extractvalue' 'layer2_out_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 25 [1/1] (0.00ns)   --->   "%layer2_out_2 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 25 'extractvalue' 'layer2_out_2' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 26 [1/1] (0.00ns)   --->   "%layer2_out_3 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 26 'extractvalue' 'layer2_out_3' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 27 [1/1] (0.00ns)   --->   "%layer2_out_4 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 27 'extractvalue' 'layer2_out_4' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 28 [1/1] (0.00ns)   --->   "%layer2_out_5 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 28 'extractvalue' 'layer2_out_5' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 29 [1/1] (0.00ns)   --->   "%layer2_out_6 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 29 'extractvalue' 'layer2_out_6' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 30 [1/1] (0.00ns)   --->   "%layer2_out_7 = extractvalue i128 %call_ret1" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37]   --->   Operation 30 'extractvalue' 'layer2_out_7' <Predicate = true> <Delay = 0.00>
+
+State 6 <SV = 5> <Delay = 2.83>
+ST_6 : Operation 31 [1/1] (2.83ns)   --->   "%call_ret2 = call i128 @relu<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, relu_config3>, i16 %layer2_out, i16 %layer2_out_1, i16 %layer2_out_2, i16 %layer2_out_3, i16 %layer2_out_4, i16 %layer2_out_5, i16 %layer2_out_6, i16 %layer2_out_7" [firmware/myproject.cpp:41]   --->   Operation 31 'call' 'call_ret2' <Predicate = true> <Delay = 2.83> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 32 [1/1] (0.00ns)   --->   "%layer3_out = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 32 'extractvalue' 'layer3_out' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 33 [1/1] (0.00ns)   --->   "%layer3_out_1 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 33 'extractvalue' 'layer3_out_1' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 34 [1/1] (0.00ns)   --->   "%layer3_out_2 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 34 'extractvalue' 'layer3_out_2' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 35 [1/1] (0.00ns)   --->   "%layer3_out_3 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 35 'extractvalue' 'layer3_out_3' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 36 [1/1] (0.00ns)   --->   "%layer3_out_4 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 36 'extractvalue' 'layer3_out_4' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 37 [1/1] (0.00ns)   --->   "%layer3_out_5 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 37 'extractvalue' 'layer3_out_5' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 38 [1/1] (0.00ns)   --->   "%layer3_out_6 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 38 'extractvalue' 'layer3_out_6' <Predicate = true> <Delay = 0.00>
+ST_6 : Operation 39 [1/1] (0.00ns)   --->   "%layer3_out_7 = extractvalue i128 %call_ret2" [firmware/myproject.cpp:41]   --->   Operation 39 'extractvalue' 'layer3_out_7' <Predicate = true> <Delay = 0.00>
+
+State 7 <SV = 6> <Delay = 4.10>
+ST_7 : Operation 40 [6/6] (4.10ns)   --->   "%layer4_out = call i16 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>, i16 %layer3_out, i16 %layer3_out_1, i16 %layer3_out_2, i16 %layer3_out_3, i16 %layer3_out_4, i16 %layer3_out_5, i16 %layer3_out_6, i16 %layer3_out_7" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45]   --->   Operation 40 'call' 'layer4_out' <Predicate = true> <Delay = 4.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 8 <SV = 7> <Delay = 4.10>
+ST_8 : Operation 41 [5/6] (4.10ns)   --->   "%layer4_out = call i16 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>, i16 %layer3_out, i16 %layer3_out_1, i16 %layer3_out_2, i16 %layer3_out_3, i16 %layer3_out_4, i16 %layer3_out_5, i16 %layer3_out_6, i16 %layer3_out_7" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45]   --->   Operation 41 'call' 'layer4_out' <Predicate = true> <Delay = 4.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 9 <SV = 8> <Delay = 4.10>
+ST_9 : Operation 42 [4/6] (4.10ns)   --->   "%layer4_out = call i16 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>, i16 %layer3_out, i16 %layer3_out_1, i16 %layer3_out_2, i16 %layer3_out_3, i16 %layer3_out_4, i16 %layer3_out_5, i16 %layer3_out_6, i16 %layer3_out_7" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45]   --->   Operation 42 'call' 'layer4_out' <Predicate = true> <Delay = 4.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 10 <SV = 9> <Delay = 4.10>
+ST_10 : Operation 43 [3/6] (4.10ns)   --->   "%layer4_out = call i16 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>, i16 %layer3_out, i16 %layer3_out_1, i16 %layer3_out_2, i16 %layer3_out_3, i16 %layer3_out_4, i16 %layer3_out_5, i16 %layer3_out_6, i16 %layer3_out_7" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45]   --->   Operation 43 'call' 'layer4_out' <Predicate = true> <Delay = 4.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 11 <SV = 10> <Delay = 4.10>
+ST_11 : Operation 44 [2/6] (4.10ns)   --->   "%layer4_out = call i16 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>, i16 %layer3_out, i16 %layer3_out_1, i16 %layer3_out_2, i16 %layer3_out_3, i16 %layer3_out_4, i16 %layer3_out_5, i16 %layer3_out_6, i16 %layer3_out_7" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45]   --->   Operation 44 'call' 'layer4_out' <Predicate = true> <Delay = 4.10> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 12 <SV = 11> <Delay = 3.90>
+ST_12 : Operation 45 [1/6] (3.90ns)   --->   "%layer4_out = call i16 @dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>, i16 %layer3_out, i16 %layer3_out_1, i16 %layer3_out_2, i16 %layer3_out_3, i16 %layer3_out_4, i16 %layer3_out_5, i16 %layer3_out_6, i16 %layer3_out_7" [firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45]   --->   Operation 45 'call' 'layer4_out' <Predicate = true> <Delay = 3.90> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 13 <SV = 12> <Delay = 4.05>
+ST_13 : Operation 46 [4/4] (4.05ns)   --->   "%call_ret = call i10 @sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>, i16 %layer4_out, i10 %sigmoid_table" [firmware/myproject.cpp:47]   --->   Operation 46 'call' 'call_ret' <Predicate = true> <Delay = 4.05> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 14 <SV = 13> <Delay = 4.05>
+ST_14 : Operation 47 [3/4] (4.05ns)   --->   "%call_ret = call i10 @sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>, i16 %layer4_out, i10 %sigmoid_table" [firmware/myproject.cpp:47]   --->   Operation 47 'call' 'call_ret' <Predicate = true> <Delay = 4.05> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 15 <SV = 14> <Delay = 4.05>
+ST_15 : Operation 48 [2/4] (4.05ns)   --->   "%call_ret = call i10 @sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>, i16 %layer4_out, i10 %sigmoid_table" [firmware/myproject.cpp:47]   --->   Operation 48 'call' 'call_ret' <Predicate = true> <Delay = 4.05> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+
+State 16 <SV = 15> <Delay = 3.25>
+ST_16 : Operation 49 [1/1] (0.00ns)   --->   "%specpipeline_ln0 = specpipeline void @_ssdm_op_SpecPipeline, i32 4294967295, i32 0, i32 0, i32 0, void @empty_0"   --->   Operation 49 'specpipeline' 'specpipeline_ln0' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 50 [1/1] (0.00ns)   --->   "%spectopmodule_ln0 = spectopmodule void @_ssdm_op_SpecTopModule, void @empty_2"   --->   Operation 50 'spectopmodule' 'spectopmodule_ln0' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 51 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i64 %input_1"   --->   Operation 51 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 52 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i64 %input_1, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0"   --->   Operation 52 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 53 [1/1] (0.00ns)   --->   "%specbitsmap_ln0 = specbitsmap void @_ssdm_op_SpecBitsMap, i16 %layer5_out"   --->   Operation 53 'specbitsmap' 'specbitsmap_ln0' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 54 [1/1] (0.00ns)   --->   "%specinterface_ln0 = specinterface void @_ssdm_op_SpecInterface, i16 %layer5_out, void @empty, i32 0, i32 0, void @empty_0, i32 0, i32 0, void @empty_0, void @empty_0, void @empty_0, i32 0, i32 0, i32 0, i32 0, void @empty_0, void @empty_0, i32 4294967295, i32 0"   --->   Operation 54 'specinterface' 'specinterface_ln0' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 55 [1/4] (3.25ns)   --->   "%call_ret = call i10 @sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>, i16 %layer4_out, i10 %sigmoid_table" [firmware/myproject.cpp:47]   --->   Operation 55 'call' 'call_ret' <Predicate = true> <Delay = 3.25> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_16 : Operation 56 [1/1] (0.00ns)   --->   "%zext_ln47 = zext i10 %call_ret" [firmware/myproject.cpp:47]   --->   Operation 56 'zext' 'zext_ln47' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 57 [1/1] (0.00ns)   --->   "%write_ln47 = write void @_ssdm_op_Write.ap_vld.i16P0A, i16 %layer5_out, i16 %zext_ln47" [firmware/myproject.cpp:47]   --->   Operation 57 'write' 'write_ln47' <Predicate = true> <Delay = 0.00>
+ST_16 : Operation 58 [1/1] (0.00ns)   --->   "%ret_ln49 = ret" [firmware/myproject.cpp:49]   --->   Operation 58 'ret' 'ret_ln49' <Predicate = true> <Delay = 0.00>
+
+
+============================================================
++ Verbose Summary: Timing violations
+============================================================
+Target clock period: 5.000ns, clock uncertainty: 0.625ns.
+
+ <State 1>: 3.349ns
+The critical path consists of the following:
+	wire read operation ('input_1_read') on port 'input_1' [10]  (0.000 ns)
+	'call' operation 128 bit ('call_ret1', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>' [11]  (3.349 ns)
+
+ <State 2>: 4.166ns
+The critical path consists of the following:
+	'call' operation 128 bit ('call_ret1', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>' [11]  (4.166 ns)
+
+ <State 3>: 4.166ns
+The critical path consists of the following:
+	'call' operation 128 bit ('call_ret1', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>' [11]  (4.166 ns)
+
+ <State 4>: 4.166ns
+The critical path consists of the following:
+	'call' operation 128 bit ('call_ret1', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>' [11]  (4.166 ns)
+
+ <State 5>: 3.903ns
+The critical path consists of the following:
+	'call' operation 128 bit ('call_ret1', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:37) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config2>' [11]  (3.903 ns)
+
+ <State 6>: 2.830ns
+The critical path consists of the following:
+	'call' operation 128 bit ('call_ret2', firmware/myproject.cpp:41) to 'relu<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, relu_config3>' [20]  (2.830 ns)
+
+ <State 7>: 4.108ns
+The critical path consists of the following:
+	'call' operation 16 bit ('layer4_out', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>' [29]  (4.108 ns)
+
+ <State 8>: 4.108ns
+The critical path consists of the following:
+	'call' operation 16 bit ('layer4_out', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>' [29]  (4.108 ns)
+
+ <State 9>: 4.108ns
+The critical path consists of the following:
+	'call' operation 16 bit ('layer4_out', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>' [29]  (4.108 ns)
+
+ <State 10>: 4.108ns
+The critical path consists of the following:
+	'call' operation 16 bit ('layer4_out', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>' [29]  (4.108 ns)
+
+ <State 11>: 4.108ns
+The critical path consists of the following:
+	'call' operation 16 bit ('layer4_out', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>' [29]  (4.108 ns)
+
+ <State 12>: 3.903ns
+The critical path consists of the following:
+	'call' operation 16 bit ('layer4_out', firmware/nnet_utils/nnet_dense.h:41->firmware/myproject.cpp:45) to 'dense_latency<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, config4>' [29]  (3.903 ns)
+
+ <State 13>: 4.053ns
+The critical path consists of the following:
+	'call' operation 10 bit ('call_ret', firmware/myproject.cpp:47) to 'sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>' [30]  (4.053 ns)
+
+ <State 14>: 4.053ns
+The critical path consists of the following:
+	'call' operation 10 bit ('call_ret', firmware/myproject.cpp:47) to 'sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>' [30]  (4.053 ns)
+
+ <State 15>: 4.053ns
+The critical path consists of the following:
+	'call' operation 10 bit ('call_ret', firmware/myproject.cpp:47) to 'sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>' [30]  (4.053 ns)
+
+ <State 16>: 3.254ns
+The critical path consists of the following:
+	'call' operation 10 bit ('call_ret', firmware/myproject.cpp:47) to 'sigmoid<ap_fixed<16, 6, 5, 3, 0>, ap_fixed<16, 6, 5, 3, 0>, sigmoid_config5>' [30]  (3.254 ns)
+
+
+============================================================
++ Verbose Summary: Binding
+============================================================
+N/A
+* FSMD analyzer results:
+  - Output states:
+ - Input state : 
+  - Chain level:
+	State 1
+	State 2
+	State 3
+	State 4
+	State 5
+	State 6
+	State 7
+	State 8
+	State 9
+	State 10
+	State 11
+	State 12
+	State 13
+	State 14
+	State 15
+	State 16
+
+
+============================================================
++ Verbose Summary: Datapath Resource usage 
+============================================================
+N/A

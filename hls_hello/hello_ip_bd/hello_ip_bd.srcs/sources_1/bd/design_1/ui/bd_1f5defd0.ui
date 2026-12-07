@@ -1,0 +1,20 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"1.55103",
+   "Default View_TopLeft":"10,-183",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 3 -x 760 -y -30 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 3 -x 760 -y -10 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 540 -y 20 -defaultsOSRD
+preplace inst myproject_0 -pg 1 -lvl 1 -x 170 -y 30 -defaultsOSRD
+preplace netloc processing_system7_0_DDR 1 2 1 NJ -30
+preplace netloc processing_system7_0_FIXED_IO 1 2 1 NJ -10
+levelinfo -pg 1 0 170 540 760
+pagesize -pg 1 -db -bbox -sgen 0 -90 880 330
+"
+}
+{
+   "da_ps7_cnt":"1"
+}

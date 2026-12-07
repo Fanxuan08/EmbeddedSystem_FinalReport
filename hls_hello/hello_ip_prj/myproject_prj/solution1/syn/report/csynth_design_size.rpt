@@ -1,0 +1,63 @@
+================================================================
+== Design Size Report
+================================================================
+
+* Total Instructions per Compilation Phase
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Phase         | Step                        | Instructions | Description                                                                            |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Compile/Link  |                             | 2,180        | After all functions are compiled and linked into a single design                       |
+|               |                             |              |                                                                                        |
+| Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
+|               | (1) unroll                  | 2,897        | user unroll pragmas are applied                                                        |
+|               | (2) simplification          |   896        | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  |   886        | user inline pragmas are applied                                                        |
+|               | (4) simplification          |   756        | simplification of applied user inline pragmas                                          |
+|               |                             |              |                                                                                        |
+| Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
+|               | (1) array partition         |   489        | user array partition pragmas are applied                                               |
+|               | (2) simplification          |   489        | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  |   489        | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           |   497        | apply array reshape pragmas                                                            |
+|               | (5) access patterns         |   485        | array access pattern optmizations                                                      |
+|               |                             |              |                                                                                        |
+| Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
+|               | (1) loop simplification     |   485        | loop and instruction simplification                                                    |
+|               | (2) parallelization         |   485        | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         |   485        | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          |   485        | simplification of design after performance transformations                             |
+|               |                             |              |                                                                                        |
+| HW Transforms |                             |              | After hardware transfomations                                                          |
+|               | (1) lowering                |   487        | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           |   493        | high level synthesis optimizations                                                     |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+
+* Instructions per Function for each Compilation Phase
++--------------------------------------+-------------------------+--------------+---------------+--------------+-------------+---------------+
+| Function                             | Location                | Compile/Link | Unroll/Inline | Array/Struct | Performance | HW Transforms |
++--------------------------------------+-------------------------+--------------+---------------+--------------+-------------+---------------+
+| + myproject                          | myproject.cpp:6         | 2,180        | 756           | 485          | 485         | 493           |
+|  + dense<ap_fixed<16, 6, AP_TRN...   | nnet_dense.h:36         |  530         |               |              |             |               |
+|   + dense_latency<ap_fixed<16, 6...  | nnet_dense_latency.h:13 |  528         |               |              |             |               |
+|      product                         | nnet_mult.h:70          |  137         |               |              |             |               |
+|      cast<ap_fixed<16, 6, AP_TRN,... | nnet_mult.h:110         |    3         |               |              |             |               |
+|    relu<ap_fixed<16, 6, AP_TRN,...   | nnet_activation.h:39    |  177         |  71           |  57          |  49         |  50           |
+|  + dense<ap_fixed<16, 6, AP_TRN...   | nnet_dense.h:36         |  530         |               |              |             |               |
+|   + dense_latency<ap_fixed<16, 6...  | nnet_dense_latency.h:13 |  528         |               |              |             |               |
+|      product                         | nnet_mult.h:70          |  137         |               |              |             |               |
+|      cast<ap_fixed<16, 6, AP_TRN,... | nnet_mult.h:110         |    3         |               |              |             |               |
+|  + sigmoid<ap_fixed<16, 6, AP_T...   | nnet_activation.h:95    |  910         |  29           |  29          |  28         |  29           |
+|   + init_sigmoid_table<sigmoid_c...  | nnet_activation.h:81    |  431         |               |              |             |               |
+|      sigmoid_fcn_float               | nnet_activation.h:79    |    9         |               |              |             |               |
+|    dense_latency<ap_fixed<16, 6...   | nnet_dense_latency.h:13 |              | 535           | 283          | 282         | 283           |
+|    dense_latency<ap_fixed<16, 6...   | nnet_dense_latency.h:13 |              | 103           |  92          |  84         |  85           |
++--------------------------------------+-------------------------+--------------+---------------+--------------+-------------+---------------+
+
+* Design Size Message Settings
++---------------------------------------------+--------+------------------------------------------------------------------+
+| Message Setting                             | Value  | Description                                                      |
++---------------------------------------------+--------+------------------------------------------------------------------+
+| config_compile -design_size_maximum_warning | 100000 | Show a warning when total design instructions exceeds this value |
++---------------------------------------------+--------+------------------------------------------------------------------+
+
+
