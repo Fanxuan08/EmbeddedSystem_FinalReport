@@ -80,7 +80,20 @@
 ---
 
 ## Check-in 交付與檢核清單（Deliverables）
-- [ ] **Vivado Block Design 完整接線截圖**（顯示 Zynq PS、AXI DMA、Data Width/Subset Converter 與 `myproject_0` 連接關係）
-- [ ] **Vivado Implementation 資源使用率與時序報告截圖**（LUT / DSP / BRAM / WNS）
+- [x] **Vivado Block Design 完整接線截圖**（顯示 Zynq PS、AXI DMA、Data Width/Subset Converter 與 `myproject_0` 連接關係）
+     <p align="center">
+      <img width="911" src="https://github.com/user-attachments/assets/f7e68282-cd2d-4e44-b730-26a911dbb3f8" alt="Vivado Block Design 完整接線圖" />
+     </p>
+
+- [x] **Vivado Implementation 資源使用率與時序報告截圖**（LUT / DSP / BRAM / WNS）<br>
+      **(a) 資源使用率與時序摘要**
+      <p align="center">
+        <img width="851" src="https://github.com/user-attachments/assets/88d6c60a-846d-4477-bba5-624bdb47cb25" alt="Vivado 資源使用率與時序摘要" />
+      </p>
+      **(b) Implementation 詳細報告**
+      <p align="center">
+        <img width="870" src="https://github.com/user-attachments/assets/761c25d3-86b7-470a-abc0-c7c64e3f44d5" alt="Vivado Implementation 詳細報告" />
+      </p>
+
 - [x] **PYNQ-Z2 板端執行終端機結果**（已跑通 20,000 筆端對端測試，確認 HW/SW 一致率 `99.55%`、Macro F1 `0.5616`，*記得補存終端機截圖放進報告*）
-- [ ] **GitHub 程式碼更新**（同步 `convert_new_model.py`、更新後的 `nids_driver.py`、`hw_overlay/nids_mlp.{bit,hwh}` 與本份 `todolist.md`）
+- [x] **GitHub 程式碼更新**（同步 `convert_new_model.py`、更新後的 `nids_driver.py`、`hw_overlay/nids_mlp.{bit,hwh}` 與本份 `todolist.md`）
