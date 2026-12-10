@@ -6,22 +6,30 @@
 ---
 
 ## Step 1：完整 NIDS MLP 模型訓練與定點數（Fixed-Point）精度對齊
-- [ ] **優化軟體模型（針對類別不平衡調整）**
-  - 使用 CIDDS-001 訓練集訓練輕量化 Keras MLP（輸入維度對齊前處理特徵數，隱藏層規模控制在 PYNQ-Z2 LUT/DSP 可容納範圍內）。
-  - 針對 Week 1 軟體基準（Accuracy `0.9758`、Macro F1 `0.5390`），視需要加入 `class_weight` 或調整閾值，紀錄最終 **Software Reference F1 / Macro F1**。
-- [ ] **hls4ml 量化模擬（CSim / Numerical Validation）**
-  - 設定 `Precision = ap_fixed<16,6>`（若資源吃緊可測試 `<16,4>` 或 `<12,4>`），透過 `hls_model.compile()` 與 `hls_model.predict()` 在 PC 端比對定點數模擬輸出與 Keras 浮點數輸出的 **F1 分數誤差**（確保精度無明顯衰減）。
-  - 匯出測試集輸入與預期輸出（`X_test.npy`、`y_test.npy`、`sw_preds.npy`）供後續板端驗證使用。
+- [x] **建立第一版輕量化 Keras MLP 與 `hls4ml` 轉檔流水線（`hls_nids/train_and_quantize.py`）**
+  - 完成 14 維輸入之輕量化 MLP 訓練（`14 -> 32 -> 16 -> 1`），確認與 Week 1 軟體基準對齊。
+  - 透過 `hls_model.write()` 產出 Vitis HLS 專案（`nids_ip_prj`），並匯出模型權重（`nids_mlp_float.keras`）與板端驗證檔（`board_test_data/X_test.npy`、`y_test.npy`、`sw_preds.npy`）。
+- [ ] **優化軟體模型（針對類別不平衡拉高 Macro F1）**
+  - 由組員針對類別不平衡進行模型調優（測試溫和 `class_weight` 或分類閾值調整，限制 2～3 層 Dense、總參數量 1,500 以內），產出最終 **Software Reference F1 / Macro F1** 並替換 `nids_mlp_float.keras`。
+
+### 目前基準紀錄：Initial Lightweight MLP Baseline (Keras Float32)
+* **Model Architecture:** `Input(14) -> Dense(32, ReLU) -> Dense(16, ReLU) -> Dense(1, Sigmoid)`
+* **Dataset Split:** 80,000 train / 20,000 test（Class 0: 507, Class 1: 19,493）
+* **hls4ml Config:** `ap_fixed<16,6>`, `ReuseFactor=4`, `io_type="io_stream"`, Part `xc7z020clg400-1`
+
+| Metric | Value | Notes |
+| :--- | :---: | :--- |
+| **Accuracy** | `0.9757` | Matches Week 1 A9 baseline (`0.9758`) |
+| **Macro F1** | `0.5318` | Class 0 F1: `0.0759` / Class 1 F1: `0.9877` |
 
 ---
 
 ## Step 2：Vitis HLS 合成與 AXI-Stream IP 打包
-- [ ] **設定硬體串流介面（AXI-Stream）**
-  - 在 `hls4ml` 設定中將 `IOType` 設為 **`io_stream`**（確保 Vitis HLS 自動產生 `AXIS` 介面，才能直接對接 AXI DMA）。
-  - 根據 PYNQ-Z2（`xc7z020clg400-1`）資源上限調整 `ReuseFactor`（例如從 `1` 調整為 `2` 或 `4` 以避免 DSP/LUT 爆掉）。
+- [x] **設定硬體串流介面（AXI-Stream）**
+  - 已在 `hls4ml` 設定中將 `io_type` 設為 **`io_stream`**（產生 `AXIS` 介面供 AXI DMA 對接），並設定 `Precision = ap_fixed<16,6>` 與 `ReuseFactor = 4`。
 - [ ] **執行 HLS 流程並紀錄報告**
-  - 執行 `csim`、`csynth`、`cosim` 與 `export_design -format ip_catalog`。
-  - 檢查 Synthesis Report：確認 **LUT、FF、DSP、BRAM 使用率均小於 100%**，且時序（Estimated Fmax）滿足目標時脈（例如 `100 MHz` / `10 ns`）。
+  - 於 Vitis HLS 2023.2 執行 `csim`、`csynth` 與 `export_design -format ip_catalog`。
+  - 檢查 Synthesis Report（`myproject_csynth.rpt`）：確認 **LUT、FF、DSP、BRAM 使用率均小於 100%**（預留空間給 AXI DMA），且時序（Estimated Fmax）滿足目標時脈（例如 `100 MHz` / `10 ns`）。
   - 確認打包產出 `myproject_prj/solution1/impl/ip/` 內的 IP `.zip` 檔。
 
 ---
