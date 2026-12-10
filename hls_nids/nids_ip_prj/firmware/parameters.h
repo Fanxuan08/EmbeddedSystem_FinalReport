@@ -27,15 +27,15 @@ struct config2 : nnet::dense_config {
     static const unsigned n_in = 14;
     static const unsigned n_out = 32;
     static const unsigned io_type = nnet::io_stream;
-    static const unsigned strategy = nnet::latency;
-    static const unsigned reuse_factor = 4;
+    static const unsigned strategy = nnet::resource;
+    static const unsigned reuse_factor = 14;
     static const unsigned n_zeros = 0;
     static const unsigned n_nonzeros = 448;
     static const unsigned multiplier_limit = DIV_ROUNDUP(n_in * n_out, reuse_factor) - n_zeros / reuse_factor;
     static const bool store_weights_in_bram = false;
     typedef model_default_t accum_t;
-    typedef fc1_bias_t bias_t;
-    typedef fc1_weight_t weight_t;
+    typedef model_default_t bias_t;
+    typedef model_default_t weight_t;
     typedef layer2_index index_t;
     template<class x_T, class y_T>
     using product = nnet::product::mult<x_T, y_T>;
@@ -46,7 +46,7 @@ struct relu_config3 : nnet::activ_config {
     static const unsigned n_in = 32;
     static const unsigned table_size = 1024;
     static const unsigned io_type = nnet::io_stream;
-    static const unsigned reuse_factor = 4;
+    static const unsigned reuse_factor = 16;
     typedef fc1_relu_table_t table_t;
 };
 
@@ -55,15 +55,15 @@ struct config4 : nnet::dense_config {
     static const unsigned n_in = 32;
     static const unsigned n_out = 16;
     static const unsigned io_type = nnet::io_stream;
-    static const unsigned strategy = nnet::latency;
-    static const unsigned reuse_factor = 4;
+    static const unsigned strategy = nnet::resource;
+    static const unsigned reuse_factor = 16;
     static const unsigned n_zeros = 0;
     static const unsigned n_nonzeros = 512;
     static const unsigned multiplier_limit = DIV_ROUNDUP(n_in * n_out, reuse_factor) - n_zeros / reuse_factor;
     static const bool store_weights_in_bram = false;
     typedef model_default_t accum_t;
-    typedef fc2_bias_t bias_t;
-    typedef fc2_weight_t weight_t;
+    typedef model_default_t bias_t;
+    typedef model_default_t weight_t;
     typedef layer4_index index_t;
     template<class x_T, class y_T>
     using product = nnet::product::mult<x_T, y_T>;
@@ -74,7 +74,7 @@ struct relu_config5 : nnet::activ_config {
     static const unsigned n_in = 16;
     static const unsigned table_size = 1024;
     static const unsigned io_type = nnet::io_stream;
-    static const unsigned reuse_factor = 4;
+    static const unsigned reuse_factor = 16;
     typedef fc2_relu_table_t table_t;
 };
 
@@ -83,15 +83,15 @@ struct config6 : nnet::dense_config {
     static const unsigned n_in = 16;
     static const unsigned n_out = 1;
     static const unsigned io_type = nnet::io_stream;
-    static const unsigned strategy = nnet::latency;
-    static const unsigned reuse_factor = 4;
+    static const unsigned strategy = nnet::resource;
+    static const unsigned reuse_factor = 16;
     static const unsigned n_zeros = 0;
     static const unsigned n_nonzeros = 16;
     static const unsigned multiplier_limit = DIV_ROUNDUP(n_in * n_out, reuse_factor) - n_zeros / reuse_factor;
     static const bool store_weights_in_bram = false;
     typedef model_default_t accum_t;
-    typedef output_bias_t bias_t;
-    typedef output_weight_t weight_t;
+    typedef model_default_t bias_t;
+    typedef model_default_t weight_t;
     typedef layer6_index index_t;
     template<class x_T, class y_T>
     using product = nnet::product::mult<x_T, y_T>;
@@ -102,7 +102,7 @@ struct sigmoid_config7 : nnet::activ_config {
     static const unsigned n_in = 1;
     static const unsigned table_size = 1024;
     static const unsigned io_type = nnet::io_stream;
-    static const unsigned reuse_factor = 4;
+    static const unsigned reuse_factor = 16;
     typedef output_sigmoid_table_t table_t;
 };
 

@@ -16,12 +16,12 @@ void myproject(
     static bool loaded_weights = false;
     if (!loaded_weights) {
         // hls-fpga-machine-learning insert load weights
-        nnet::load_weights_from_txt<fc1_weight_t, 448>(w2, "w2.txt");
-        nnet::load_weights_from_txt<fc1_bias_t, 32>(b2, "b2.txt");
-        nnet::load_weights_from_txt<fc2_weight_t, 512>(w4, "w4.txt");
-        nnet::load_weights_from_txt<fc2_bias_t, 16>(b4, "b4.txt");
-        nnet::load_weights_from_txt<output_weight_t, 16>(w6, "w6.txt");
-        nnet::load_weights_from_txt<output_bias_t, 1>(b6, "b6.txt");
+        nnet::load_weights_from_txt<model_default_t, 448>(w2, "w2.txt");
+        nnet::load_weights_from_txt<model_default_t, 32>(b2, "b2.txt");
+        nnet::load_weights_from_txt<model_default_t, 512>(w4, "w4.txt");
+        nnet::load_weights_from_txt<model_default_t, 16>(b4, "b4.txt");
+        nnet::load_weights_from_txt<model_default_t, 16>(w6, "w6.txt");
+        nnet::load_weights_from_txt<model_default_t, 1>(b6, "b6.txt");
         loaded_weights = true;
     }
 #endif

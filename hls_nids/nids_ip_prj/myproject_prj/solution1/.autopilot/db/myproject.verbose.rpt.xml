@@ -1,0 +1,130 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'myproject'" level="0">
+<item name = "Date">Thu Dec 10 14:30:06 2026
+</item>
+<item name = "Version">2023.2 (Build 4023990 on Oct 11 2023)</item>
+<item name = "Project">myproject_prj</item>
+<item name = "Solution">solution1 (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">5.00 ns, 4.322 ns, 0.62 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">35, 36, 0.175 us, 0.180 us, 16, 16, dataflow</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+<column name="dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0">dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s, 18, 19, 90.000 ns, 95.000 ns, 14, 14, loop rewind stp(delay=0 clock cycles(s))</column>
+<column name="relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0">relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s, 1, 1, 5.000 ns, 5.000 ns, 1, 1, no</column>
+<column name="dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0">dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s, 21, 22, 0.105 us, 0.110 us, 16, 16, loop rewind stp(delay=0 clock cycles(s))</column>
+<column name="relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0">relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s, 1, 1, 5.000 ns, 5.000 ns, 1, 1, no</column>
+<column name="dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s, 20, 21, 0.100 us, 0.105 us, 16, 16, loop rewind stp(delay=0 clock cycles(s))</column>
+<column name="sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0">sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s, 5, 5, 25.000 ns, 25.000 ns, 5, 5, no</column>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 2, -</column>
+<column name="FIFO">-, -, 495, 340, -</column>
+<column name="Instance">33, 65, 11317, 7053, -</column>
+<column name="Memory">-, -, -, -, -</column>
+<column name="Multiplexer">-, -, -, -, -</column>
+<column name="Register">-, -, -, -, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">11, 29, 11, 13, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0">dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s, 16, 32, 4300, 2098, 0</column>
+<column name="dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s, 0, 1, 992, 711, 0</column>
+<column name="dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0">dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s, 16, 32, 5176, 2121, 0</column>
+<column name="relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0">relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s, 0, 0, 260, 660, 0</column>
+<column name="relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0">relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s, 0, 0, 516, 1268, 0</column>
+<column name="sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0">sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s, 1, 0, 73, 195, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+<column name="layer2_out_U">0, 99, 0, -, 1, 512, 512</column>
+<column name="layer3_out_U">0, 99, 0, -, 1, 512, 512</column>
+<column name="layer4_out_U">0, 99, 0, -, 1, 256, 256</column>
+<column name="layer5_out_U">0, 99, 0, -, 1, 256, 256</column>
+<column name="layer6_out_U">0, 99, 0, -, 1, 16, 16</column>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="ap_idle">and, 0, 0, 2, 1, 1</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="input_1_TDATA">in, 224, axis, input_1, pointer</column>
+<column name="input_1_TVALID">in, 1, axis, input_1, pointer</column>
+<column name="input_1_TREADY">out, 1, axis, input_1, pointer</column>
+<column name="layer7_out_TDATA">out, 16, axis, layer7_out, pointer</column>
+<column name="layer7_out_TVALID">out, 1, axis, layer7_out, pointer</column>
+<column name="layer7_out_TREADY">in, 1, axis, layer7_out, pointer</column>
+<column name="ap_clk">in, 1, ap_ctrl_hs, myproject, return value</column>
+<column name="ap_rst_n">in, 1, ap_ctrl_hs, myproject, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, myproject, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, myproject, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, myproject, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, myproject, return value</column>
+</table>
+</item>
+</section>
+</profile>

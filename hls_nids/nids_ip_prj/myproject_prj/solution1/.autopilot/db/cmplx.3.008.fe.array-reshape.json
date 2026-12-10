@@ -1,0 +1,77 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "5 3 2 4 1 6",
+    "file": "myproject.cpp",
+    "fileloc": 6,
+    "instructions": 24,
+    "name": "myproject",
+    "total_instructions": 2569
+  },
+  "1": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 44,
+    "loads": {
+      "G": 1
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, config6>",
+    "total_instructions": 147
+  },
+  "2": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 495,
+    "loads": {
+      "G": 32
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, config4>",
+    "total_instructions": 800
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 133,
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, relu_config3>",
+    "total_instructions": 550
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 69,
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, relu_config5>",
+    "total_instructions": 278
+  },
+  "5": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 507,
+    "loads": {
+      "G": 32
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 14>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, config2>",
+    "total_instructions": 731
+  },
+  "6": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 65,
+    "instructions": 33,
+    "loads": {
+      "G": 1
+    },
+    "name": "sigmoid<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, sigmoid_config7>",
+    "total_instructions": 39
+  }
+}

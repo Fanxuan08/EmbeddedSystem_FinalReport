@@ -53,9 +53,10 @@ print(f"\n[Keras Float32] Accuracy: {sw_acc:.4f} | Macro F1: {sw_macro_f1:.4f}")
 print(classification_report(y_test, sw_preds, digits=4))
 
 # 4. hls4ml 轉換（ap_fixed<16,6> + io_stream 供 AXI DMA 使用）
-config = hls4ml.utils.config_from_keras_model(model, granularity="name")
+config = hls4ml.utils.config_from_keras_model(model, granularity="model")
 config["Model"]["Precision"] = "ap_fixed<16,6>"
-config["Model"]["ReuseFactor"] = 4
+config["Model"]["Strategy"] = "Resource"
+config["Model"]["ReuseFactor"] = 16
 
 hls_model = hls4ml.converters.convert_from_keras_model(
     model,
