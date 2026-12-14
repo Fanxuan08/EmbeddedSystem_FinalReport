@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s'
 ================================================================
-* Date:           Thu Dec 10 14:30:05 2026
+* Date:           Thu Dec 10 17:26:36 2026
 
 * Version:        2023.2 (Build 4023990 on Oct 11 2023)
 * Project:        myproject_prj
@@ -57,11 +57,11 @@
 |Expression       |        -|    -|       0|     63|    -|
 |FIFO             |        -|    -|       -|      -|    -|
 |Instance         |        -|    1|      67|     67|    -|
-|Memory           |        0|    -|      11|      3|    -|
+|Memory           |        0|    -|      12|      3|    -|
 |Multiplexer      |        -|    -|       -|    546|    -|
-|Register         |        -|    -|     914|     32|    -|
+|Register         |        -|    -|     915|     32|    -|
 +-----------------+---------+-----+--------+-------+-----+
-|Total            |        0|    1|     992|    711|    0|
+|Total            |        0|    1|     994|    711|    0|
 +-----------------+---------+-----+--------+-------+-----+
 |Available        |      280|  220|  106400|  53200|    0|
 +-----------------+---------+-----+--------+-------+-----+
@@ -73,8 +73,8 @@
     +---------------------------+-----------------------+---------+----+----+----+-----+
     |          Instance         |         Module        | BRAM_18K| DSP| FF | LUT| URAM|
     +---------------------------+-----------------------+---------+----+----+----+-----+
-    |mul_16s_11s_26_2_1_U83     |mul_16s_11s_26_2_1     |        0|   1|  67|   2|    0|
-    |sparsemux_33_4_16_1_1_U82  |sparsemux_33_4_16_1_1  |        0|   0|   0|  65|    0|
+    |mul_16s_12s_26_2_1_U84     |mul_16s_12s_26_2_1     |        0|   1|  67|   2|    0|
+    |sparsemux_33_4_16_1_1_U83  |sparsemux_33_4_16_1_1  |        0|   0|   0|  65|    0|
     +---------------------------+-----------------------+---------+----+----+----+-----+
     |Total                      |                       |        0|   1|  67|  67|    0|
     +---------------------------+-----------------------+---------+----+----+----+-----+
@@ -86,9 +86,9 @@
     +-------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
     | Memory|                                     Module                                     | BRAM_18K| FF | LUT| URAM| Words| Bits| Banks| W*Bits*Banks|
     +-------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
-    |w6_U   |dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R  |        0|  11|   3|    0|    16|   11|     1|          176|
+    |w6_U   |dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R  |        0|  12|   3|    0|    16|   12|     1|          192|
     +-------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
-    |Total  |                                                                                |        0|  11|   3|    0|    16|   11|     1|          176|
+    |Total  |                                                                                |        0|  12|   3|    0|    16|   12|     1|          192|
     +-------+--------------------------------------------------------------------------------+---------+----+----+-----+------+-----+------+-------------+
 
     * FIFO: 
@@ -247,10 +247,10 @@
     |phi_ln45_reg_186_pp0_iter1_reg                 |   4|   0|    4|          0|
     |start_once_reg                                 |   1|   0|    1|          0|
     |trunc_ln3_reg_1018                             |  16|   0|   16|          0|
-    |w_reg_1003                                     |  11|   0|   11|          0|
+    |w_reg_1003                                     |  12|   0|   12|          0|
     |icmp_ln42_reg_909                              |  64|  32|    1|          0|
     +-----------------------------------------------+----+----+-----+-----------+
-    |Total                                          | 914|  32|  851|          0|
+    |Total                                          | 915|  32|  852|          0|
     +-----------------------------------------------+----+----+-----+-----------+
 
 
@@ -362,8 +362,8 @@ ST_3 : Operation 32 [1/1] (0.00ns)   --->   "%data_45 = partselect i16 @_ssdm_op
 ST_3 : Operation 33 [1/1] (0.00ns)   --->   "%data_46 = partselect i16 @_ssdm_op_PartSelect.i16.i256.i32.i32, i256 %layer5_out_read, i32 240, i32 255" [firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93]   --->   Operation 33 'partselect' 'data_46' <Predicate = (do_init)> <Delay = 0.00>
 ST_3 : Operation 34 [1/1] (1.58ns)   --->   "%br_ln42 = br void %for.body7.i.i.i.split" [firmware/nnet_utils/nnet_dense_resource.h:42->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 34 'br' 'br_ln42' <Predicate = (do_init)> <Delay = 1.58>
 ST_3 : Operation 35 [1/1] (0.00ns)   --->   "%zext_ln42 = zext i4 %phi_ln45" [firmware/nnet_utils/nnet_dense_resource.h:42->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 35 'zext' 'zext_ln42' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 36 [1/1] (0.00ns)   --->   "%w6_addr = getelementptr i11 %w6, i64 0, i64 %zext_ln42" [firmware/nnet_utils/nnet_dense_resource.h:55->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 36 'getelementptr' 'w6_addr' <Predicate = true> <Delay = 0.00>
-ST_3 : Operation 37 [2/2] (2.32ns)   --->   "%w = load i4 %w6_addr" [firmware/nnet_utils/nnet_dense_resource.h:55->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 37 'load' 'w' <Predicate = true> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 95 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 16> <ROM>
+ST_3 : Operation 36 [1/1] (0.00ns)   --->   "%w6_addr = getelementptr i12 %w6, i64 0, i64 %zext_ln42" [firmware/nnet_utils/nnet_dense_resource.h:55->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 36 'getelementptr' 'w6_addr' <Predicate = true> <Delay = 0.00>
+ST_3 : Operation 37 [2/2] (2.32ns)   --->   "%w = load i4 %w6_addr" [firmware/nnet_utils/nnet_dense_resource.h:55->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 37 'load' 'w' <Predicate = true> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 95 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 16> <ROM>
 
 State 4 <SV = 3> <Delay = 3.65>
 ST_4 : Operation 38 [1/1] (0.00ns)   --->   "%data_pack_78_rewind = phi i16 0, void %entry, i16 %data_pack_78_phi, void %for.body7.i.i.i.split, i16 0, void %for.body39.i.i.i" [firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93]   --->   Operation 38 'phi' 'data_pack_78_rewind' <Predicate = true> <Delay = 0.00>
@@ -400,11 +400,11 @@ ST_4 : Operation 68 [1/1] (0.00ns)   --->   "%data_pack_65_phi = phi i16 %data_3
 ST_4 : Operation 69 [1/1] (0.00ns)   --->   "%data_pack_64_phi = phi i16 %data_32, void %rewind_init, i16 %data_pack_64_rewind, void %rewind_header"   --->   Operation 69 'phi' 'data_pack_64_phi' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 70 [1/1] (0.00ns)   --->   "%p_phi = phi i16 %data, void %rewind_init, i16 %p_rewind, void %rewind_header"   --->   Operation 70 'phi' 'p_phi' <Predicate = true> <Delay = 0.00>
 ST_4 : Operation 71 [1/1] (2.06ns)   --->   "%a = sparsemux i16 @_ssdm_op_SparseMux.ap_auto.16i16.i16.i4, i4 0, i16 %p_phi, i4 1, i16 %data_pack_64_phi, i4 2, i16 %data_pack_65_phi, i4 3, i16 %data_pack_66_phi, i4 4, i16 %data_pack_67_phi, i4 5, i16 %data_pack_68_phi, i4 6, i16 %data_pack_69_phi, i4 7, i16 %data_pack_70_phi, i4 8, i16 %data_pack_71_phi, i4 9, i16 %data_pack_72_phi, i4 10, i16 %data_pack_73_phi, i4 11, i16 %data_pack_74_phi, i4 12, i16 %data_pack_75_phi, i4 13, i16 %data_pack_76_phi, i4 14, i16 %data_pack_77_phi, i4 15, i16 %data_pack_78_phi, i16 0, i4 %phi_ln45" [firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93]   --->   Operation 71 'sparsemux' 'a' <Predicate = true> <Delay = 2.06> <CoreInst = "SparseMux">   --->   Core 135 'SparseMux' <Latency = 0> <II = 1> <Delay = 2.06> <FuncUnit> <Opcode : 'sparsemux'> <InPorts = 2> <OutPorts = 1>
-ST_4 : Operation 72 [1/2] (2.32ns)   --->   "%w = load i4 %w6_addr" [firmware/nnet_utils/nnet_dense_resource.h:55->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 72 'load' 'w' <Predicate = true> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 95 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 11> <Depth = 16> <ROM>
+ST_4 : Operation 72 [1/2] (2.32ns)   --->   "%w = load i4 %w6_addr" [firmware/nnet_utils/nnet_dense_resource.h:55->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 72 'load' 'w' <Predicate = true> <Delay = 2.32> <CoreInst = "ROM">   --->   Core 95 'ROM' <Latency = 1> <II = 1> <Delay = 2.32> <Storage> <Opcode : 'load'> <Ports = 0> <Width = 12> <Depth = 16> <ROM>
 
 State 5 <SV = 4> <Delay = 3.34>
 ST_5 : Operation 73 [1/1] (0.00ns)   --->   "%sext_ln53 = sext i16 %a" [firmware/nnet_utils/nnet_dense_resource.h:53->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 73 'sext' 'sext_ln53' <Predicate = true> <Delay = 0.00>
-ST_5 : Operation 74 [1/1] (0.00ns)   --->   "%sext_ln53_1 = sext i11 %w" [firmware/nnet_utils/nnet_dense_resource.h:53->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 74 'sext' 'sext_ln53_1' <Predicate = true> <Delay = 0.00>
+ST_5 : Operation 74 [1/1] (0.00ns)   --->   "%sext_ln53_1 = sext i12 %w" [firmware/nnet_utils/nnet_dense_resource.h:53->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 74 'sext' 'sext_ln53_1' <Predicate = true> <Delay = 0.00>
 ST_5 : Operation 75 [2/2] (3.34ns)   --->   "%mul_ln53 = mul i26 %sext_ln53, i26 %sext_ln53_1" [firmware/nnet_utils/nnet_dense_resource.h:53->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 75 'mul' 'mul_ln53' <Predicate = true> <Delay = 3.34> <CoreInst = "Multiplier">   --->   Core 3 'Multiplier' <Latency = 1> <II = 1> <Delay = 3.34> <FuncUnit> <Opcode : 'mul'> <InPorts = 2> <OutPorts = 1>
 
 State 6 <SV = 5> <Delay = 3.34>
@@ -412,7 +412,7 @@ ST_6 : Operation 76 [1/2] (3.34ns)   --->   "%mul_ln53 = mul i26 %sext_ln53, i26
 ST_6 : Operation 77 [1/1] (0.00ns)   --->   "%trunc_ln3 = partselect i16 @_ssdm_op_PartSelect.i16.i26.i32.i32, i26 %mul_ln53, i32 10, i32 25" [firmware/nnet_utils/nnet_dense_resource.h:53->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 77 'partselect' 'trunc_ln3' <Predicate = true> <Delay = 0.00>
 
 State 7 <SV = 6> <Delay = 4.26>
-ST_7 : Operation 78 [1/1] (0.00ns)   --->   "%conv_i2_i_i_i_i264 = phi i16 93, void %entry, i16 %res_pack, void %for.body7.i.i.i.split, i16 93, void %for.body39.i.i.i"   --->   Operation 78 'phi' 'conv_i2_i_i_i_i264' <Predicate = true> <Delay = 0.00>
+ST_7 : Operation 78 [1/1] (0.00ns)   --->   "%conv_i2_i_i_i_i264 = phi i16 102, void %entry, i16 %res_pack, void %for.body7.i.i.i.split, i16 102, void %for.body39.i.i.i"   --->   Operation 78 'phi' 'conv_i2_i_i_i_i264' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 79 [1/1] (0.00ns)   --->   "%specpipeline_ln43 = specpipeline void @_ssdm_op_SpecPipeline, i32 1, i32 0, i32 0, i32 1, void @empty_1" [firmware/nnet_utils/nnet_dense_resource.h:43->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 79 'specpipeline' 'specpipeline_ln43' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 80 [1/1] (0.00ns)   --->   "%speclooptripcount_ln45 = speclooptripcount void @_ssdm_op_SpecLoopTripCount, i64 16, i64 16, i64 16" [firmware/nnet_utils/nnet_dense_resource.h:45->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 80 'speclooptripcount' 'speclooptripcount_ln45' <Predicate = true> <Delay = 0.00>
 ST_7 : Operation 81 [1/1] (0.00ns)   --->   "%specloopname_ln42 = specloopname void @_ssdm_op_SpecLoopName, void @empty_4" [firmware/nnet_utils/nnet_dense_resource.h:42->firmware/nnet_utils/nnet_dense_resource.h:240->firmware/nnet_utils/nnet_dense_stream.h:24->firmware/nnet_utils/nnet_dense_stream.h:97]   --->   Operation 81 'specloopname' 'specloopname_ln42' <Predicate = true> <Delay = 0.00>
@@ -1197,7 +1197,7 @@ return_ln101           (return           ) [ 00000000]
 
 <comp id="157" class="1004" name="w6_addr_gep_fu_157">
 <pin_list>
-<pin id="158" dir="0" index="0" bw="11" slack="0"/>
+<pin id="158" dir="0" index="0" bw="12" slack="0"/>
 <pin id="159" dir="0" index="1" bw="1" slack="0"/>
 <pin id="160" dir="0" index="2" bw="4" slack="0"/>
 <pin id="161" dir="1" index="3" bw="4" slack="0"/>
@@ -1211,9 +1211,9 @@ return_ln101           (return           ) [ 00000000]
 <comp id="164" class="1004" name="grp_access_fu_164">
 <pin_list>
 <pin id="165" dir="0" index="0" bw="4" slack="0"/>
-<pin id="166" dir="0" index="1" bw="11" slack="2147483647"/>
+<pin id="166" dir="0" index="1" bw="12" slack="2147483647"/>
 <pin id="167" dir="0" index="2" bw="0" slack="2147483647"/>
-<pin id="168" dir="1" index="3" bw="11" slack="1"/>
+<pin id="168" dir="1" index="3" bw="12" slack="1"/>
 </pin_list>
 <bind>
 <opcode="load(27) " fcode="load"/>
@@ -2413,7 +2413,7 @@ return_ln101           (return           ) [ 00000000]
 
 <comp id="877" class="1004" name="sext_ln53_1_fu_877">
 <pin_list>
-<pin id="878" dir="0" index="0" bw="11" slack="1"/>
+<pin id="878" dir="0" index="0" bw="12" slack="1"/>
 <pin id="879" dir="1" index="1" bw="26" slack="0"/>
 </pin_list>
 <bind>
@@ -2425,7 +2425,7 @@ return_ln101           (return           ) [ 00000000]
 <comp id="880" class="1004" name="grp_fu_880">
 <pin_list>
 <pin id="881" dir="0" index="0" bw="16" slack="0"/>
-<pin id="882" dir="0" index="1" bw="11" slack="0"/>
+<pin id="882" dir="0" index="1" bw="12" slack="0"/>
 <pin id="883" dir="1" index="2" bw="26" slack="0"/>
 </pin_list>
 <bind>
@@ -2672,8 +2672,8 @@ return_ln101           (return           ) [ 00000000]
 
 <comp id="1003" class="1005" name="w_reg_1003">
 <pin_list>
-<pin id="1004" dir="0" index="0" bw="11" slack="1"/>
-<pin id="1005" dir="1" index="1" bw="11" slack="1"/>
+<pin id="1004" dir="0" index="0" bw="12" slack="1"/>
+<pin id="1005" dir="1" index="1" bw="12" slack="1"/>
 </pin_list>
 <bind>
 <opset="w "/>
@@ -3435,9 +3435,9 @@ N/A
 |     sext_ln53_reg_1008    |   26   |
 |     trunc_ln3_reg_1018    |   16   |
 |      w6_addr_reg_993      |    4   |
-|         w_reg_1003        |   11   |
+|         w_reg_1003        |   12   |
 +---------------------------+--------+
-|           Total           |   909  |
+|           Total           |   910  |
 +---------------------------+--------+
 
 * Multiplexer (MUX) list: 
@@ -3448,9 +3448,9 @@ N/A
 |  do_init_reg_170  |  p0  |   2  |   1  |    2   ||    9    |
 |  phi_ln45_reg_186 |  p0  |   2  |   4  |    8   ||    9    |
 |     grp_fu_880    |  p0  |   2  |  16  |   32   ||    9    |
-|     grp_fu_880    |  p1  |   2  |  11  |   22   ||    9    |
+|     grp_fu_880    |  p1  |   2  |  12  |   24   ||    9    |
 |-------------------|------|------|------|--------||---------||---------|
-|       Total       |      |      |      |   72   ||   7.94  ||    45   |
+|       Total       |      |      |      |   74   ||   7.94  ||    45   |
 |-------------------|------|------|------|--------||---------||---------|
 
 
@@ -3462,7 +3462,7 @@ N/A
 |  Function |    1   |    -   |   67   |   116  |
 |   Memory  |    -   |    -   |    -   |    -   |
 |Multiplexer|    -   |    7   |    -   |   45   |
-|  Register |    -   |    -   |   909  |    -   |
+|  Register |    -   |    -   |   910  |    -   |
 +-----------+--------+--------+--------+--------+
-|   Total   |    1   |    7   |   976  |   161  |
+|   Total   |    1   |    7   |   977  |   161  |
 +-----------+--------+--------+--------+--------+

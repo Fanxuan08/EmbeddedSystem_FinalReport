@@ -8,7 +8,7 @@ module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s
     address0, ce0, q0, 
     reset, clk);
 
-parameter DataWidth = 11;
+parameter DataWidth = 12;
 parameter AddressWidth = 4;
 parameter AddressRange = 16;
  

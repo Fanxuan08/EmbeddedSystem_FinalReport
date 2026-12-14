@@ -1,18 +1,28 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"1.55103",
-   "Default View_TopLeft":"10,-183",
+   "Default View_ScaleFactor":"1.19144",
+   "Default View_TopLeft":"-315,3",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
 #  -string -flagsOSRD
-preplace port DDR -pg 1 -lvl 3 -x 760 -y -30 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -lvl 3 -x 760 -y -10 -defaultsOSRD
-preplace inst processing_system7_0 -pg 1 -lvl 2 -x 540 -y 20 -defaultsOSRD
-preplace inst myproject_0 -pg 1 -lvl 1 -x 170 -y 30 -defaultsOSRD
-preplace netloc processing_system7_0_DDR 1 2 1 NJ -30
-preplace netloc processing_system7_0_FIXED_IO 1 2 1 NJ -10
-levelinfo -pg 1 0 170 540 760
-pagesize -pg 1 -db -bbox -sgen 0 -90 880 330
+preplace port DDR -pg 1 -lvl 3 -x 810 -y 60 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 3 -x 810 -y 80 -defaultsOSRD
+preplace port port-id_ap_start_0 -pg 1 -lvl 0 -x 0 -y 310 -defaultsOSRD
+preplace port port-id_input_1_ap_vld_0 -pg 1 -lvl 0 -x 0 -y 330 -defaultsOSRD
+preplace portBus input_1_0 -pg 1 -lvl 0 -x 0 -y 390 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 2 -x 580 -y 110 -defaultsOSRD
+preplace inst myproject_0 -pg 1 -lvl 2 -x 580 -y 340 -defaultsOSRD
+preplace inst rst_hello_0 -pg 1 -lvl 1 -x 200 -y 120 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 3 30 20 380 230 790
+preplace netloc ap_start_0_1 1 0 2 NJ 310 NJ
+preplace netloc input_1_ap_vld_0_1 1 0 2 NJ 330 NJ
+preplace netloc input_1_0_1 1 0 2 NJ 390 NJ
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 3 30 220 NJ 220 780
+preplace netloc rst_hello_0_peripheral_reset 1 1 1 370 120n
+preplace netloc processing_system7_0_DDR 1 2 1 NJ 60
+preplace netloc processing_system7_0_FIXED_IO 1 2 1 NJ 80
+levelinfo -pg 1 0 200 580 810
+pagesize -pg 1 -db -bbox -sgen -170 0 930 450
 "
 }
 {

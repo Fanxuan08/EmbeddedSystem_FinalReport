@@ -5,7 +5,7 @@ if {${::AESL::PGuard_rtl_comp_handler}} {
 }
 
 
-set name myproject_mul_16s_11s_26_2_1
+set name myproject_mul_16s_13s_26_2_1
 if {${::AESL::PGuard_rtl_comp_handler}} {
 	::AP::rtl_comp_handler $name BINDTYPE {op} TYPE {mul} IMPL {auto} LATENCY 1 ALLOW_PRAGMA 1
 }

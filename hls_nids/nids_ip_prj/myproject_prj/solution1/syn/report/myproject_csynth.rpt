@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'myproject'
 ================================================================
-* Date:           Thu Dec 10 14:30:06 2026
+* Date:           Thu Dec 10 17:26:38 2026
 
 * Version:        2023.2 (Build 4023990 on Oct 11 2023)
 * Project:        myproject_prj
@@ -61,12 +61,12 @@
 |DSP              |        -|    -|       -|      -|    -|
 |Expression       |        -|    -|       0|      2|    -|
 |FIFO             |        -|    -|     495|    340|    -|
-|Instance         |       33|   65|   11317|   7053|    -|
+|Instance         |       33|   65|   11415|   7053|    -|
 |Memory           |        -|    -|       -|      -|    -|
 |Multiplexer      |        -|    -|       -|      -|    -|
 |Register         |        -|    -|       -|      -|    -|
 +-----------------+---------+-----+--------+-------+-----+
-|Total            |       33|   65|   11812|   7395|    0|
+|Total            |       33|   65|   11910|   7395|    0|
 +-----------------+---------+-----+--------+-------+-----+
 |Available        |      280|  220|  106400|  53200|    0|
 +-----------------+---------+-----+--------+-------+-----+
@@ -78,14 +78,14 @@
     +-----------------------------------------------------------------------+----------------------------------------------------------------------+---------+----+------+------+-----+
     |                                Instance                               |                                Module                                | BRAM_18K| DSP|  FF  |  LUT | URAM|
     +-----------------------------------------------------------------------+----------------------------------------------------------------------+---------+----+------+------+-----+
-    |dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0      |dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s      |       16|  32|  4300|  2098|    0|
-    |dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0       |dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s       |        0|   1|   992|   711|    0|
-    |dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0      |dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s      |       16|  32|  5176|  2121|    0|
+    |dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0      |dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s      |       16|  32|  4364|  2098|    0|
+    |dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0       |dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s       |        0|   1|   994|   711|    0|
+    |dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0      |dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s      |       16|  32|  5208|  2121|    0|
     |relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0  |relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s  |        0|   0|   260|   660|    0|
     |relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0  |relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s  |        0|   0|   516|  1268|    0|
     |sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0          |sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s          |        1|   0|    73|   195|    0|
     +-----------------------------------------------------------------------+----------------------------------------------------------------------+---------+----+------+------+-----+
-    |Total                                                                  |                                                                      |       33|  65| 11317|  7053|    0|
+    |Total                                                                  |                                                                      |       33|  65| 11415|  7053|    0|
     +-----------------------------------------------------------------------+----------------------------------------------------------------------+---------+----+------+------+-----+
 
     * DSP: 

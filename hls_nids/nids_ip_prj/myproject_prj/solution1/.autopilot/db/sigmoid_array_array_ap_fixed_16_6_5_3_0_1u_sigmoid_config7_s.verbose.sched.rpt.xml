@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s'" level="0">
-<item name = "Date">Thu Dec 10 14:29:58 2026
+<item name = "Date">Thu Dec 10 17:26:29 2026
 </item>
 <item name = "Version">2023.2 (Build 4023990 on Oct 11 2023)</item>
 <item name = "Project">myproject_prj</item>

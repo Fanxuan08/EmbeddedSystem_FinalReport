@@ -78,7 +78,7 @@ reg    ap_enable_reg_pp0_iter5;
 reg    ap_block_pp0_stage0_11001;
 wire   [3:0] w6_address0;
 reg    w6_ce0;
-wire   [10:0] w6_q0;
+wire   [11:0] w6_q0;
 reg    layer5_out_blk_n;
 wire    ap_block_pp0_stage0;
 reg    layer6_out_blk_n;
@@ -110,7 +110,7 @@ reg   [0:0] icmp_ln42_reg_909_pp0_iter3_reg;
 wire   [15:0] data_fu_643_p1;
 wire   [15:0] a_fu_802_p35;
 reg  signed [15:0] a_reg_998;
-reg  signed [10:0] w_reg_1003;
+reg  signed [11:0] w_reg_1003;
 reg   [15:0] trunc_ln3_reg_1018;
 wire   [15:0] res_pack_fu_896_p2;
 reg    ap_block_state1;
@@ -227,7 +227,7 @@ initial begin
 end
 
 myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R #(
-    .DataWidth( 11 ),
+    .DataWidth( 12 ),
     .AddressRange( 16 ),
     .AddressWidth( 4 ))
 w6_U(
@@ -276,7 +276,7 @@ myproject_sparsemux_33_4_16_1_1 #(
     .def_WIDTH( 16 ),
     .sel_WIDTH( 4 ),
     .dout_WIDTH( 16 ))
-sparsemux_33_4_16_1_1_U82(
+sparsemux_33_4_16_1_1_U83(
     .din0(ap_phi_mux_p_phi_phi_fu_609_p4),
     .din1(ap_phi_mux_data_pack_64_phi_phi_fu_597_p4),
     .din2(ap_phi_mux_data_pack_65_phi_phi_fu_585_p4),
@@ -298,13 +298,13 @@ sparsemux_33_4_16_1_1_U82(
     .dout(a_fu_802_p35)
 );
 
-myproject_mul_16s_11s_26_2_1 #(
+myproject_mul_16s_12s_26_2_1 #(
     .ID( 1 ),
     .NUM_STAGE( 2 ),
     .din0_WIDTH( 16 ),
-    .din1_WIDTH( 11 ),
+    .din1_WIDTH( 12 ),
     .dout_WIDTH( 26 ))
-mul_16s_11s_26_2_1_U83(
+mul_16s_12s_26_2_1_U84(
     .clk(ap_clk),
     .reset(ap_rst),
     .din0(a_reg_998),
@@ -563,7 +563,7 @@ always @ (posedge ap_clk) begin
     if (((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter5 == 1'b1) & (icmp_ln42_reg_909_pp0_iter4_reg == 1'd0))) begin
         conv_i2_i_i_i_i264_reg_617 <= res_pack_fu_896_p2;
     end else if ((((1'b0 == ap_block_pp0_stage0_11001) & (ap_enable_reg_pp0_iter5 == 1'b1) & (icmp_ln42_reg_909_pp0_iter4_reg == 1'd1)) | ((1'b0 == ap_block_state1) & (1'b1 == ap_CS_fsm_state1)))) begin
-        conv_i2_i_i_i_i264_reg_617 <= 16'd93;
+        conv_i2_i_i_i_i264_reg_617 <= 16'd102;
     end
 end
 

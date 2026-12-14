@@ -38,11 +38,11 @@ def load_keras3_mlp_in_keras2(keras_path):
             )
             dense_names.append(lcfg["name"])
         else:
-            print(f"[注意] 跳過非 Dense 層: {cls_name} ({lcfg.get('name')})")
+            print(f"[Notice] Skipping non-Dense layer: {cls_name} ({lcfg.get('name')})")
 
     model = tf.keras.Sequential(keras2_layers)
 
-    # 收集 h5 內所有含 vars 的權重組，依形狀 (shape) 配對回對應 Dense 層
+    # Collect all weight groups containing 'vars' in the h5 file and match them to the corresponding Dense layers by shape
     with h5py.File(weights_path, "r") as f:
         layers_grp = f["layers"]
         candidates = []
@@ -61,20 +61,20 @@ def load_keras3_mlp_in_keras2(keras_path):
                 if idx not in used and [w.shape for w in w_list] == expected_shapes:
                     layer.set_weights(w_list)
                     used.add(idx)
-                    print(f"權重載入成功: {layer_name} <- {k} {expected_shapes}")
+                    print(f"Weights loaded successfully: {layer_name} <- {k} {expected_shapes}")
                     matched = True
                     break
             if not matched:
-                raise RuntimeError(f"找不到符合 {layer_name} 形狀 {expected_shapes} 的權重！")
+                raise RuntimeError(f"No weights found matching {layer_name} with shape {expected_shapes}!")
 
     return model
 
 
-# 1. 載入並檢查架構與參數量
+# 1. Load and inspect architecture and parameter count
 model = load_keras3_mlp_in_keras2("nids_mlp_float.keras")
 model.summary()
 
-# 2. 載入測試集，驗證 Macro F1
+# 2. Load test set and verify Macro F1
 X_test = np.load("board_test_data/X_test.npy").astype(np.float32)
 y_test = np.load("board_test_data/y_test.npy").astype(np.int32)
 sw_preds = np.load("board_test_data/sw_preds.npy").astype(np.int32)
@@ -84,11 +84,11 @@ macro_f1 = f1_score(y_test, sw_preds, average="macro")
 print(f"\n[sw_preds.npy] Accuracy: {acc:.4f} | Macro F1: {macro_f1:.4f}")
 print(classification_report(y_test, sw_preds, digits=4))
 
-# 確認本機重建後的模型輸出機率範圍正常
+# Verify that the locally reconstructed model outputs probabilities in a normal range
 raw_prob = model.predict(X_test[:5], verbose=0).ravel()
-print("重建模型前 5 筆輸出機率:", np.round(raw_prob, 4))
+print("First 5 output probabilities from reconstructed model:", np.round(raw_prob, 4))
 
-# 3. 轉成 Vitis HLS 專案（沿用驗證過的最佳資源設定）
+# 3. Convert to Vitis HLS project (reusing verified optimal resource settings)
 config = hls4ml.utils.config_from_keras_model(model, granularity="model")
 config["Model"]["Precision"] = "ap_fixed<16,6>"
 config["Model"]["Strategy"] = "Resource"
@@ -103,4 +103,4 @@ hls_model = hls4ml.converters.convert_from_keras_model(
     backend="Vitis",
 )
 hls_model.write()
-print("完成！已使用新版模型重新產出 nids_ip_prj。")
+print("Done! Successfully regenerated nids_ip_prj using the updated model.")

@@ -45,7 +45,7 @@ architecture behav of myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3
     constant ap_const_lv1_0 : STD_LOGIC_VECTOR (0 downto 0) := "0";
     constant ap_const_boolean_0 : BOOLEAN := false;
     constant ap_const_lv4_0 : STD_LOGIC_VECTOR (3 downto 0) := "0000";
-    constant ap_const_lv16_5D : STD_LOGIC_VECTOR (15 downto 0) := "0000000001011101";
+    constant ap_const_lv16_66 : STD_LOGIC_VECTOR (15 downto 0) := "0000000001100110";
     constant ap_const_lv4_1 : STD_LOGIC_VECTOR (3 downto 0) := "0001";
     constant ap_const_lv4_F : STD_LOGIC_VECTOR (3 downto 0) := "1111";
     constant ap_const_lv32_10 : STD_LOGIC_VECTOR (31 downto 0) := "00000000000000000000000000010000";
@@ -105,7 +105,7 @@ attribute shreg_extract : string;
     signal ap_block_pp0_stage0_11001 : BOOLEAN;
     signal w6_address0 : STD_LOGIC_VECTOR (3 downto 0);
     signal w6_ce0 : STD_LOGIC;
-    signal w6_q0 : STD_LOGIC_VECTOR (10 downto 0);
+    signal w6_q0 : STD_LOGIC_VECTOR (11 downto 0);
     signal layer5_out_blk_n : STD_LOGIC;
     signal ap_block_pp0_stage0 : BOOLEAN;
     signal layer6_out_blk_n : STD_LOGIC;
@@ -137,7 +137,7 @@ attribute shreg_extract : string;
     signal data_fu_643_p1 : STD_LOGIC_VECTOR (15 downto 0);
     signal a_fu_802_p35 : STD_LOGIC_VECTOR (15 downto 0);
     signal a_reg_998 : STD_LOGIC_VECTOR (15 downto 0);
-    signal w_reg_1003 : STD_LOGIC_VECTOR (10 downto 0);
+    signal w_reg_1003 : STD_LOGIC_VECTOR (11 downto 0);
     signal trunc_ln3_reg_1018 : STD_LOGIC_VECTOR (15 downto 0);
     signal res_pack_fu_896_p2 : STD_LOGIC_VECTOR (15 downto 0);
     signal ap_block_state1 : BOOLEAN;
@@ -303,7 +303,7 @@ attribute shreg_extract : string;
     end component;
 
 
-    component myproject_mul_16s_11s_26_2_1 IS
+    component myproject_mul_16s_12s_26_2_1 IS
     generic (
         ID : INTEGER;
         NUM_STAGE : INTEGER;
@@ -314,7 +314,7 @@ attribute shreg_extract : string;
         clk : IN STD_LOGIC;
         reset : IN STD_LOGIC;
         din0 : IN STD_LOGIC_VECTOR (15 downto 0);
-        din1 : IN STD_LOGIC_VECTOR (10 downto 0);
+        din1 : IN STD_LOGIC_VECTOR (11 downto 0);
         ce : IN STD_LOGIC;
         dout : OUT STD_LOGIC_VECTOR (25 downto 0) );
     end component;
@@ -330,7 +330,7 @@ attribute shreg_extract : string;
         reset : IN STD_LOGIC;
         address0 : IN STD_LOGIC_VECTOR (3 downto 0);
         ce0 : IN STD_LOGIC;
-        q0 : OUT STD_LOGIC_VECTOR (10 downto 0) );
+        q0 : OUT STD_LOGIC_VECTOR (11 downto 0) );
     end component;
 
 
@@ -338,7 +338,7 @@ attribute shreg_extract : string;
 begin
     w6_U : component myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R
     generic map (
-        DataWidth => 11,
+        DataWidth => 12,
         AddressRange => 16,
         AddressWidth => 4)
     port map (
@@ -348,7 +348,7 @@ begin
         ce0 => w6_ce0,
         q0 => w6_q0);
 
-    sparsemux_33_4_16_1_1_U82 : component myproject_sparsemux_33_4_16_1_1
+    sparsemux_33_4_16_1_1_U83 : component myproject_sparsemux_33_4_16_1_1
     generic map (
         ID => 1,
         NUM_STAGE => 1,
@@ -408,12 +408,12 @@ begin
         sel => phi_ln45_reg_186_pp0_iter1_reg,
         dout => a_fu_802_p35);
 
-    mul_16s_11s_26_2_1_U83 : component myproject_mul_16s_11s_26_2_1
+    mul_16s_12s_26_2_1_U84 : component myproject_mul_16s_12s_26_2_1
     generic map (
         ID => 1,
         NUM_STAGE => 2,
         din0_WIDTH => 16,
-        din1_WIDTH => 11,
+        din1_WIDTH => 12,
         dout_WIDTH => 26)
     port map (
         clk => ap_clk,
@@ -759,7 +759,7 @@ begin
             if (((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_enable_reg_pp0_iter5 = ap_const_logic_1) and (icmp_ln42_reg_909_pp0_iter4_reg = ap_const_lv1_0))) then 
                 conv_i2_i_i_i_i264_reg_617 <= res_pack_fu_896_p2;
             elsif ((((ap_const_boolean_0 = ap_block_pp0_stage0_11001) and (ap_enable_reg_pp0_iter5 = ap_const_logic_1) and (icmp_ln42_reg_909_pp0_iter4_reg = ap_const_lv1_1)) or ((ap_const_boolean_0 = ap_block_state1) and (ap_const_logic_1 = ap_CS_fsm_state1)))) then 
-                conv_i2_i_i_i_i264_reg_617 <= ap_const_lv16_5D;
+                conv_i2_i_i_i_i264_reg_617 <= ap_const_lv16_66;
             end if; 
         end if;
     end process;

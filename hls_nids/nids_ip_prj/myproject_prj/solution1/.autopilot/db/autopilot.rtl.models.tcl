@@ -2,7 +2,7 @@ set SynModuleInfo {
   {SRCNAME dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2> MODELNAME dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s RTLNAME myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s
     SUBMODULES {
       {MODELNAME myproject_sparsemux_29_4_16_1_1 RTLNAME myproject_sparsemux_29_4_16_1_1 BINDTYPE op TYPE sparsemux IMPL auto}
-      {MODELNAME myproject_mul_16s_11s_26_2_1 RTLNAME myproject_mul_16s_11s_26_2_1 BINDTYPE op TYPE mul IMPL auto LATENCY 1 ALLOW_PRAGMA 1}
+      {MODELNAME myproject_mul_16s_13s_26_2_1 RTLNAME myproject_mul_16s_13s_26_2_1 BINDTYPE op TYPE mul IMPL auto LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R RTLNAME myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R BINDTYPE storage TYPE rom IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
       {MODELNAME myproject_regslice_both RTLNAME myproject_regslice_both BINDTYPE interface TYPE interface_regslice INSTNAME myproject_regslice_both_U}
     }
@@ -11,6 +11,7 @@ set SynModuleInfo {
   {SRCNAME dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4> MODELNAME dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s RTLNAME myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s
     SUBMODULES {
       {MODELNAME myproject_sparsemux_33_4_16_1_1 RTLNAME myproject_sparsemux_33_4_16_1_1 BINDTYPE op TYPE sparsemux IMPL auto}
+      {MODELNAME myproject_mul_16s_12s_26_2_1 RTLNAME myproject_mul_16s_12s_26_2_1 BINDTYPE op TYPE mul IMPL auto LATENCY 1 ALLOW_PRAGMA 1}
       {MODELNAME myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R RTLNAME myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R BINDTYPE storage TYPE rom IMPL auto LATENCY 2 ALLOW_PRAGMA 1}
     }
   }

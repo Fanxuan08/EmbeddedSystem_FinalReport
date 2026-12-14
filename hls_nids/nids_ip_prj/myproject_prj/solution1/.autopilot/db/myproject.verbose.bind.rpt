@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'myproject'
 ================================================================
-* Date:           Thu Dec 10 14:29:59 2026
+* Date:           Thu Dec 10 17:26:29 2026
 
 * Version:        2023.2 (Build 4023990 on Oct 11 2023)
 * Project:        myproject_prj
@@ -106,10 +106,10 @@ ST_1 : Operation 18 [1/1] (0.00ns)   --->   "%layer5_out = alloca i64 1"   ---> 
 ST_1 : Operation 19 [1/1] (0.00ns)   --->   "%layer6_out = alloca i64 1"   --->   Operation 19 'alloca' 'layer6_out' <Predicate = true> <Delay = 0.00> <CoreInst = "FIFO_SRL">   --->   Core 81 'FIFO_SRL' <Latency = 0> <II = 1> <Delay = 3.63> <Storage> <Opcode : 'read' 'write' 'nbread' 'nbwrite'> <Ports = 0> <Width = 16> <Depth = 1> <FIFO>
 
 State 2 <SV = 1> <Delay = 0.00>
-ST_2 : Operation 20 [2/2] (0.00ns)   --->   "%call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i11 %w2" [firmware/myproject.cpp:37]   --->   Operation 20 'call' 'call_ln37' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_2 : Operation 20 [2/2] (0.00ns)   --->   "%call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i13 %w2" [firmware/myproject.cpp:37]   --->   Operation 20 'call' 'call_ln37' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 3 <SV = 2> <Delay = 0.00>
-ST_3 : Operation 21 [1/2] (0.00ns)   --->   "%call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i11 %w2" [firmware/myproject.cpp:37]   --->   Operation 21 'call' 'call_ln37' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_3 : Operation 21 [1/2] (0.00ns)   --->   "%call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i13 %w2" [firmware/myproject.cpp:37]   --->   Operation 21 'call' 'call_ln37' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 4 <SV = 3> <Delay = 0.00>
 ST_4 : Operation 22 [2/2] (0.00ns)   --->   "%call_ln41 = call void @relu<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,32u>,relu_config3>, i512 %layer2_out, i512 %layer3_out" [firmware/myproject.cpp:41]   --->   Operation 22 'call' 'call_ln41' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
@@ -118,10 +118,10 @@ State 5 <SV = 4> <Delay = 0.00>
 ST_5 : Operation 23 [1/2] (0.00ns)   --->   "%call_ln41 = call void @relu<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,32u>,relu_config3>, i512 %layer2_out, i512 %layer3_out" [firmware/myproject.cpp:41]   --->   Operation 23 'call' 'call_ln41' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 6 <SV = 5> <Delay = 0.00>
-ST_6 : Operation 24 [2/2] (0.00ns)   --->   "%call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i11 %w4" [firmware/myproject.cpp:45]   --->   Operation 24 'call' 'call_ln45' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_6 : Operation 24 [2/2] (0.00ns)   --->   "%call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i12 %w4" [firmware/myproject.cpp:45]   --->   Operation 24 'call' 'call_ln45' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 7 <SV = 6> <Delay = 0.00>
-ST_7 : Operation 25 [1/2] (0.00ns)   --->   "%call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i11 %w4" [firmware/myproject.cpp:45]   --->   Operation 25 'call' 'call_ln45' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_7 : Operation 25 [1/2] (0.00ns)   --->   "%call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i12 %w4" [firmware/myproject.cpp:45]   --->   Operation 25 'call' 'call_ln45' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 8 <SV = 7> <Delay = 0.00>
 ST_8 : Operation 26 [2/2] (0.00ns)   --->   "%call_ln49 = call void @relu<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,16u>,relu_config5>, i256 %layer4_out, i256 %layer5_out" [firmware/myproject.cpp:49]   --->   Operation 26 'call' 'call_ln49' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
@@ -130,10 +130,10 @@ State 9 <SV = 8> <Delay = 0.00>
 ST_9 : Operation 27 [1/2] (0.00ns)   --->   "%call_ln49 = call void @relu<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,16u>,relu_config5>, i256 %layer4_out, i256 %layer5_out" [firmware/myproject.cpp:49]   --->   Operation 27 'call' 'call_ln49' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 10 <SV = 9> <Delay = 0.00>
-ST_10 : Operation 28 [2/2] (0.00ns)   --->   "%call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i11 %w6" [firmware/myproject.cpp:53]   --->   Operation 28 'call' 'call_ln53' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_10 : Operation 28 [2/2] (0.00ns)   --->   "%call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i12 %w6" [firmware/myproject.cpp:53]   --->   Operation 28 'call' 'call_ln53' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 11 <SV = 10> <Delay = 0.00>
-ST_11 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i11 %w6" [firmware/myproject.cpp:53]   --->   Operation 29 'call' 'call_ln53' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
+ST_11 : Operation 29 [1/2] (0.00ns)   --->   "%call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i12 %w6" [firmware/myproject.cpp:53]   --->   Operation 29 'call' 'call_ln53' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
 
 State 12 <SV = 11> <Delay = 0.00>
 ST_12 : Operation 30 [2/2] (0.00ns)   --->   "%call_ln55 = call void @sigmoid<array,array<ap_fixed<16,6,5,3,0>,1u>,sigmoid_config7>, i16 %layer6_out, i16 %layer7_out, i10 %sigmoid_table" [firmware/myproject.cpp:55]   --->   Operation 30 'call' 'call_ln55' <Predicate = true> <Delay = 0.00> <CoreType = "Generic">   --->   Core 0 '' <Latency = 0> <II = 1> <Delay = 1.00> <Generic> <Opcode : >
@@ -569,7 +569,7 @@ ret_ln57                  (ret                 ) [ 000000000000000]
 <pin id="85" dir="0" index="0" bw="0" slack="0"/>
 <pin id="86" dir="0" index="1" bw="224" slack="0"/>
 <pin id="87" dir="0" index="2" bw="512" slack="1"/>
-<pin id="88" dir="0" index="3" bw="11" slack="0"/>
+<pin id="88" dir="0" index="3" bw="13" slack="0"/>
 <pin id="89" dir="1" index="4" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -596,7 +596,7 @@ ret_ln57                  (ret                 ) [ 000000000000000]
 <pin id="100" dir="0" index="0" bw="0" slack="0"/>
 <pin id="101" dir="0" index="1" bw="512" slack="5"/>
 <pin id="102" dir="0" index="2" bw="256" slack="5"/>
-<pin id="103" dir="0" index="3" bw="11" slack="0"/>
+<pin id="103" dir="0" index="3" bw="12" slack="0"/>
 <pin id="104" dir="1" index="4" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -623,7 +623,7 @@ ret_ln57                  (ret                 ) [ 000000000000000]
 <pin id="114" dir="0" index="0" bw="0" slack="0"/>
 <pin id="115" dir="0" index="1" bw="256" slack="9"/>
 <pin id="116" dir="0" index="2" bw="16" slack="9"/>
-<pin id="117" dir="0" index="3" bw="11" slack="0"/>
+<pin id="117" dir="0" index="3" bw="12" slack="0"/>
 <pin id="118" dir="1" index="4" bw="0" slack="2147483647"/>
 </pin_list>
 <bind>
@@ -802,14 +802,14 @@ ret_ln57                  (ret                 ) [ 000000000000000]
 |----------|---------------------------------------------------------------------------------|---------|---------|---------|---------|
 | Operation|                                 Functional Unit                                 |   DSP   |  Delay  |    FF   |   LUT   |
 |----------|---------------------------------------------------------------------------------|---------|---------|---------|---------|
-|          |    grp_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_fu_84   |    32   | 155.624 |   6093  |   2161  |
+|          |    grp_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_fu_84   |    32   | 155.624 |   6157  |   2161  |
 |          |  grp_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s_fu_93 |    0    |    0    |   512   |   1216  |
-|   call   |    grp_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_fu_99   |    32   | 155.624 |   6270  |   1614  |
+|   call   |    grp_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_fu_99   |    32   | 155.624 |   6302  |   1614  |
 |          | grp_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s_fu_107 |    0    |    0    |   256   |   608   |
-|          |    grp_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_fu_113   |    1    |   7.94  |   976   |   161   |
+|          |    grp_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_fu_113   |    1    |   7.94  |   977   |   161   |
 |          |     grp_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_fu_121     |    0    |  3.176  |    92   |   143   |
 |----------|---------------------------------------------------------------------------------|---------|---------|---------|---------|
-|   Total  |                                                                                 |    65   | 322.364 |  14199  |   5903  |
+|   Total  |                                                                                 |    65   | 322.364 |  14296  |   5903  |
 |----------|---------------------------------------------------------------------------------|---------|---------|---------|---------|
 
 Memories:
@@ -819,9 +819,9 @@ Memories:
 |sigmoid_table|    1   |    0   |    0   |
 |      w2     |   16   |    0   |    0   |
 |      w4     |   16   |    0   |    0   |
-|      w6     |    0   |   11   |    3   |
+|      w6     |    0   |   12   |    3   |
 +-------------+--------+--------+--------+
-|    Total    |   33   |   11   |    3   |
+|    Total    |   33   |   12   |    3   |
 +-------------+--------+--------+--------+
 
 * Register list:
@@ -850,10 +850,10 @@ Memories:
 +-----------+--------+--------+--------+--------+--------+
 |           |  BRAM  |   DSP  |  Delay |   FF   |   LUT  |
 +-----------+--------+--------+--------+--------+--------+
-|  Function |    -   |   65   |   322  |  14199 |  5903  |
-|   Memory  |   33   |    -   |    -   |   11   |    3   |
+|  Function |    -   |   65   |   322  |  14296 |  5903  |
+|   Memory  |   33   |    -   |    -   |   12   |    3   |
 |Multiplexer|    -   |    -   |    -   |    -   |    -   |
 |  Register |    -   |    -   |    -   |  1552  |    -   |
 +-----------+--------+--------+--------+--------+--------+
-|   Total   |   33   |   65   |   322  |  15762 |  5906  |
+|   Total   |   33   |   65   |   322  |  15860 |  5906  |
 +-----------+--------+--------+--------+--------+--------+

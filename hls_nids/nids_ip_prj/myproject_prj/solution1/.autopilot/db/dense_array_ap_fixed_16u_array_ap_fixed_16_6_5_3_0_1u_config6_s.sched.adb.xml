@@ -504,9 +504,9 @@ for.body7.i.i.i.split:16 %zext_ln42 = zext i4 %phi_ln45
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="69" bw="4" op_0_bw="11" op_1_bw="64" op_2_bw="64">
+<Node id="69" bw="4" op_0_bw="12" op_1_bw="64" op_2_bw="64">
 <![CDATA[
-for.body7.i.i.i.split:21 %w6_addr = getelementptr i11 %w6, i64 0, i64 %zext_ln42
+for.body7.i.i.i.split:21 %w6_addr = getelementptr i12 %w6, i64 0, i64 %zext_ln42
 
 ]]></Node>
 <StgValue><ssdm name="w6_addr"/></StgValue>
@@ -519,7 +519,7 @@ for.body7.i.i.i.split:21 %w6_addr = getelementptr i11 %w6, i64 0, i64 %zext_ln42
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="70" bw="11" op_0_bw="4">
+<Node id="70" bw="12" op_0_bw="4">
 <![CDATA[
 for.body7.i.i.i.split:22 %w = load i4 %w6_addr
 
@@ -1047,7 +1047,7 @@ for.body7.i.i.i.split:20 %a = sparsemux i16 @_ssdm_op_SparseMux.ap_auto.16i16.i1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="70" bw="11" op_0_bw="4">
+<Node id="70" bw="12" op_0_bw="4">
 <![CDATA[
 for.body7.i.i.i.split:22 %w = load i4 %w6_addr
 
@@ -1080,9 +1080,9 @@ for.body7.i.i.i.split:23 %sext_ln53 = sext i16 %a
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="72" bw="26" op_0_bw="11">
+<Node id="72" bw="26" op_0_bw="12">
 <![CDATA[
-for.body7.i.i.i.split:24 %sext_ln53_1 = sext i11 %w
+for.body7.i.i.i.split:24 %sext_ln53_1 = sext i12 %w
 
 ]]></Node>
 <StgValue><ssdm name="sext_ln53_1"/></StgValue>
@@ -1148,7 +1148,7 @@ for.body7.i.i.i.split:26 %trunc_ln3 = partselect i16 @_ssdm_op_PartSelect.i16.i2
 
 <Node id="25" bw="16" op_0_bw="16" op_1_bw="0" op_2_bw="16" op_3_bw="0" op_4_bw="16" op_5_bw="0">
 <![CDATA[
-rewind_header:17 %conv_i2_i_i_i_i264 = phi i16 93, void %entry, i16 %res_pack, void %for.body7.i.i.i.split, i16 93, void %for.body39.i.i.i
+rewind_header:17 %conv_i2_i_i_i_i264 = phi i16 102, void %entry, i16 %res_pack, void %for.body7.i.i.i.split, i16 102, void %for.body39.i.i.i
 
 ]]></Node>
 <StgValue><ssdm name="conv_i2_i_i_i_i264"/></StgValue>

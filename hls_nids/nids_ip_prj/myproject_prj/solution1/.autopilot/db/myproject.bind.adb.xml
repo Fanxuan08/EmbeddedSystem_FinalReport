@@ -173,9 +173,9 @@ entry:18 %layer6_out = alloca i64 1
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="28" bw="0" op_0_bw="0" op_1_bw="224" op_2_bw="512" op_3_bw="11">
+<Node id="28" bw="0" op_0_bw="0" op_1_bw="224" op_2_bw="512" op_3_bw="13">
 <![CDATA[
-entry:21 %call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i11 %w2
+entry:21 %call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i13 %w2
 
 ]]></Node>
 <StgValue><ssdm name="call_ln37"/></StgValue>
@@ -191,9 +191,9 @@ entry:21 %call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="28" bw="0" op_0_bw="0" op_1_bw="224" op_2_bw="512" op_3_bw="11">
+<Node id="28" bw="0" op_0_bw="0" op_1_bw="224" op_2_bw="512" op_3_bw="13">
 <![CDATA[
-entry:21 %call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i11 %w2
+entry:21 %call_ln37 = call void @dense<array<ap_fixed,14u>,array<ap_fixed<16,6,5,3,0>,32u>,config2>, i224 %input_1, i512 %layer2_out, i13 %w2
 
 ]]></Node>
 <StgValue><ssdm name="call_ln37"/></StgValue>
@@ -245,9 +245,9 @@ entry:22 %call_ln41 = call void @relu<array<ap_fixed,32u>,array<ap_fixed<16,6,5,
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="30" bw="0" op_0_bw="0" op_1_bw="512" op_2_bw="256" op_3_bw="11" op_4_bw="0" op_5_bw="0">
+<Node id="30" bw="0" op_0_bw="0" op_1_bw="512" op_2_bw="256" op_3_bw="12" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:23 %call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i11 %w4
+entry:23 %call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i12 %w4
 
 ]]></Node>
 <StgValue><ssdm name="call_ln45"/></StgValue>
@@ -263,9 +263,9 @@ entry:23 %call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="30" bw="0" op_0_bw="0" op_1_bw="512" op_2_bw="256" op_3_bw="11" op_4_bw="0" op_5_bw="0">
+<Node id="30" bw="0" op_0_bw="0" op_1_bw="512" op_2_bw="256" op_3_bw="12" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:23 %call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i11 %w4
+entry:23 %call_ln45 = call void @dense<array<ap_fixed,32u>,array<ap_fixed<16,6,5,3,0>,16u>,config4>, i512 %layer3_out, i256 %layer4_out, i12 %w4
 
 ]]></Node>
 <StgValue><ssdm name="call_ln45"/></StgValue>
@@ -317,9 +317,9 @@ entry:24 %call_ln49 = call void @relu<array<ap_fixed,16u>,array<ap_fixed<16,6,5,
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="32" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="16" op_3_bw="11" op_4_bw="0" op_5_bw="0">
+<Node id="32" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="16" op_3_bw="12" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:25 %call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i11 %w6
+entry:25 %call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i12 %w6
 
 ]]></Node>
 <StgValue><ssdm name="call_ln53"/></StgValue>
@@ -335,9 +335,9 @@ entry:25 %call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5
 <or_exp><and_exp></and_exp></or_exp>
 </condition>
 
-<Node id="32" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="16" op_3_bw="11" op_4_bw="0" op_5_bw="0">
+<Node id="32" bw="0" op_0_bw="0" op_1_bw="256" op_2_bw="16" op_3_bw="12" op_4_bw="0" op_5_bw="0">
 <![CDATA[
-entry:25 %call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i11 %w6
+entry:25 %call_ln53 = call void @dense<array<ap_fixed,16u>,array<ap_fixed<16,6,5,3,0>,1u>,config6>, i256 %layer5_out, i16 %layer6_out, i12 %w6
 
 ]]></Node>
 <StgValue><ssdm name="call_ln53"/></StgValue>

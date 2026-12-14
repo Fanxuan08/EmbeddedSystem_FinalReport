@@ -1,0 +1,1193 @@
+#-----------------------------------------------------------
+# Vivado v2023.2 (64-bit)
+# SW Build 4029153 on Fri Oct 13 20:14:34 MDT 2023
+# IP Build 4028589 on Sat Oct 14 00:45:43 MDT 2023
+# SharedData Build 4025554 on Tue Oct 10 17:18:54 MDT 2023
+# Start of session at: Thu Dec 10 17:32:15 2026
+# Process ID: 5508
+# Current directory: C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1
+# Command line: vivado.exe -log design_1_myproject_0_0.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source design_1_myproject_0_0.tcl
+# Log file: C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1/design_1_myproject_0_0.vds
+# Journal file: C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1\vivado.jou
+# Running On: Fanxuan, OS: Windows, CPU Frequency: 2419 MHz, CPU Physical cores: 4, Host memory: 16859 MB
+#-----------------------------------------------------------
+source design_1_myproject_0_0.tcl -notrace
+create_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 460.973 ; gain = 185.324
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1700] Loaded user IP repository 'c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_ip_prj/myproject_prj/solution1/impl/ip'.
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2023.2/data/ip'.
+WARNING: [IP_Flow 19-4995] The host OS only allows 260 characters in a normal path. The IP cache path is more than 80 characters. If you experience issues with IP caching, please consider changing the IP cache to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter. 
+Current IP cache path is c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.cache/ip 
+INFO: [IP_Flow 19-6924] IPCACHE: Running cache check for IP inst: design_1_myproject_0_0
+Command: synth_design -top design_1_myproject_0_0 -part xc7z020clg400-1 -incremental_mode off -mode out_of_context
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Device 21-403] Loading part xc7z020clg400-1
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3552
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:06 ; elapsed = 00:00:06 . Memory (MB): peak = 1332.297 ; gain = 438.867
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'design_1_myproject_0_0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ip/design_1_myproject_0_0/synth/design_1_myproject_0_0.v:53]
+INFO: [Synth 8-6157] synthesizing module 'myproject' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:7]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:213]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:214]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:215]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:216]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:217]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:218]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:219]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:220]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:221]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:222]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:223]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:224]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:225]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:226]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:227]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:228]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R.v:7]
+INFO: [Synth 8-6157] synthesizing module 'myproject_sparsemux_29_4_16_1_1' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sparsemux_29_4_16_1_1.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sparsemux_29_4_16_1_1' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sparsemux_29_4_16_1_1.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_mul_16s_13s_26_2_1' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_mul_16s_13s_26_2_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_mul_16s_13s_26_2_1' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_mul_16s_13s_26_2_1.v:5]
+INFO: [Synth 8-6157] synthesizing module 'myproject_regslice_both' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_regslice_both.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_regslice_both' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_regslice_both.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:7]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:213]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:214]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:215]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:216]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:217]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:218]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:219]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:220]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:221]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:222]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:223]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:224]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:225]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:226]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:227]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:228]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R.v:7]
+INFO: [Synth 8-6157] synthesizing module 'myproject_sparsemux_33_4_16_1_1' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sparsemux_33_4_16_1_1.v:9]
+INFO: [Synth 8-226] default block is never used [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sparsemux_33_4_16_1_1.v:126]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sparsemux_33_4_16_1_1' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sparsemux_33_4_16_1_1.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_mul_16s_12s_26_2_1' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_mul_16s_12s_26_2_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_mul_16s_12s_26_2_1' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_mul_16s_12s_26_2_1.v:5]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R.v:7]
+INFO: [Synth 8-3876] $readmem data file './myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb.v:7]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb.dat' is read successfully [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb.v:28]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb.v:7]
+INFO: [Synth 8-6157] synthesizing module 'myproject_regslice_both__parameterized0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_regslice_both.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_regslice_both__parameterized0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_regslice_both.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s.v:9]
+INFO: [Synth 8-6157] synthesizing module 'myproject_fifo_w512_d1_S' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w512_d1_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_fifo_w512_d1_S_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w512_d1_S.v:130]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_fifo_w512_d1_S_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w512_d1_S.v:130]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_fifo_w512_d1_S_ShiftReg' is unconnected for instance 'U_myproject_fifo_w512_d1_S_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w512_d1_S.v:53]
+WARNING: [Synth 8-7023] instance 'U_myproject_fifo_w512_d1_S_ShiftReg' of module 'myproject_fifo_w512_d1_S_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w512_d1_S.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_fifo_w512_d1_S' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w512_d1_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_fifo_w256_d1_S' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w256_d1_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_fifo_w256_d1_S_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w256_d1_S.v:130]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_fifo_w256_d1_S_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w256_d1_S.v:130]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_fifo_w256_d1_S_ShiftReg' is unconnected for instance 'U_myproject_fifo_w256_d1_S_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w256_d1_S.v:53]
+WARNING: [Synth 8-7023] instance 'U_myproject_fifo_w256_d1_S_ShiftReg' of module 'myproject_fifo_w256_d1_S_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w256_d1_S.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_fifo_w256_d1_S' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w256_d1_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_fifo_w16_d1_S' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w16_d1_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_fifo_w16_d1_S_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w16_d1_S.v:130]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_fifo_w16_d1_S_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w16_d1_S.v:130]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_fifo_w16_d1_S_ShiftReg' is unconnected for instance 'U_myproject_fifo_w16_d1_S_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w16_d1_S.v:53]
+WARNING: [Synth 8-7023] instance 'U_myproject_fifo_w16_d1_S_ShiftReg' of module 'myproject_fifo_w16_d1_S_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w16_d1_S.v:53]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_fifo_w16_d1_S' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_fifo_w16_d1_S.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0.v:117]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg' is unconnected for instance 'U_myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0.v:50]
+WARNING: [Synth 8-7023] instance 'U_myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg' of module 'myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0.v:117]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg' is unconnected for instance 'U_myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0.v:50]
+WARNING: [Synth 8-7023] instance 'U_myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg' of module 'myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0.v:117]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg' is unconnected for instance 'U_myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0.v:50]
+WARNING: [Synth 8-7023] instance 'U_myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg' of module 'myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0.v:117]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg' is unconnected for instance 'U_myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0.v:50]
+WARNING: [Synth 8-7023] instance 'U_myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg' of module 'myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0.v:11]
+INFO: [Synth 8-6157] synthesizing module 'myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0.v:117]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0.v:117]
+WARNING: [Synth 8-7071] port 'reset' of module 'myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg' is unconnected for instance 'U_myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg' [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0.v:50]
+WARNING: [Synth 8-7023] instance 'U_myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg' of module 'myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg' has 6 connections declared, but only 5 given [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0.v:50]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0.v:11]
+INFO: [Synth 8-6155] done synthesizing module 'myproject' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ipshared/5a15/hdl/verilog/myproject.v:9]
+INFO: [Synth 8-6155] done synthesizing module 'design_1_myproject_0_0' (0#1) [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ip/design_1_myproject_0_0/synth/design_1_myproject_0_0.v:53]
+WARNING: [Synth 8-7129] Port reset in module myproject_start_for_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_start_for_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_start_for_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_start_for_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_start_for_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_fifo_w16_d1_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module myproject_fifo_w16_d1_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_fifo_w256_d1_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module myproject_fifo_w256_d1_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_fifo_w512_d1_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port addr[0] in module myproject_fifo_w512_d1_S_ShiftReg is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s_sigmoid_table_RObkb is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[1] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[0] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[1] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[0] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_mul_16s_12s_26_2_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[15] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[14] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[13] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[12] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[11] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[10] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[9] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[8] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[7] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[6] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[5] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[4] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[3] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[2] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[1] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[0] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_num_data_valid[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_num_data_valid[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_fifo_cap[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_fifo_cap[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s_w4_ROM_AUTO_1R is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_num_data_valid[1] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_num_data_valid[0] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_fifo_cap[1] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_fifo_cap[0] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_num_data_valid[1] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_num_data_valid[0] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_fifo_cap[1] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer3_out_fifo_cap[0] in module myproject_relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_mul_16s_13s_26_2_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port reset in module myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s_w2_ROM_AUTO_1R is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer2_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1517.914 ; gain = 624.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1517.914 ; gain = 624.484
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:09 ; elapsed = 00:00:09 . Memory (MB): peak = 1517.914 ; gain = 624.484
+---------------------------------------------------------------------------------
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.166 . Memory (MB): peak = 1517.914 ; gain = 0.000
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ip/design_1_myproject_0_0/constraints/myproject_ooc.xdc] for cell 'inst'
+Finished Parsing XDC File [c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.gen/sources_1/bd/design_1/ip/design_1_myproject_0_0/constraints/myproject_ooc.xdc] for cell 'inst'
+Parsing XDC File [C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1/dont_touch.xdc]
+Finished Parsing XDC File [C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1/dont_touch.xdc]
+Completed Processing XDC Constraints
+
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.004 . Memory (MB): peak = 1620.062 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Constraint Validation Runtime : Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.211 . Memory (MB): peak = 1624.508 ; gain = 4.445
+INFO: [Designutils 20-5008] Incremental synthesis strategy off
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1624.508 ; gain = 731.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg400-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1624.508 ; gain = 731.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying 'set_property' XDC Constraints
+---------------------------------------------------------------------------------
+Applied set_property KEEP_HIERARCHY = SOFT for inst. (constraint file  C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1/dont_touch.xdc, line 9).
+---------------------------------------------------------------------------------
+Finished applying 'set_property' XDC Constraints : Time (s): cpu = 00:00:19 ; elapsed = 00:00:19 . Memory (MB): peak = 1624.508 ; gain = 731.078
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:21 ; elapsed = 00:00:22 . Memory (MB): peak = 1624.508 ; gain = 731.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   2 Input   16 Bit       Adders := 33    
+	   3 Input   16 Bit       Adders := 16    
+	   2 Input   13 Bit       Adders := 2     
+	   2 Input   10 Bit       Adders := 9     
+	   2 Input    9 Bit       Adders := 9     
+	   2 Input    8 Bit       Adders := 5     
+	   2 Input    7 Bit       Adders := 4     
+	   2 Input    6 Bit       Adders := 1     
+	   2 Input    4 Bit       Adders := 3     
+	   2 Input    2 Bit       Adders := 15    
++---XORs : 
+	   2 Input      1 Bit         XORs := 1     
++---Registers : 
+	              512 Bit    Registers := 2     
+	              256 Bit    Registers := 2     
+	              224 Bit    Registers := 2     
+	               16 Bit    Registers := 232   
+	               15 Bit    Registers := 48    
+	               13 Bit    Registers := 65    
+	               12 Bit    Registers := 68    
+	               10 Bit    Registers := 2     
+	                9 Bit    Registers := 9     
+	                8 Bit    Registers := 9     
+	                7 Bit    Registers := 5     
+	                6 Bit    Registers := 5     
+	                5 Bit    Registers := 1     
+	                4 Bit    Registers := 8     
+	                2 Bit    Registers := 22    
+	                1 Bit    Registers := 130   
++---ROMs : 
+	                    ROMs := 65    
++---Muxes : 
+	   2 Input  224 Bit        Muxes := 1     
+	   2 Input   16 Bit        Muxes := 205   
+	   2 Input   15 Bit        Muxes := 48    
+	   2 Input   13 Bit        Muxes := 2     
+	  17 Input   12 Bit        Muxes := 1     
+	   2 Input   10 Bit        Muxes := 1     
+	   2 Input    6 Bit        Muxes := 2     
+	   2 Input    4 Bit        Muxes := 6     
+	   2 Input    2 Bit        Muxes := 20    
+	   4 Input    2 Bit        Muxes := 4     
+	   6 Input    2 Bit        Muxes := 3     
+	   2 Input    1 Bit        Muxes := 75    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U2/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q31_reg is absorbed into DSP mul_16s_13s_26_2_1_U2/buff0_reg.
+DSP Report: register w_reg_3635_reg is absorbed into DSP mul_16s_13s_26_2_1_U2/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U2/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U2/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U2/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U2/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U2/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U2/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U3/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q30_reg is absorbed into DSP mul_16s_13s_26_2_1_U3/buff0_reg.
+DSP Report: register w_32_reg_3640_reg is absorbed into DSP mul_16s_13s_26_2_1_U3/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U3/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U3/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U3/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U3/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U3/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U3/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U4/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q29_reg is absorbed into DSP mul_16s_13s_26_2_1_U4/buff0_reg.
+DSP Report: register w_33_reg_3645_reg is absorbed into DSP mul_16s_13s_26_2_1_U4/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U4/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U4/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U4/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U4/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U4/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U4/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U5/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q28_reg is absorbed into DSP mul_16s_13s_26_2_1_U5/buff0_reg.
+DSP Report: register w_34_reg_3650_reg is absorbed into DSP mul_16s_13s_26_2_1_U5/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U5/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U5/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U5/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U5/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U5/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U5/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U6/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q27_reg is absorbed into DSP mul_16s_13s_26_2_1_U6/buff0_reg.
+DSP Report: register w_35_reg_3655_reg is absorbed into DSP mul_16s_13s_26_2_1_U6/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U6/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U6/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U6/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U6/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U6/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U6/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U7/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q26_reg is absorbed into DSP mul_16s_13s_26_2_1_U7/buff0_reg.
+DSP Report: register w_36_reg_3660_reg is absorbed into DSP mul_16s_13s_26_2_1_U7/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U7/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U7/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U7/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U7/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U7/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U7/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U8/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q25_reg is absorbed into DSP mul_16s_13s_26_2_1_U8/buff0_reg.
+DSP Report: register w_37_reg_3665_reg is absorbed into DSP mul_16s_13s_26_2_1_U8/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U8/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U8/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U8/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U8/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U8/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U8/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U9/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q24_reg is absorbed into DSP mul_16s_13s_26_2_1_U9/buff0_reg.
+DSP Report: register w_38_reg_3670_reg is absorbed into DSP mul_16s_13s_26_2_1_U9/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U9/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U9/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U9/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U9/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U9/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U9/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U10/buff0_reg, operation Mode is: (A''*B2)'.
+DSP Report: register w_39_reg_3675_reg is absorbed into DSP mul_16s_13s_26_2_1_U10/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U10/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U10/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U10/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U10/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U10/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U10/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U11/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q22_reg is absorbed into DSP mul_16s_13s_26_2_1_U11/buff0_reg.
+DSP Report: register w_40_reg_3680_reg is absorbed into DSP mul_16s_13s_26_2_1_U11/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U11/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U11/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U11/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U11/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U11/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U11/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U12/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q21_reg is absorbed into DSP mul_16s_13s_26_2_1_U12/buff0_reg.
+DSP Report: register w_41_reg_3685_reg is absorbed into DSP mul_16s_13s_26_2_1_U12/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U12/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U12/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U12/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U12/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U12/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U12/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U13/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q20_reg is absorbed into DSP mul_16s_13s_26_2_1_U13/buff0_reg.
+DSP Report: register w_42_reg_3690_reg is absorbed into DSP mul_16s_13s_26_2_1_U13/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U13/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U13/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U13/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U13/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U13/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U13/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U14/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q19_reg is absorbed into DSP mul_16s_13s_26_2_1_U14/buff0_reg.
+DSP Report: register w_43_reg_3695_reg is absorbed into DSP mul_16s_13s_26_2_1_U14/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U14/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U14/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U14/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U14/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U14/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U14/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U15/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q18_reg is absorbed into DSP mul_16s_13s_26_2_1_U15/buff0_reg.
+DSP Report: register w_44_reg_3700_reg is absorbed into DSP mul_16s_13s_26_2_1_U15/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U15/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U15/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U15/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U15/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U15/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U15/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U16/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q17_reg is absorbed into DSP mul_16s_13s_26_2_1_U16/buff0_reg.
+DSP Report: register w_45_reg_3705_reg is absorbed into DSP mul_16s_13s_26_2_1_U16/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U16/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U16/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U16/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U16/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U16/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U16/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U17/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q16_reg is absorbed into DSP mul_16s_13s_26_2_1_U17/buff0_reg.
+DSP Report: register w_46_reg_3710_reg is absorbed into DSP mul_16s_13s_26_2_1_U17/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U17/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U17/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U17/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U17/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U17/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U17/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U18/buff0_reg, operation Mode is: (A''*B2)'.
+DSP Report: register w_47_reg_3715_reg is absorbed into DSP mul_16s_13s_26_2_1_U18/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U18/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U18/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U18/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U18/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U18/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U18/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U19/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q14_reg is absorbed into DSP mul_16s_13s_26_2_1_U19/buff0_reg.
+DSP Report: register w_48_reg_3720_reg is absorbed into DSP mul_16s_13s_26_2_1_U19/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U19/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U19/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U19/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U19/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U19/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U19/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U20/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q13_reg is absorbed into DSP mul_16s_13s_26_2_1_U20/buff0_reg.
+DSP Report: register w_49_reg_3725_reg is absorbed into DSP mul_16s_13s_26_2_1_U20/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U20/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U20/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U20/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U20/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U20/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U20/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U21/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q12_reg is absorbed into DSP mul_16s_13s_26_2_1_U21/buff0_reg.
+DSP Report: register w_50_reg_3730_reg is absorbed into DSP mul_16s_13s_26_2_1_U21/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U21/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U21/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U21/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U21/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U21/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U21/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U22/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q11_reg is absorbed into DSP mul_16s_13s_26_2_1_U22/buff0_reg.
+DSP Report: register w_51_reg_3735_reg is absorbed into DSP mul_16s_13s_26_2_1_U22/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U22/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U22/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U22/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U22/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U22/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U22/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U23/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q10_reg is absorbed into DSP mul_16s_13s_26_2_1_U23/buff0_reg.
+DSP Report: register w_52_reg_3740_reg is absorbed into DSP mul_16s_13s_26_2_1_U23/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U23/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U23/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U23/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U23/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U23/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U23/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U24/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q9_reg is absorbed into DSP mul_16s_13s_26_2_1_U24/buff0_reg.
+DSP Report: register w_53_reg_3745_reg is absorbed into DSP mul_16s_13s_26_2_1_U24/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U24/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U24/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U24/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U24/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U24/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U24/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U25/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q8_reg is absorbed into DSP mul_16s_13s_26_2_1_U25/buff0_reg.
+DSP Report: register w_54_reg_3750_reg is absorbed into DSP mul_16s_13s_26_2_1_U25/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U25/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U25/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U25/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U25/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U25/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U25/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U26/buff0_reg, operation Mode is: (A''*B2)'.
+DSP Report: register w_55_reg_3755_reg is absorbed into DSP mul_16s_13s_26_2_1_U26/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U26/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U26/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U26/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U26/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U26/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U26/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U27/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q6_reg is absorbed into DSP mul_16s_13s_26_2_1_U27/buff0_reg.
+DSP Report: register w_56_reg_3760_reg is absorbed into DSP mul_16s_13s_26_2_1_U27/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U27/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U27/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U27/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U27/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U27/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U27/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U28/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q5_reg is absorbed into DSP mul_16s_13s_26_2_1_U28/buff0_reg.
+DSP Report: register w_57_reg_3765_reg is absorbed into DSP mul_16s_13s_26_2_1_U28/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U28/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U28/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U28/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U28/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U28/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U28/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U29/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q4_reg is absorbed into DSP mul_16s_13s_26_2_1_U29/buff0_reg.
+DSP Report: register w_58_reg_3770_reg is absorbed into DSP mul_16s_13s_26_2_1_U29/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U29/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U29/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U29/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U29/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U29/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U29/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U30/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q3_reg is absorbed into DSP mul_16s_13s_26_2_1_U30/buff0_reg.
+DSP Report: register w_59_reg_3775_reg is absorbed into DSP mul_16s_13s_26_2_1_U30/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U30/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U30/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U30/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U30/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U30/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U30/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U31/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q2_reg is absorbed into DSP mul_16s_13s_26_2_1_U31/buff0_reg.
+DSP Report: register w_60_reg_3780_reg is absorbed into DSP mul_16s_13s_26_2_1_U31/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U31/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U31/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U31/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U31/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U31/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U31/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U32/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q1_reg is absorbed into DSP mul_16s_13s_26_2_1_U32/buff0_reg.
+DSP Report: register w_61_reg_3785_reg is absorbed into DSP mul_16s_13s_26_2_1_U32/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U32/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U32/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U32/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U32/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U32/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U32/buff0_reg.
+DSP Report: Generating DSP mul_16s_13s_26_2_1_U33/buff0_reg, operation Mode is: (A''*B'')'.
+DSP Report: register w2_U/q0_reg is absorbed into DSP mul_16s_13s_26_2_1_U33/buff0_reg.
+DSP Report: register w_62_reg_3790_reg is absorbed into DSP mul_16s_13s_26_2_1_U33/buff0_reg.
+DSP Report: register a_reg_3470_reg is absorbed into DSP mul_16s_13s_26_2_1_U33/buff0_reg.
+DSP Report: register a_reg_3470_pp0_iter2_reg_reg is absorbed into DSP mul_16s_13s_26_2_1_U33/buff0_reg.
+DSP Report: register mul_16s_13s_26_2_1_U33/buff0_reg is absorbed into DSP mul_16s_13s_26_2_1_U33/buff0_reg.
+DSP Report: operator mul_16s_13s_26_2_1_U33/tmp_product is absorbed into DSP mul_16s_13s_26_2_1_U33/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U44/buff0_reg, operation Mode is: (A2*B'')'.
+DSP Report: register w4_U/q31_reg is absorbed into DSP mul_16s_12s_26_2_1_U44/buff0_reg.
+DSP Report: register w_reg_3726_reg is absorbed into DSP mul_16s_12s_26_2_1_U44/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U44/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U44/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U44/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U44/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U44/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U45/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_1_reg_3736_reg is absorbed into DSP mul_16s_12s_26_2_1_U45/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U45/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U45/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U45/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U45/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U45/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U46/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_2_reg_3741_reg is absorbed into DSP mul_16s_12s_26_2_1_U46/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U46/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U46/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U46/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U46/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U46/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U47/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_3_reg_3746_reg is absorbed into DSP mul_16s_12s_26_2_1_U47/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U47/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U47/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U47/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U47/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U47/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U48/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_4_reg_3751_reg is absorbed into DSP mul_16s_12s_26_2_1_U48/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U48/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U48/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U48/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U48/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U48/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U49/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_5_reg_3756_reg is absorbed into DSP mul_16s_12s_26_2_1_U49/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U49/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U49/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U49/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U49/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U49/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U50/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_6_reg_3761_reg is absorbed into DSP mul_16s_12s_26_2_1_U50/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U50/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U50/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U50/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U50/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U50/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U51/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_7_reg_3766_reg is absorbed into DSP mul_16s_12s_26_2_1_U51/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U51/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U51/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U51/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U51/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U51/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U52/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_8_reg_3771_reg is absorbed into DSP mul_16s_12s_26_2_1_U52/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U52/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U52/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U52/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U52/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U52/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U53/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_9_reg_3776_reg is absorbed into DSP mul_16s_12s_26_2_1_U53/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U53/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U53/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U53/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U53/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U53/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U54/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_10_reg_3781_reg is absorbed into DSP mul_16s_12s_26_2_1_U54/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U54/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U54/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U54/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U54/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U54/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U55/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_11_reg_3786_reg is absorbed into DSP mul_16s_12s_26_2_1_U55/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U55/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U55/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U55/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U55/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U55/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U56/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_12_reg_3791_reg is absorbed into DSP mul_16s_12s_26_2_1_U56/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U56/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U56/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U56/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U56/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U56/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U57/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_13_reg_3796_reg is absorbed into DSP mul_16s_12s_26_2_1_U57/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U57/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U57/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U57/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U57/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U57/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U58/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_14_reg_3801_reg is absorbed into DSP mul_16s_12s_26_2_1_U58/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U58/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U58/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U58/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U58/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U58/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U59/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_15_reg_3806_reg is absorbed into DSP mul_16s_12s_26_2_1_U59/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U59/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U59/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U59/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U59/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U59/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U60/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_16_reg_3811_reg is absorbed into DSP mul_16s_12s_26_2_1_U60/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U60/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U60/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U60/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U60/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U60/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U61/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_17_reg_3816_reg is absorbed into DSP mul_16s_12s_26_2_1_U61/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U61/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U61/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U61/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U61/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U61/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U62/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_18_reg_3821_reg is absorbed into DSP mul_16s_12s_26_2_1_U62/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U62/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U62/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U62/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U62/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U62/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U63/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_19_reg_3826_reg is absorbed into DSP mul_16s_12s_26_2_1_U63/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U63/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U63/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U63/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U63/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U63/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U64/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_20_reg_3831_reg is absorbed into DSP mul_16s_12s_26_2_1_U64/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U64/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U64/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U64/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U64/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U64/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U65/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_21_reg_3836_reg is absorbed into DSP mul_16s_12s_26_2_1_U65/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U65/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U65/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U65/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U65/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U65/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U66/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_22_reg_3841_reg is absorbed into DSP mul_16s_12s_26_2_1_U66/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U66/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U66/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U66/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U66/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U66/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U67/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_23_reg_3846_reg is absorbed into DSP mul_16s_12s_26_2_1_U67/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U67/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U67/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U67/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U67/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U67/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U68/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_24_reg_3851_reg is absorbed into DSP mul_16s_12s_26_2_1_U68/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U68/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U68/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U68/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U68/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U68/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U69/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_25_reg_3856_reg is absorbed into DSP mul_16s_12s_26_2_1_U69/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U69/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U69/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U69/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U69/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U69/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U70/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_26_reg_3861_reg is absorbed into DSP mul_16s_12s_26_2_1_U70/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U70/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U70/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U70/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U70/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U70/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U71/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_27_reg_3866_reg is absorbed into DSP mul_16s_12s_26_2_1_U71/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U71/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U71/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U71/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U71/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U71/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U72/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_28_reg_3871_reg is absorbed into DSP mul_16s_12s_26_2_1_U72/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U72/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U72/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U72/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U72/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U72/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U73/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_29_reg_3876_reg is absorbed into DSP mul_16s_12s_26_2_1_U73/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U73/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U73/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U73/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U73/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U73/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U74/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_30_reg_3881_reg is absorbed into DSP mul_16s_12s_26_2_1_U74/buff0_reg.
+DSP Report: register a_reg_3721_reg is absorbed into DSP mul_16s_12s_26_2_1_U74/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U74/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U74/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U74/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U74/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U75/buff0_reg, operation Mode is: (A2*B2)'.
+DSP Report: register w_31_reg_3886_reg is absorbed into DSP mul_16s_12s_26_2_1_U75/buff0_reg.
+DSP Report: register a_1_reg_3731_reg is absorbed into DSP mul_16s_12s_26_2_1_U75/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U75/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U75/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U75/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U75/buff0_reg.
+DSP Report: Generating DSP mul_16s_12s_26_2_1_U84/buff0_reg, operation Mode is: (A2*B'')'.
+DSP Report: register w6_U/q0_reg is absorbed into DSP mul_16s_12s_26_2_1_U84/buff0_reg.
+DSP Report: register w_reg_1003_reg is absorbed into DSP mul_16s_12s_26_2_1_U84/buff0_reg.
+DSP Report: register a_reg_998_reg is absorbed into DSP mul_16s_12s_26_2_1_U84/buff0_reg.
+DSP Report: register mul_16s_12s_26_2_1_U84/buff0_reg is absorbed into DSP mul_16s_12s_26_2_1_U84/buff0_reg.
+DSP Report: operator mul_16s_12s_26_2_1_U84/tmp_product is absorbed into DSP mul_16s_12s_26_2_1_U84/buff0_reg.
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[1] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[0] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[1] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[0] in module myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_num_data_valid[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[1] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer6_out_fifo_cap[0] in module myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_num_data_valid[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_num_data_valid[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_fifo_cap[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer4_out_fifo_cap[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_num_data_valid[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[1] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port layer5_out_fifo_cap[0] in module myproject_relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[15] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[14] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[13] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[12] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[11] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[10] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port def[9] in module myproject_sparsemux_33_4_16_1_1 is either unconnected or has no load
+INFO: [Common 17-14] Message 'Synth 8-7129' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:38 ; elapsed = 00:00:39 . Memory (MB): peak = 1624.508 ; gain = 731.078
+---------------------------------------------------------------------------------
+ Sort Area is  mul_16s_13s_26_2_1_U11/buff0_reg_b : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U12/buff0_reg_c : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U13/buff0_reg_d : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U14/buff0_reg_e : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U15/buff0_reg_f : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U16/buff0_reg_10 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U17/buff0_reg_11 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U19/buff0_reg_13 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U2/buff0_reg_0 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U20/buff0_reg_14 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U21/buff0_reg_15 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U22/buff0_reg_16 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U23/buff0_reg_17 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U24/buff0_reg_18 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U25/buff0_reg_19 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U27/buff0_reg_1b : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U28/buff0_reg_1c : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U29/buff0_reg_1d : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U3/buff0_reg_2 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U30/buff0_reg_1e : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U31/buff0_reg_1f : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U32/buff0_reg_20 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U33/buff0_reg_21 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U4/buff0_reg_3 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U5/buff0_reg_4 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U6/buff0_reg_5 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U7/buff0_reg_6 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U8/buff0_reg_7 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U9/buff0_reg_8 : 0 0 : 1581 1581 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U10/buff0_reg_9 : 0 0 : 1568 1568 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U18/buff0_reg_12 : 0 0 : 1568 1568 : Used 1 time 0
+ Sort Area is  mul_16s_13s_26_2_1_U26/buff0_reg_1a : 0 0 : 1568 1568 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U44/buff0_reg_24 : 0 0 : 1401 1401 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U84/buff0_reg_44 : 0 0 : 1401 1401 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U45/buff0_reg_22 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U46/buff0_reg_27 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U47/buff0_reg_26 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U48/buff0_reg_29 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U49/buff0_reg_28 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U50/buff0_reg_2b : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U51/buff0_reg_2a : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U52/buff0_reg_2d : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U53/buff0_reg_2c : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U54/buff0_reg_2f : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U55/buff0_reg_2e : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U56/buff0_reg_31 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U57/buff0_reg_30 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U58/buff0_reg_33 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U59/buff0_reg_32 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U60/buff0_reg_35 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U61/buff0_reg_34 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U62/buff0_reg_37 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U63/buff0_reg_36 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U64/buff0_reg_39 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U65/buff0_reg_38 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U66/buff0_reg_3b : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U67/buff0_reg_3a : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U68/buff0_reg_3d : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U69/buff0_reg_3c : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U70/buff0_reg_3f : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U71/buff0_reg_3e : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U72/buff0_reg_41 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U73/buff0_reg_40 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U74/buff0_reg_43 : 0 0 : 1389 1389 : Used 1 time 0
+ Sort Area is  mul_16s_12s_26_2_1_U75/buff0_reg_42 : 0 0 : 1389 1389 : Used 1 time 0
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+ROM: Preliminary Mapping Report
++---------------------------------------------------------------------------+---------------------+---------------+----------------+
+|Module Name                                                                | RTL Object          | Depth x Width | Implemented As | 
++---------------------------------------------------------------------------+---------------------+---------------+----------------+
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | w2_U/q23_reg        | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | w2_U/q15_reg        | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_12_reg_3396_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_13_reg_3401_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_14_reg_3406_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_15_reg_3411_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_16_reg_3416_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_17_reg_3421_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | w2_U/q7_reg         | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_18_reg_3426_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_19_reg_3431_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | tmp_20_reg_3436_reg | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | p_0_out             | 512x13        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | p_0_out             | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q30_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q29_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q28_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q27_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q26_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q25_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q24_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q23_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q22_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q21_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q20_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q19_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q18_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q17_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q16_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q15_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q14_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q13_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q12_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q11_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q10_reg        | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q9_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q8_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q7_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q6_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q5_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q4_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q3_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q2_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q1_reg         | 512x12        | Block RAM      | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | w4_U/q0_reg         | 512x12        | Block RAM      | 
+|myproject_sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s     | index_1_reg_251_reg | 1024x10       | Block RAM      | 
++---------------------------------------------------------------------------+---------------------+---------------+----------------+
+
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++---------------------------------------------------------------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                                                                | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------------------------------------------------------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B2)'   | 16     | 13     | -      | -      | 29     | 2    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B2)'   | 16     | 13     | -      | -      | 29     | 2    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B2)'   | 16     | 13     | -      | -      | 29     | 2    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | (A''*B'')'  | 16     | 13     | -      | -      | 29     | 2    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B'')'   | 16     | 12     | -      | -      | 28     | 1    | 2    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | (A2*B2)'    | 16     | 12     | -      | -      | 28     | 1    | 1    | -    | -    | -     | 1    | 0    | 
+|myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s  | (A2*B'')'   | 16     | 12     | -      | -      | 28     | 1    | 2    | -    | -    | -     | 1    | 0    | 
++---------------------------------------------------------------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Applying XDC Timing Constraints
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Applying XDC Timing Constraints : Time (s): cpu = 00:00:46 ; elapsed = 00:00:47 . Memory (MB): peak = 1624.508 ; gain = 731.078
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:21 ; elapsed = 00:02:23 . Memory (MB): peak = 1814.602 ; gain = 921.172
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:25 ; elapsed = 00:02:28 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:31 ; elapsed = 00:02:34 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:31 ; elapsed = 00:02:34 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:32 ; elapsed = 00:02:35 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:32 ; elapsed = 00:02:35 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:33 ; elapsed = 00:02:35 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:33 ; elapsed = 00:02:35 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+Static Shift Register Report:
++------------+-----------------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|Module Name | RTL Name                                                                                                  | Length | Width | Reset Signal | Pull out first Reg | Pull out last Reg | SRL16E | SRLC32E | 
++------------+-----------------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+|myproject   | dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0/icmp_ln42_reg_3466_pp0_iter4_reg_reg[0] | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|myproject   | dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0/icmp_ln42_reg_3397_pp0_iter5_reg_reg[0] | 4      | 1     | NO           | NO                 | YES               | 1      | 0       | 
+|myproject   | dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0/icmp_ln42_reg_909_pp0_iter4_reg_reg[0]   | 3      | 1     | NO           | NO                 | YES               | 1      | 0       | 
++------------+-----------------------------------------------------------------------------------------------------------+--------+-------+--------------+--------------------+-------------------+--------+---------+
+
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++---------------------------------------------------------------------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name                                                                | DSP Mapping   | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++---------------------------------------------------------------------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s | ((A''*B'')')' | 30     | 18     | -      | -      | 26     | 2    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s  | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
+|myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s | ((A'*B'')')'  | 15     | 18     | -      | -      | 26     | 1    | 2    | -    | -    | -     | 1    | 1    | 
++---------------------------------------------------------------------------+---------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |CARRY4  |   431|
+|2     |DSP48E1 |    65|
+|4     |LUT1    |     3|
+|5     |LUT2    |  1932|
+|6     |LUT3    |  1225|
+|7     |LUT4    |   987|
+|8     |LUT5    |   270|
+|9     |LUT6    |  1302|
+|10    |MUXF7   |   337|
+|11    |MUXF8   |    47|
+|12    |SRL16E  |     3|
+|13    |FDRE    |  5507|
+|14    |FDSE    |   406|
++------+--------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:33 ; elapsed = 00:02:35 . Memory (MB): peak = 1814.645 ; gain = 921.215
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 57 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:20 ; elapsed = 00:02:32 . Memory (MB): peak = 1814.645 ; gain = 814.621
+Synthesis Optimization Complete : Time (s): cpu = 00:02:33 ; elapsed = 00:02:36 . Memory (MB): peak = 1814.645 ; gain = 921.215
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.169 . Memory (MB): peak = 1817.520 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 880 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.003 . Memory (MB): peak = 1821.180 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: e9853dbd
+INFO: [Common 17-83] Releasing license: Synthesis
+132 Infos, 118 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:02:40 ; elapsed = 00:02:45 . Memory (MB): peak = 1821.180 ; gain = 1345.344
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.030 . Memory (MB): peak = 1821.180 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1/design_1_myproject_0_0.dcp' has been generated.
+INFO: [Coretcl 2-1648] Added synthesis output to IP cache for IP design_1_myproject_0_0, cache-ID = b61aad050080fee5
+INFO: [Coretcl 2-1174] Renamed 92 cell refs.
+Write ShapeDB Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.023 . Memory (MB): peak = 1821.180 ; gain = 0.000
+INFO: [Common 17-1381] The checkpoint 'C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_myproject_0_0_synth_1/design_1_myproject_0_0.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file design_1_myproject_0_0_utilization_synth.rpt -pb design_1_myproject_0_0_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Thu Dec 10 17:35:15 2026...

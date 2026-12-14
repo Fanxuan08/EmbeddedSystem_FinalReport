@@ -4,18 +4,18 @@ import time
 import argparse
 import numpy as np
 
-BITSTREAM   = "nids_mlp.bit"   # Overlay 檔名（.hwh 要同名放同資料夾）
-DMA_NAME    = "axi_dma_0"      # Vivado Block Design 裡的 DMA 名稱
-N_FEATURES  = 14               # 每筆輸入特徵數
+BITSTREAM   = "nids_mlp.bit"   # Overlay filename (.hwh must share the same name in the same directory)
+DMA_NAME    = "axi_dma_0"      # DMA instance name in Vivado Block Design
+N_FEATURES  = 14               # Number of input features per sample
 
-# 硬體採用 hls4ml ap_fixed<16,6>（16-bit 有號定點數，小數位 10 bits）
+# Hardware uses hls4ml ap_fixed<16,6> (16-bit signed fixed-point, 10 fractional bits)
 FRAC_BITS     = 10
 FIXED_SCALE   = float(1 << FRAC_BITS)  # 1024.0
-IN_DMA_DTYPE  = np.int16               # 14 * 2 bytes = 28 bytes/筆（對齊 4->28B 轉接器）
-OUT_DMA_DTYPE = np.uint32              # {16'b0, tdata[15:0]} = 4 bytes/筆（對齊 Subset Converter）
-PIPE_DEPTH    = 3                      # 實測硬體 Dataflow 管線延遲為 3 筆
+IN_DMA_DTYPE  = np.int16               # 14 * 2 bytes = 28 bytes/sample (aligned with 4->28B Data Width Converter)
+OUT_DMA_DTYPE = np.uint32              # {16'b0, tdata[15:0]} = 4 bytes/sample (aligned with Subset Converter)
+PIPE_DEPTH    = 3                      # Measured hardware dataflow pipeline latency (3 samples)
 
-THRESHOLD     = 0.5            # 若組員 1 使用其他閾值，執行時加 --threshold 覆寫
+THRESHOLD     = 0.5            # Override via --threshold if a different threshold is used
 DEFAULT_CHUNK = 256
 
 BASELINE_SINGLE_US = 327.72
@@ -24,20 +24,20 @@ BASELINE_F1        = 0.5390
 
 
 def float_to_fixed(arr):
-    """將 float32 特徵量化為 ap_fixed<16,6> 的 int16 原始位元。"""
+    """Quantize float32 features into int16 raw bits for ap_fixed<16,6>."""
     arr = np.asarray(arr, dtype=np.float32)
     return np.clip(np.round(arr * FIXED_SCALE), -32768, 32767).astype(np.int16)
 
 
 def fixed_u32_to_float(arr):
-    """從 Subset Converter 輸出的 32-bit 封包取低 16-bit，還原為 float32 機率。"""
+    """Extract the lower 16 bits from 32-bit Subset Converter packets and recover float32 probabilities."""
     u32 = np.atleast_1d(np.asarray(arr, dtype=np.uint32))
     low16 = (u32 & np.uint32(0xFFFF)).astype(np.uint16)
     return low16.view(np.int16).astype(np.float32) / FIXED_SCALE
 
 
 def to_labels(arr, threshold=THRESHOLD):
-    """把模型輸出轉成 0/1 標籤：如果是機率就套閾值，如果已經是整數就直接用。"""
+    """Convert model outputs to 0/1 labels: apply threshold if probabilities, otherwise cast directly."""
     arr = np.asarray(arr).reshape(-1)
     if np.issubdtype(arr.dtype, np.floating):
         is_prob = not np.all(np.isin(arr, (0.0, 1.0)))
@@ -78,27 +78,27 @@ def print_report(title, accuracy, macro_f1, report):
 
 
 class NidsAccelerator:
-    """包住 Overlay / DMA / Buffer 的操作（對齊 ap_fixed<16,6>、單筆 TLAST 與 3 筆管線深度）。"""
+    """Wrapper for Overlay / DMA / Buffer operations (aligned with ap_fixed<16,6>, per-sample TLAST, and 3-sample pipeline depth)."""
 
     def __init__(self, bitstream, chunk):
-        from pynq import Overlay, allocate  # 只在上板時才 import
+        from pynq import Overlay, allocate  # Import only when running on the board
 
-        print(f"[HW] 載入 Overlay: {bitstream}")
+        print(f"[HW] Loading Overlay: {bitstream}")
         self.ol = Overlay(bitstream)
         self.dma = getattr(self.ol, DMA_NAME)
         self.chunk = chunk
 
-        # 整批輸入 Buffer：chunk x 14 個 int16 = chunk x 28 bytes
+        # Batch input buffer: chunk x 14 int16 = chunk x 28 bytes
         self.in_buf    = allocate(shape=(chunk, N_FEATURES), dtype=IN_DMA_DTYPE)
-        # 管線預熱用單筆 Buffer：1 x 14 個 int16 = 28 bytes
+        # Single-sample buffer for pipeline warm-up: 1 x 14 int16 = 28 bytes
         self.in_single = allocate(shape=(1, N_FEATURES), dtype=IN_DMA_DTYPE)
-        # 單筆推論 Buffer：1 筆真實特徵 + PIPE_DEPTH 筆 0 沖洗管線
+        # Single-sample inference buffer: 1 real feature vector + PIPE_DEPTH zeros to flush pipeline
         self.in_one    = allocate(shape=(1 + PIPE_DEPTH, N_FEATURES), dtype=IN_DMA_DTYPE)
         self.in_one[:] = 0
-        # 單筆輸出 Buffer：1 個 uint32 = 4 bytes（因 Subset Converter 每筆拉高 TLAST=1）
+        # Single-sample output buffer: 1 uint32 = 4 bytes (Subset Converter asserts TLAST=1 per sample)
         self.out_one   = allocate(shape=(1,), dtype=OUT_DMA_DTYPE)
 
-        print(f"[HW] Buffer 配置完成 (chunk={chunk}, in=int16/28B, out=uint32/4B, pipe_depth={PIPE_DEPTH})")
+        print(f"[HW] Buffers allocated (chunk={chunk}, in=int16/28B, out=uint32/4B, pipe_depth={PIPE_DEPTH})")
         self._prime_pipeline()
 
     @staticmethod
@@ -116,10 +116,10 @@ class NidsAccelerator:
         t0 = time.perf_counter()
         while not channel.idle:
             if time.perf_counter() - t0 > timeout:
-                raise TimeoutError(f"{name} 等待超過 {timeout} 秒，請檢查硬體連線。")
+                raise TimeoutError(f"{name} timed out after {timeout} s. Please check hardware connections.")
 
     def _prime_pipeline(self):
-        """預熱管線：先填滿 PIPE_DEPTH 筆虛擬資料並驗證回傳通路，確保後續每次送 1 筆就吐 1 筆。"""
+        """Warm up the pipeline: fill PIPE_DEPTH dummy samples and verify the return path so subsequent transfers yield 1 output per input."""
         self.in_single[:] = 0
         self._flush(self.in_single)
         self.dma.recvchannel.transfer(self.out_one)
@@ -128,10 +128,10 @@ class NidsAccelerator:
             self._wait_timeout(self.dma.sendchannel, timeout=2.0, name=f"MM2S prime #{i+1}")
         self._wait_timeout(self.dma.recvchannel, timeout=2.0, name="S2MM prime")
         self._invalidate(self.out_one)
-        print(f"[HW] 管線預熱與健康檢查通過（dummy 輸出={fixed_u32_to_float(self.out_one)[0]:.4f}）")
+        print(f"[HW] Pipeline warm-up & health check passed (dummy output={fixed_u32_to_float(self.out_one)[0]:.4f})")
 
     def infer_one(self, x_q):
-        """單筆端對端推論：送入 1 筆特徵 + PIPE_DEPTH 筆 0 沖出結果，回傳 float32 機率。"""
+        """End-to-end single-flow inference: send 1 feature vector + PIPE_DEPTH zeros to flush the result, returning a float32 probability."""
         if x_q.dtype != IN_DMA_DTYPE:
             x_q = float_to_fixed(x_q)
         self.in_one[0, :] = x_q.reshape(N_FEATURES)
@@ -154,7 +154,7 @@ class NidsAccelerator:
         return float(fixed_u32_to_float(raw)[0])
 
     def infer_batch(self, X_q):
-        """整批串流推論：尾端自動補 PIPE_DEPTH 筆 0 沖出最後幾筆結果，並自動對齊索引。"""
+        """Streaming batch inference: append PIPE_DEPTH zeros at the tail to flush remaining outputs and align sample indices automatically."""
         if X_q.dtype != IN_DMA_DTYPE:
             X_q = float_to_fixed(X_q)
         n = X_q.shape[0]
@@ -167,7 +167,7 @@ class NidsAccelerator:
             m = end - start
             self.in_buf[:m] = X_padded[start:end]
             if m < self.chunk:
-                self.in_buf[m:] = 0  # 補齊 chunk 筆
+                self.in_buf[m:] = 0  # Zero-pad to fill chunk size
 
             self._flush(self.in_buf)
             self.dma.recvchannel.transfer(self.out_one)
@@ -193,10 +193,10 @@ class NidsAccelerator:
 
 
 class MockAccelerator:
-    """模擬模式：沒有板子時用軟體預測當作硬體輸出，用來驗證程式邏輯。"""
+    """Mock mode: use software predictions as hardware outputs to verify script logic without the board."""
 
     def __init__(self, sw_preds):
-        print("[MOCK] 模擬模式：以 sw_preds 當作硬體輸出（延遲數字無意義）")
+        print("[MOCK] Running in mock mode: using sw_preds as hardware output (latency numbers are meaningless)")
         self.sw = np.asarray(sw_preds).reshape(-1).astype(np.float32)
         self._idx = 0
 
@@ -233,12 +233,12 @@ def measure_batch(acc, X_q):
 
 def main(argv=None):
     p = argparse.ArgumentParser(description="PYNQ-Z2 NIDS accelerator test")
-    p.add_argument("--mock", action="store_true", help="不用板子，模擬模式")
-    p.add_argument("--bit", default=BITSTREAM, help="bitstream 檔名")
-    p.add_argument("--chunk", type=int, default=DEFAULT_CHUNK, help="每次 DMA 傳幾筆")
-    p.add_argument("--single-runs", type=int, default=1000, help="單筆量測次數")
-    p.add_argument("--threshold", type=float, default=THRESHOLD, help="分類閾值")
-    p.add_argument("--data-dir", default=None, help="資料檔所在資料夾（預設為腳本所在資料夾）")
+    p.add_argument("--mock", action="store_true", help="Run in mock mode without the FPGA board")
+    p.add_argument("--bit", default=BITSTREAM, help="Bitstream filename")
+    p.add_argument("--chunk", type=int, default=DEFAULT_CHUNK, help="Number of samples per DMA transfer chunk")
+    p.add_argument("--single-runs", type=int, default=1000, help="Number of single-flow latency measurement runs")
+    p.add_argument("--threshold", type=float, default=THRESHOLD, help="Classification probability threshold")
+    p.add_argument("--data-dir", default=None, help="Directory containing test data files (defaults to script directory)")
     args = p.parse_args(argv)
 
     if args.data_dir:
@@ -246,37 +246,37 @@ def main(argv=None):
     elif "__file__" in globals():
         os.chdir(os.path.dirname(os.path.abspath(__file__)))
 
-    # ---------- 讀資料並預先量化為 ap_fixed<16,6> (int16) ----------
+    # ---------- Load data and pre-quantize to ap_fixed<16,6> (int16) ----------
     X_test_f = np.load("X_test.npy").astype(np.float32)
     X_test_q = float_to_fixed(X_test_f)
     y_test   = np.load("y_test.npy").reshape(-1).astype(np.int32)
     sw_raw   = np.load("sw_preds.npy")
     sw_preds = to_labels(sw_raw, args.threshold)
     N = X_test_q.shape[0]
-    assert X_test_q.shape[1] == N_FEATURES, f"特徵維度應為 {N_FEATURES}，實際 {X_test_q.shape}"
-    assert len(y_test) == N and len(sw_preds) == N, "X_test / y_test / sw_preds 筆數不一致"
+    assert X_test_q.shape[1] == N_FEATURES, f"Expected {N_FEATURES} features, got {X_test_q.shape}"
+    assert len(y_test) == N and len(sw_preds) == N, "Sample count mismatch among X_test, y_test, and sw_preds"
     print(f"[DATA] X_test {X_test_q.shape} (int16 ap_fixed<16,6>), y_test {y_test.shape}, sw_preds {sw_preds.shape}")
 
-    # ---------- 建立加速器 ----------
+    # ---------- Initialize accelerator ----------
     acc = MockAccelerator(sw_raw) if args.mock else NidsAccelerator(args.bit, args.chunk)
 
     try:
-        # ---------- Single-flow 延遲 ----------
+        # ---------- Single-flow latency ----------
         single_us = measure_single(acc, X_test_q, args.single_runs)
         single_mean = float(np.mean(single_us))
-        print(f"[HW] Single-flow 測速完成 ({single_mean:.2f} µs)，開始執行 Batch ({N} 筆)...")
+        print(f"[HW] Single-flow benchmark done ({single_mean:.2f} µs), running Batch ({N} samples)...")
 
-        # ---------- Batch 推論 + 延遲 ----------
+        # ---------- Batch inference + latency ----------
         hw_raw, batch_total_us = measure_batch(acc, X_test_q)
         batch_per_us = batch_total_us / N
     finally:
         acc.close()
 
-    print(f"[SANITY] 硬體前 5 筆輸出機率: {np.round(hw_raw[:5], 4)}")
+    print(f"[SANITY] First 5 HW output probabilities: {np.round(hw_raw[:5], 4)}")
     hw_preds = to_labels(hw_raw, args.threshold)
     np.save("hw_preds.npy", hw_preds)
 
-    # ---------- 指標 ----------
+    # ---------- Metrics ----------
     sw_acc, sw_f1, sw_rep = classification_metrics(y_test, sw_preds)
     hw_acc, hw_f1, hw_rep = classification_metrics(y_test, hw_preds)
     agree = float(np.mean(hw_preds == sw_preds))
@@ -285,36 +285,36 @@ def main(argv=None):
     print_report("Software (Float32, sw_preds.npy)", sw_acc, sw_f1, sw_rep)
     print_report("Hardware (PYNQ-Z2 FPGA, ap_fixed<16,6>)", hw_acc, hw_f1, hw_rep)
 
-    print("\n----- HW vs SW 一致性 -----")
-    print(f"一致率   : {agree * 100:.2f}%  （不一致 {n_diff} / {N} 筆）")
+    print("\n----- HW vs SW Agreement -----")
+    print(f"Agreement Rate   : {agree * 100:.2f}%  ({n_diff} / {N} mismatches)")
     if n_diff:
         idx = np.where(hw_preds != sw_preds)[0][:10]
-        print(f"前幾個不一致的 index: {idx.tolist()}")
+        print(f"First mismatched indices: {idx.tolist()}")
 
-    print("\n----- 延遲 -----")
-    print(f"Single-flow 平均 : {single_mean:.2f} µs  "
+    print("\n----- Latency -----")
+    print(f"Single-flow Avg  : {single_mean:.2f} µs  "
           f"(min {np.min(single_us):.2f} / max {np.max(single_us):.2f}, n={len(single_us)})")
-    print(f"Batch 總時間     : {batch_total_us / 1000:.2f} ms  ({N} 筆, chunk={args.chunk})")
-    print(f"Batch 平均每筆   : {batch_per_us:.3f} µs")
+    print(f"Batch Total Time : {batch_total_us / 1000:.2f} ms  ({N} samples, chunk={args.chunk})")
+    print(f"Batch Avg/Sample : {batch_per_us:.3f} µs")
     if single_mean > 0:
         print(f"Speedup (Single) : {BASELINE_SINGLE_US / single_mean:.2f}x  (vs A9 {BASELINE_SINGLE_US} µs)")
     if batch_per_us > 0:
         print(f"Speedup (Batch)  : {BASELINE_SINGLE_US / batch_per_us:.2f}x")
 
-    # ---------- 可直接貼進報告的 Markdown 表格 ----------
-    print("\n----- Markdown 表格 -----")
-    print("| 項目 | Week 1 A9 軟體 | Week 2 軟體 Float32 | PYNQ-Z2 FPGA |")
+    # ---------- Markdown table ready for report ----------
+    print("\n----- Markdown Table -----")
+    print("| Metric | Week 1 A9 SW | Week 2 SW Float32 | PYNQ-Z2 FPGA |")
     print("|---|---|---|---|")
     print(f"| Accuracy | {BASELINE_ACC:.4f} | {sw_acc:.4f} | {hw_acc:.4f} |")
     print(f"| Macro F1 | {BASELINE_F1:.4f} | {sw_f1:.4f} | {hw_f1:.4f} |")
-    print(f"| Single-flow 延遲 (µs) | {BASELINE_SINGLE_US} | – | {single_mean:.2f} |")
-    print(f"| Batch 平均延遲 (µs/筆) | – | – | {batch_per_us:.3f} |")
+    print(f"| Single-flow Latency (µs) | {BASELINE_SINGLE_US} | – | {single_mean:.2f} |")
+    print(f"| Batch Avg Latency (µs/flow) | – | – | {batch_per_us:.3f} |")
     print(f"| Speedup (Single) | 1x | – | {BASELINE_SINGLE_US / single_mean:.2f}x |"
           if single_mean > 0 else "| Speedup (Single) | 1x | – | – |")
-    print(f"| HW/SW 一致率 | – | – | {agree * 100:.2f}% |")
+    print(f"| HW/SW Agreement | – | – | {agree * 100:.2f}% |")
 
     if args.mock:
-        print("\n[MOCK] 模擬模式完成：指標邏輯正常；延遲數字請以上板實測為準。")
+        print("\n[MOCK] Mock mode complete: metric logic verified; refer to on-board runs for actual latency.")
 
     return dict(hw_acc=hw_acc, hw_f1=hw_f1, agree=agree,
                 single_us=single_mean, batch_us=batch_per_us)

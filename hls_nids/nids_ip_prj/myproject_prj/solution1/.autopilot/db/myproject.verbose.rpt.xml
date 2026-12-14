@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'myproject'" level="0">
-<item name = "Date">Thu Dec 10 14:30:06 2026
+<item name = "Date">Thu Dec 10 17:26:38 2026
 </item>
 <item name = "Version">2023.2 (Build 4023990 on Oct 11 2023)</item>
 <item name = "Project">myproject_prj</item>
@@ -55,7 +55,7 @@
 <column name="DSP">-, -, -, -, -</column>
 <column name="Expression">-, -, 0, 2, -</column>
 <column name="FIFO">-, -, 495, 340, -</column>
-<column name="Instance">33, 65, 11317, 7053, -</column>
+<column name="Instance">33, 65, 11415, 7053, -</column>
 <column name="Memory">-, -, -, -, -</column>
 <column name="Multiplexer">-, -, -, -, -</column>
 <column name="Register">-, -, -, -, -</column>
@@ -67,9 +67,9 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0">dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s, 16, 32, 4300, 2098, 0</column>
-<column name="dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s, 0, 1, 992, 711, 0</column>
-<column name="dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0">dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s, 16, 32, 5176, 2121, 0</column>
+<column name="dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_U0">dense_array_ap_fixed_14u_array_ap_fixed_16_6_5_3_0_32u_config2_s, 16, 32, 4364, 2098, 0</column>
+<column name="dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_U0">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s, 0, 1, 994, 711, 0</column>
+<column name="dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_U0">dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s, 16, 32, 5208, 2121, 0</column>
 <column name="relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_U0">relu_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_16u_relu_config5_s, 0, 0, 260, 660, 0</column>
 <column name="relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_U0">relu_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_32u_relu_config3_s, 0, 0, 516, 1268, 0</column>
 <column name="sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_U0">sigmoid_array_array_ap_fixed_16_6_5_3_0_1u_sigmoid_config7_s, 1, 0, 73, 195, 0</column>

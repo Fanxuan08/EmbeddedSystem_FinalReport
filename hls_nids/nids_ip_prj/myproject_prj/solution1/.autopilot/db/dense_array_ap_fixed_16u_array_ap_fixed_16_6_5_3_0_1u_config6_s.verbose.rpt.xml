@@ -1,7 +1,7 @@
 <profile>
 
 <section name = "Vitis HLS Report for 'dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s'" level="0">
-<item name = "Date">Thu Dec 10 14:30:05 2026
+<item name = "Date">Thu Dec 10 17:26:36 2026
 </item>
 <item name = "Version">2023.2 (Build 4023990 on Oct 11 2023)</item>
 <item name = "Project">myproject_prj</item>
@@ -51,9 +51,9 @@
 <column name="Expression">-, -, 0, 63, -</column>
 <column name="FIFO">-, -, -, -, -</column>
 <column name="Instance">-, 1, 67, 67, -</column>
-<column name="Memory">0, -, 11, 3, -</column>
+<column name="Memory">0, -, 12, 3, -</column>
 <column name="Multiplexer">-, -, -, 546, -</column>
-<column name="Register">-, -, 914, 32, -</column>
+<column name="Register">-, -, 915, 32, -</column>
 <specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
 <specialColumn name="Utilization (%)">0, ~0, ~0, 1, 0</specialColumn>
 </table>
@@ -62,8 +62,8 @@
 <section name = "" level="1">
 <item name = "Instance"><table name="" hasTotal="1">
 <keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
-<column name="mul_16s_11s_26_2_1_U83">mul_16s_11s_26_2_1, 0, 1, 67, 2, 0</column>
-<column name="sparsemux_33_4_16_1_1_U82">sparsemux_33_4_16_1_1, 0, 0, 0, 65, 0</column>
+<column name="mul_16s_12s_26_2_1_U84">mul_16s_12s_26_2_1, 0, 1, 67, 2, 0</column>
+<column name="sparsemux_33_4_16_1_1_U83">sparsemux_33_4_16_1_1, 0, 0, 0, 65, 0</column>
 </table>
 </item>
 <item name = "DSP"><table name="" hasTotal="0">
@@ -72,7 +72,7 @@
 </item>
 <item name = "Memory"><table name="" hasTotal="1">
 <keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
-<column name="w6_U">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R, 0, 11, 3, 0, 16, 11, 1, 176</column>
+<column name="w6_U">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R, 0, 12, 3, 0, 16, 12, 1, 192</column>
 </table>
 </item>
 <item name = "FIFO"><table name="" hasTotal="1">
@@ -222,7 +222,7 @@
 <column name="phi_ln45_reg_186_pp0_iter1_reg">4, 0, 4, 0</column>
 <column name="start_once_reg">1, 0, 1, 0</column>
 <column name="trunc_ln3_reg_1018">16, 0, 16, 0</column>
-<column name="w_reg_1003">11, 0, 11, 0</column>
+<column name="w_reg_1003">12, 0, 12, 0</column>
 <column name="icmp_ln42_reg_909">64, 32, 1, 0</column>
 </table>
 </item>

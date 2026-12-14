@@ -39,7 +39,7 @@ module myproject_dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_
     address31, ce31, q31, 
     reset, clk);
 
-parameter DataWidth = 11;
+parameter DataWidth = 12;
 parameter AddressWidth = 9;
 parameter AddressRange = 512;
  
