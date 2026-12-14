@@ -71,7 +71,7 @@ def load_keras3_mlp_in_keras2(keras_path):
 
 
 # 1. Load and inspect architecture and parameter count
-model = load_keras3_mlp_in_keras2("nids_mlp_float.keras")
+model = load_keras3_mlp_in_keras2("nids_mlp_opt.keras")
 model.summary()
 
 # 2. Load test set and verify Macro F1
@@ -97,7 +97,7 @@ config["Model"]["ReuseFactor"] = 16
 hls_model = hls4ml.converters.convert_from_keras_model(
     model,
     hls_config=config,
-    output_dir="nids_ip_prj",
+    output_dir="nids_ip_prj_final",
     part="xc7z020clg400-1",
     io_type="io_stream",
     backend="Vitis",

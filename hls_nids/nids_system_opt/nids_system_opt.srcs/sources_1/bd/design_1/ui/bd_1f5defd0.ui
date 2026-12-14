@@ -1,38 +1,38 @@
 {
    "ActiveEmotionalView":"Default View",
-   "Default View_ScaleFactor":"0.346979",
-   "Default View_TopLeft":"9,-242",
+   "Default View_ScaleFactor":"0.915683",
+   "Default View_TopLeft":"118,-131",
    "ExpandedHierarchyInLayout":"",
    "guistr":"# # String gsaved with Nlview 7.5.8 2022-09-21 7111 VDI=41 GEI=38 GUI=JA:10.0
 #  -string -flagsOSRD
-preplace port DDR -pg 1 -lvl 8 -x 2460 -y 170 -defaultsOSRD
-preplace port FIXED_IO -pg 1 -lvl 8 -x 2460 -y 190 -defaultsOSRD
-preplace inst processing_system7_0 -pg 1 -lvl 7 -x 2190 -y 220 -defaultsOSRD
-preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1470 -y 180 -defaultsOSRD
-preplace inst myproject_0 -pg 1 -lvl 3 -x 790 -y 320 -defaultsOSRD
+preplace port DDR -pg 1 -lvl 8 -x 2540 -y 170 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 8 -x 2540 -y 190 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 7 -x 2270 -y 220 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 5 -x 1550 -y 180 -defaultsOSRD
+preplace inst myproject_0 -pg 1 -lvl 3 -x 830 -y 320 -defaultsOSRD
 preplace inst xlconstant_0 -pg 1 -lvl 2 -x 500 -y 90 -defaultsOSRD
-preplace inst ps7_0_axi_periph -pg 1 -lvl 4 -x 1120 -y 130 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 4 -x 1210 -y 130 -defaultsOSRD
 preplace inst rst_ps7_0_100M -pg 1 -lvl 1 -x 200 -y 280 -defaultsOSRD
-preplace inst axi_mem_intercon -pg 1 -lvl 6 -x 1810 -y 210 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 6 -x 1890 -y 210 -defaultsOSRD
 preplace inst axis_dwidth_converter_0 -pg 1 -lvl 2 -x 500 -y 250 -defaultsOSRD
-preplace inst axis_subset_converter_0 -pg 1 -lvl 4 -x 1120 -y 340 -defaultsOSRD
+preplace inst axis_tlast_gen_0 -pg 1 -lvl 3 -x 830 -y 90 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 20 380 370 340 660 170 1040 250 1380 60 1740 60 2040 330 2500
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 8 30 430 NJ 430 NJ 430 NJ 430 NJ 430 NJ 430 NJ 430 2510
+preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 5 380 330 680 180 1050 260 1370 50 1730
 preplace netloc xlconstant_0_dout 1 2 1 610J 90n
-preplace netloc processing_system7_0_FCLK_CLK0 1 0 8 20 380 380 370 640 450 940 250 1290 60 1660 60 1960 330 2420
-preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 8 30 470 NJ 470 NJ 470 NJ 470 NJ 470 NJ 470 NJ 470 2430
-preplace netloc rst_ps7_0_100M_peripheral_aresetn 1 1 5 390 330 630 460 950 260 1280 50 1650
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 1 5 390 420 NJ 420 NJ 420 NJ 420 1720
+preplace netloc axi_dma_0_M_AXI_MM2S 1 5 1 N 120
+preplace netloc axi_dma_0_M_AXI_S2MM 1 5 1 N 140
+preplace netloc axi_mem_intercon_M00_AXI 1 6 1 N 210
+preplace netloc axis_dwidth_converter_0_M_AXIS 1 2 1 670 250n
+preplace netloc axis_tlast_gen_0_m_axis 1 3 2 990J 10 1360
+preplace netloc myproject_0_layer7_out 1 2 2 680 10 980
 preplace netloc processing_system7_0_DDR 1 7 1 NJ 170
 preplace netloc processing_system7_0_FIXED_IO 1 7 1 NJ 190
-preplace netloc processing_system7_0_M_AXI_GP0 1 3 5 960 420 NJ 420 NJ 420 NJ 420 2440
+preplace netloc processing_system7_0_M_AXI_GP0 1 3 5 1060 360 NJ 360 NJ 360 NJ 360 2520
 preplace netloc ps7_0_axi_periph_M00_AXI 1 4 1 N 130
-preplace netloc axi_dma_0_M_AXI_MM2S 1 5 1 N 120
-preplace netloc axi_mem_intercon_M00_AXI 1 6 1 N 210
-preplace netloc axi_dma_0_M_AXI_S2MM 1 5 1 N 140
-preplace netloc axi_dma_0_M_AXIS_MM2S 1 1 5 390 10 NJ 10 NJ 10 NJ 10 1640
-preplace netloc axis_dwidth_converter_0_M_AXIS 1 2 1 N 250
-preplace netloc myproject_0_layer7_out 1 3 1 N 320
-preplace netloc axis_subset_converter_0_M_AXIS 1 4 1 1300 150n
-levelinfo -pg 1 0 200 500 790 1120 1470 1810 2190 2460
-pagesize -pg 1 -db -bbox -sgen 0 0 2580 480
+levelinfo -pg 1 0 200 500 830 1210 1550 1890 2270 2540
+pagesize -pg 1 -db -bbox -sgen 0 0 2660 480
 "
 }
 {

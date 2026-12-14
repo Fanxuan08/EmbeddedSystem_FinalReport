@@ -1,0 +1,77 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "6 3 1 4 2 5",
+    "file": "myproject.cpp",
+    "fileloc": 6,
+    "instructions": 24,
+    "name": "myproject",
+    "total_instructions": 6375
+  },
+  "1": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 1755,
+    "loads": {
+      "G": 128
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, config4>",
+    "total_instructions": 2059
+  },
+  "2": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 89,
+    "loads": {
+      "G": 4
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, config6>",
+    "total_instructions": 191
+  },
+  "3": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 133,
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, relu_config3>",
+    "total_instructions": 549
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 69,
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, relu_config5>",
+    "total_instructions": 277
+  },
+  "5": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 65,
+    "instructions": 33,
+    "loads": {
+      "G": 1
+    },
+    "name": "sigmoid<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, sigmoid_config7>",
+    "total_instructions": 36
+  },
+  "6": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 3015,
+    "loads": {
+      "G": 224
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 14>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, config2>",
+    "total_instructions": 3239
+  }
+}

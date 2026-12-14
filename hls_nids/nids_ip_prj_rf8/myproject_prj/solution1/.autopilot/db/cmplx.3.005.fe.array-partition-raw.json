@@ -1,0 +1,89 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "6 2 3 4 5 1",
+    "file": "myproject.cpp",
+    "fileloc": 6,
+    "instructions": 24,
+    "name": "myproject",
+    "total_instructions": 2359
+  },
+  "1": {
+    "basicblocks": 4,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 65,
+    "instructions": 33,
+    "loads": {
+      "G": 1
+    },
+    "name": "sigmoid<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, sigmoid_config7>",
+    "total_instructions": 33
+  },
+  "2": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 133,
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, relu_config3>",
+    "total_instructions": 133
+  },
+  "3": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 1020,
+    "loads": {
+      "G": 64,
+      "L": 32
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, config4>",
+    "stores": {
+      "L": 32
+    },
+    "total_instructions": 1020
+  },
+  "4": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 69,
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, relu_config5>",
+    "total_instructions": 69
+  },
+  "5": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 110,
+    "loads": {
+      "G": 2,
+      "L": 16
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, config6>",
+    "stores": {
+      "L": 16
+    },
+    "total_instructions": 110
+  },
+  "6": {
+    "basicblocks": 3,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 970,
+    "loads": {
+      "G": 64,
+      "L": 14
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 14>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, config2>",
+    "stores": {
+      "L": 14
+    },
+    "total_instructions": 970
+  }
+}

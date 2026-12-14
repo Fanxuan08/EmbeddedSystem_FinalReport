@@ -48,7 +48,7 @@
 
 
 // IP VLNV: xilinx.com:hls:myproject:1.0
-// IP Revision: 2114911167
+// IP Revision: 0
 
 `timescale 1ns/1ps
 

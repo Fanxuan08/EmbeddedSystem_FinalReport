@@ -1,7 +1,7 @@
 `timescale 1ns / 1ps
 
 module axis_tlast_gen #(
-    parameter integer BATCH_SIZE = 256
+    parameter integer BATCH_SIZE = 1024
 )(
     input  wire        aclk,
     input  wire        aresetn,

@@ -2,10 +2,10 @@
 -- Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
 -- --------------------------------------------------------------------------------
 -- Tool Version: Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
--- Date        : Thu Dec 10 16:56:12 2026
+-- Date        : Mon Dec 14 21:57:06 2026
 -- Host        : Fanxuan running 64-bit major release  (build 9200)
--- Command     : write_vhdl -force -mode synth_stub -rename_top design_1_auto_us_0 -prefix
---               design_1_auto_us_0_ design_1_auto_us_0_stub.vhdl
+-- Command     : write_vhdl -force -mode synth_stub
+--               c:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.gen/sources_1/bd/design_1/ip/design_1_auto_us_0/design_1_auto_us_0_stub.vhdl
 -- Design      : design_1_auto_us_0
 -- Purpose     : Stub declaration of top-level module interface
 -- Device      : xc7z020clg400-1

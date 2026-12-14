@@ -1,0 +1,132 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "2 3 1 8 6 4",
+    "file": "myproject.cpp",
+    "fileloc": 6,
+    "instructions": 49,
+    "name": "myproject",
+    "total_instructions": 10758
+  },
+  "1": {
+    "basicblocks": 259,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 3408,
+    "loads": {
+      "G": 128,
+      "L": 144
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, config4>",
+    "stores": {
+      "L": 320
+    },
+    "total_instructions": 3408
+  },
+  "2": {
+    "basicblocks": 451,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 5850,
+    "loads": {
+      "G": 224,
+      "L": 256
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 14>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, config2>",
+    "stores": {
+      "L": 526
+    },
+    "total_instructions": 5850
+  },
+  "3": {
+    "basicblocks": 97,
+    "calls": "7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7 7",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 621,
+    "loads": {
+      "L": 64
+    },
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 32>, relu_config3>",
+    "stores": {
+      "L": 96
+    },
+    "total_instructions": 813
+  },
+  "4": {
+    "basicblocks": 4,
+    "calls": "5 5",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 65,
+    "instructions": 51,
+    "loads": {
+      "G": 1,
+      "L": 2
+    },
+    "name": "sigmoid<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, sigmoid_config7>",
+    "stores": {
+      "L": 2
+    },
+    "total_instructions": 55
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_types.h",
+    "fileloc": 17,
+    "instructions": 2,
+    "name": "operator[]",
+    "total_instructions": 2
+  },
+  "6": {
+    "basicblocks": 11,
+    "calls": "",
+    "file": "nnet_dense_stream.h",
+    "fileloc": 82,
+    "instructions": 170,
+    "loads": {
+      "G": 4,
+      "L": 5
+    },
+    "name": "dense<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 1>, config6>",
+    "stores": {
+      "L": 26
+    },
+    "total_instructions": 170
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_types.h",
+    "fileloc": 17,
+    "instructions": 2,
+    "name": "operator[]",
+    "total_instructions": 2
+  },
+  "8": {
+    "basicblocks": 49,
+    "calls": "9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 9",
+    "file": "nnet_activation_stream.h",
+    "fileloc": 39,
+    "instructions": 317,
+    "loads": {
+      "L": 32
+    },
+    "name": "relu<nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, nnet::array<ap_fixed<16, 6, AP_TRN, AP_WRAP, 0>, 16>, relu_config5>",
+    "stores": {
+      "L": 48
+    },
+    "total_instructions": 413
+  },
+  "9": {
+    "basicblocks": 1,
+    "calls": "",
+    "file": "nnet_types.h",
+    "fileloc": 17,
+    "instructions": 2,
+    "name": "operator[]",
+    "total_instructions": 2
+  }
+}

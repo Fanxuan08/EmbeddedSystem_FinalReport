@@ -17,7 +17,7 @@ proc create_report { reportName command } {
   }
 }
 namespace eval ::optrace {
-  variable script "C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/impl_1/design_1_wrapper.tcl"
+  variable script "C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.runs/impl_1/design_1_wrapper.tcl"
   variable category "vivado_impl"
 }
 
@@ -131,19 +131,19 @@ OPTRACE "create in-memory project" START { }
   set_param project.singleFileAddWarning.threshold 0
 OPTRACE "create in-memory project" END { }
 OPTRACE "set parameters" START { }
-  set_property webtalk.parent_dir C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.cache/wt [current_project]
-  set_property parent.project_path C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.xpr [current_project]
-  set_property ip_repo_paths C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_ip_prj/myproject_prj/solution1/impl/ip [current_project]
+  set_property webtalk.parent_dir C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.cache/wt [current_project]
+  set_property parent.project_path C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.xpr [current_project]
+  set_property ip_repo_paths C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_ip_prj_final/myproject_prj/solution1/impl/ip [current_project]
   update_ip_catalog
-  set_property ip_output_repo C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.cache/ip [current_project]
+  set_property ip_output_repo C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.cache/ip [current_project]
   set_property ip_cache_permissions {read write} [current_project]
   set_property XPM_LIBRARIES {XPM_CDC XPM_FIFO XPM_MEMORY} [current_project]
 OPTRACE "set parameters" END { }
 OPTRACE "add files" START { }
-  add_files -quiet C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/synth_1/design_1_wrapper.dcp
+  add_files -quiet C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.runs/synth_1/design_1_wrapper.dcp
   set_msg_config -source 4 -id {BD 41-1661} -limit 0
   set_param project.isImplRun true
-  add_files C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.srcs/sources_1/bd/design_1/design_1.bd
+  add_files C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.srcs/sources_1/bd/design_1/design_1.bd
   set_param project.isImplRun false
 OPTRACE "read constraints: implementation" START { }
 OPTRACE "read constraints: implementation" END { }

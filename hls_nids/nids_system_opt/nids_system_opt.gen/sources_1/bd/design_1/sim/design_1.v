@@ -2,7 +2,7 @@
 //Copyright 2022-2023 Advanced Micro Devices, Inc. All Rights Reserved.
 //--------------------------------------------------------------------------------
 //Tool Version: Vivado v.2023.2 (win64) Build 4029153 Fri Oct 13 20:14:34 MDT 2023
-//Date        : Thu Dec 10 17:31:55 2026
+//Date        : Mon Dec 14 21:53:31 2026
 //Host        : Fanxuan running 64-bit major release  (build 9200)
 //Command     : generate_target design_1.bd
 //Design      : design_1
@@ -10,7 +10,7 @@
 //--------------------------------------------------------------------------------
 `timescale 1 ps / 1 ps
 
-(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=18,numReposBlks=12,numNonXlnxBlks=0,numHierBlks=6,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=1,numHdlrefBlks=0,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=3,da_clkrst_cnt=3,da_ps7_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
+(* CORE_GENERATION_INFO = "design_1,IP_Integrator,{x_ipVendor=xilinx.com,x_ipLibrary=BlockDiagram,x_ipName=design_1,x_ipVersion=1.00.a,x_ipLanguage=VERILOG,numBlks=18,numReposBlks=12,numNonXlnxBlks=0,numHierBlks=6,maxHierDepth=0,numSysgenBlks=0,numHlsBlks=1,numHdlrefBlks=1,numPkgbdBlks=0,bdsource=USER,da_axi4_cnt=3,da_clkrst_cnt=3,da_ps7_cnt=1,synth_mode=Hierarchical}" *) (* HW_HANDOFF = "design_1.hwdef" *) 
 module design_1
    (DDR_addr,
     DDR_ba,
@@ -130,10 +130,10 @@ module design_1
   wire [223:0]axis_dwidth_converter_0_M_AXIS_TDATA;
   wire axis_dwidth_converter_0_M_AXIS_TREADY;
   wire axis_dwidth_converter_0_M_AXIS_TVALID;
-  wire [31:0]axis_subset_converter_0_M_AXIS_TDATA;
-  wire axis_subset_converter_0_M_AXIS_TLAST;
-  wire axis_subset_converter_0_M_AXIS_TREADY;
-  wire axis_subset_converter_0_M_AXIS_TVALID;
+  wire [31:0]axis_tlast_gen_0_m_axis_TDATA;
+  wire axis_tlast_gen_0_m_axis_TLAST;
+  wire axis_tlast_gen_0_m_axis_TREADY;
+  wire axis_tlast_gen_0_m_axis_TVALID;
   wire [15:0]myproject_0_layer7_out_TDATA;
   wire myproject_0_layer7_out_TREADY;
   wire myproject_0_layer7_out_TVALID;
@@ -272,11 +272,11 @@ module design_1
         .s_axi_lite_wdata(ps7_0_axi_periph_M00_AXI_WDATA),
         .s_axi_lite_wready(ps7_0_axi_periph_M00_AXI_WREADY),
         .s_axi_lite_wvalid(ps7_0_axi_periph_M00_AXI_WVALID),
-        .s_axis_s2mm_tdata(axis_subset_converter_0_M_AXIS_TDATA),
+        .s_axis_s2mm_tdata(axis_tlast_gen_0_m_axis_TDATA),
         .s_axis_s2mm_tkeep({1'b1,1'b1,1'b1,1'b1}),
-        .s_axis_s2mm_tlast(axis_subset_converter_0_M_AXIS_TLAST),
-        .s_axis_s2mm_tready(axis_subset_converter_0_M_AXIS_TREADY),
-        .s_axis_s2mm_tvalid(axis_subset_converter_0_M_AXIS_TVALID));
+        .s_axis_s2mm_tlast(axis_tlast_gen_0_m_axis_TLAST),
+        .s_axis_s2mm_tready(axis_tlast_gen_0_m_axis_TREADY),
+        .s_axis_s2mm_tvalid(axis_tlast_gen_0_m_axis_TVALID));
   design_1_axi_mem_intercon_0 axi_mem_intercon
        (.ACLK(processing_system7_0_FCLK_CLK0),
         .ARESETN(rst_ps7_0_100M_peripheral_aresetn),
@@ -364,13 +364,13 @@ module design_1
         .s_axis_tlast(axi_dma_0_M_AXIS_MM2S_TLAST),
         .s_axis_tready(axi_dma_0_M_AXIS_MM2S_TREADY),
         .s_axis_tvalid(axi_dma_0_M_AXIS_MM2S_TVALID));
-  design_1_axis_subset_converter_0_0 axis_subset_converter_0
+  design_1_axis_tlast_gen_0_0 axis_tlast_gen_0
        (.aclk(processing_system7_0_FCLK_CLK0),
         .aresetn(rst_ps7_0_100M_peripheral_aresetn),
-        .m_axis_tdata(axis_subset_converter_0_M_AXIS_TDATA),
-        .m_axis_tlast(axis_subset_converter_0_M_AXIS_TLAST),
-        .m_axis_tready(axis_subset_converter_0_M_AXIS_TREADY),
-        .m_axis_tvalid(axis_subset_converter_0_M_AXIS_TVALID),
+        .m_axis_tdata(axis_tlast_gen_0_m_axis_TDATA),
+        .m_axis_tlast(axis_tlast_gen_0_m_axis_TLAST),
+        .m_axis_tready(axis_tlast_gen_0_m_axis_TREADY),
+        .m_axis_tvalid(axis_tlast_gen_0_m_axis_TVALID),
         .s_axis_tdata(myproject_0_layer7_out_TDATA),
         .s_axis_tready(myproject_0_layer7_out_TREADY),
         .s_axis_tvalid(myproject_0_layer7_out_TVALID));

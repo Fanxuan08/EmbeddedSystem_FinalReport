@@ -48,11 +48,11 @@
 
 
 // IP VLNV: xilinx.com:hls:myproject:1.0
-// IP Revision: 2114911167
+// IP Revision: 0
 
 (* X_CORE_INFO = "myproject,Vivado 2023.2" *)
 (* CHECK_LICENSE_TYPE = "design_1_myproject_0_0,myproject,{}" *)
-(* CORE_GENERATION_INFO = "design_1_myproject_0_0,myproject,{x_ipProduct=Vivado 2023.2,x_ipVendor=xilinx.com,x_ipLibrary=hls,x_ipName=myproject,x_ipVersion=1.0,x_ipCoreRevision=2114911167,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
+(* CORE_GENERATION_INFO = "design_1_myproject_0_0,myproject,{x_ipProduct=Vivado 2023.2,x_ipVendor=xilinx.com,x_ipLibrary=hls,x_ipName=myproject,x_ipVersion=1.0,x_ipCoreRevision=0,x_ipLanguage=VERILOG,x_ipSimLanguage=MIXED}" *)
 (* IP_DEFINITION_SOURCE = "HLS" *)
 (* DowngradeIPIdentifiedWarnings = "yes" *)
 module design_1_myproject_0_0 (

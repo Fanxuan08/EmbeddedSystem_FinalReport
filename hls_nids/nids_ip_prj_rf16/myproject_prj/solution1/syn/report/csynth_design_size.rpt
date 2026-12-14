@@ -1,0 +1,87 @@
+================================================================
+== Design Size Report
+================================================================
+
+* Total Instructions per Compilation Phase
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Phase         | Step                        | Instructions | Description                                                                            |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Compile/Link  |                             | 3,500        | After all functions are compiled and linked into a single design                       |
+|               |                             |              |                                                                                        |
+| Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
+|               | (1) unroll                  | 7,593        | user unroll pragmas are applied                                                        |
+|               | (2) simplification          | 3,483        | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  | 2,338        | user inline pragmas are applied                                                        |
+|               | (4) simplification          | 1,728        | simplification of applied user inline pragmas                                          |
+|               |                             |              |                                                                                        |
+| Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
+|               | (1) array partition         | 1,494        | user array partition pragmas are applied                                               |
+|               | (2) simplification          | 1,305        | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  | 1,315        | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           | 2,569        | apply array reshape pragmas                                                            |
+|               | (5) access patterns         | 2,711        | array access pattern optmizations                                                      |
+|               |                             |              |                                                                                        |
+| Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
+|               | (1) loop simplification     | 2,566        | loop and instruction simplification                                                    |
+|               | (2) parallelization         | 2,563        | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         | 2,562        | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          | 2,562        | simplification of design after performance transformations                             |
+|               |                             |              |                                                                                        |
+| HW Transforms |                             |              | After hardware transfomations                                                          |
+|               | (1) lowering                | 2,403        | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           | 2,485        | high level synthesis optimizations                                                     |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+
+* Instructions per Function for each Compilation Phase
++----------------------------------------+-----------------------------+----------------+---------------+--------------+-------------+---------------+
+| Function                               | Location                    | Compile/Link   | Unroll/Inline | Array/Struct | Performance | HW Transforms |
++----------------------------------------+-----------------------------+----------------+---------------+--------------+-------------+---------------+
+| + myproject                            | myproject.cpp:6             | 3,500          | 1,728         | 2,711        | 2,562       | 2,485         |
+|  + dense<nnet::array<ap_fixed<1...     | nnet_dense_stream.h:82      |  683           |  608          |  827         |  731        |  763          |
+|   + data_prepare<nnet::array<ap_...    | nnet_dense_stream.h:28      |   75           |               |              |             |               |
+|      operator[]                        | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
+|   + dense_resource_wrapper<ap_fi...    | nnet_dense_stream.h:21      |  517           |               |              |             |               |
+|    + dense_resource<ap_fixed<16, ...   | nnet_dense_resource.h:233   |  515           |               |              |             |               |
+|     + dense_resource_rf_leq_nin<ap...  | nnet_dense_resource.h:13    |  513           |               |              |             |               |
+|        product                         | nnet_mult.h:70              |  137           |               |              |             |               |
+|        cast<ap_fixed<16, 6, AP_TRN,... | nnet_mult.h:110             |    3           |               |              |             |               |
+|   + res_write<nnet::array<ap_fix...    | nnet_dense_stream.h:53      |   71           |               |              |             |               |
+|      operator[]                        | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
+|  + relu<nnet::array<ap_fixed<16...     | nnet_activation_stream.h:39 |  215           |  229          |  549         |  549        |  478          |
+|     operator[]                         | nnet_types.h:17             |   12 (4 calls) |               |              |             |               |
+|  + dense<nnet::array<ap_fixed<1...     | nnet_dense_stream.h:82      |  683           |  605          |  847         |  799        |  812          |
+|   + data_prepare<nnet::array<ap_...    | nnet_dense_stream.h:28      |   75           |               |              |             |               |
+|      operator[]                        | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
+|   + dense_resource_wrapper<ap_fi...    | nnet_dense_stream.h:21      |  517           |               |              |             |               |
+|    + dense_resource<ap_fixed<16, ...   | nnet_dense_resource.h:233   |  515           |               |              |             |               |
+|     + dense_resource_rf_leq_nin<ap...  | nnet_dense_resource.h:13    |  513           |               |              |             |               |
+|        product                         | nnet_mult.h:70              |  137           |               |              |             |               |
+|        cast<ap_fixed<16, 6, AP_TRN,... | nnet_mult.h:110             |    3           |               |              |             |               |
+|   + res_write<nnet::array<ap_fix...    | nnet_dense_stream.h:53      |   71           |               |              |             |               |
+|      operator[]                        | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
+|  + relu<nnet::array<ap_fixed<16...     | nnet_activation_stream.h:39 |  215           |  117          |  277         |  277        |  238          |
+|     operator[]                         | nnet_types.h:17             |   12 (4 calls) |               |              |             |               |
+|  + dense<nnet::array<ap_fixed<1...     | nnet_dense_stream.h:82      |  683           |   87          |  149         |  146        |  127          |
+|   + data_prepare<nnet::array<ap_...    | nnet_dense_stream.h:28      |   75           |               |              |             |               |
+|      operator[]                        | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
+|   + dense_resource_wrapper<ap_fi...    | nnet_dense_stream.h:21      |  517           |               |              |             |               |
+|    + dense_resource<ap_fixed<16, ...   | nnet_dense_resource.h:233   |  515           |               |              |             |               |
+|     + dense_resource_rf_leq_nin<ap...  | nnet_dense_resource.h:13    |  513           |               |              |             |               |
+|        product                         | nnet_mult.h:70              |  137           |               |              |             |               |
+|        cast<ap_fixed<16, 6, AP_TRN,... | nnet_mult.h:110             |    3           |               |              |             |               |
+|   + res_write<nnet::array<ap_fix...    | nnet_dense_stream.h:53      |   71           |               |              |             |               |
+|      operator[]                        | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
+|  + sigmoid<nnet::array<ap_fixed...     | nnet_activation_stream.h:65 |  948           |   33          |   38         |   36        |   33          |
+|   + init_sigmoid_table<sigmoid_c...    | nnet_activation.h:81        |  431           |               |              |             |               |
+|      sigmoid_fcn_float                 | nnet_activation.h:79        |    9           |               |              |             |               |
+|     operator[]                         | nnet_types.h:17             |    6 (2 calls) |               |              |             |               |
++----------------------------------------+-----------------------------+----------------+---------------+--------------+-------------+---------------+
+
+* Design Size Message Settings
++---------------------------------------------+--------+------------------------------------------------------------------+
+| Message Setting                             | Value  | Description                                                      |
++---------------------------------------------+--------+------------------------------------------------------------------+
+| config_compile -design_size_maximum_warning | 100000 | Show a warning when total design instructions exceeds this value |
++---------------------------------------------+--------+------------------------------------------------------------------+
+
+

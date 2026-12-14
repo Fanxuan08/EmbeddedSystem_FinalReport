@@ -1,0 +1,18 @@
+Backend: Vitis
+ClockPeriod: 5
+HLSConfig:
+  Model:
+    BramFactor: 1000000000
+    Precision: ap_fixed<16,6>
+    ReuseFactor: 4
+    Strategy: Resource
+    TraceOutput: false
+IOType: io_stream
+InputData: null
+KerasModel: !keras_model 'nids_ip_prj_rf4/keras_model.h5'
+OutputDir: nids_ip_prj_rf4
+OutputPredictions: null
+Part: xc7z020clg400-1
+ProjectName: myproject
+Stamp: ca8eb85D
+Version: 1.0.0

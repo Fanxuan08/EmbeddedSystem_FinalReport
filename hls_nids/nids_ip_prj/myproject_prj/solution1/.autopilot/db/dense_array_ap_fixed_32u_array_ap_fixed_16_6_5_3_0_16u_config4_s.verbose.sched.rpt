@@ -3,7 +3,7 @@
 ================================================================
 == Vitis HLS Report for 'dense_array_ap_fixed_32u_array_ap_fixed_16_6_5_3_0_16u_config4_s'
 ================================================================
-* Date:           Thu Dec 10 17:26:27 2026
+* Date:           Mon Dec 14 21:46:39 2026
 
 * Version:        2023.2 (Build 4023990 on Oct 11 2023)
 * Project:        myproject_prj
@@ -586,8 +586,8 @@ The critical path consists of the following:
  <State 4>: 3.652ns
 The critical path consists of the following:
 	'phi' operation 16 bit ('data_pack_62_rewind', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) with incoming values : ('data', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) [9]  (0.000 ns)
-	multiplexor before 'phi' operation 16 bit ('data_pack') with incoming values : ('data', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) [126]  (1.588 ns)
-	'phi' operation 16 bit ('data_pack') with incoming values : ('data', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) [126]  (0.000 ns)
+	multiplexor before 'phi' operation 16 bit ('data_pack') with incoming values : ('data', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) [111]  (1.588 ns)
+	'phi' operation 16 bit ('data_pack') with incoming values : ('data', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) [111]  (0.000 ns)
 	'sparsemux' operation 16 bit ('a', firmware/nnet_utils/nnet_dense_stream.h:43->firmware/nnet_utils/nnet_dense_stream.h:93) [131]  (2.064 ns)
 
  <State 5>: 3.349ns

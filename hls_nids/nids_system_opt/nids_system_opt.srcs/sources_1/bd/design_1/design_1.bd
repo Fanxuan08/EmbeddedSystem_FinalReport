@@ -1,7 +1,7 @@
 {
   "design": {
     "design_info": {
-      "boundary_crc": "0xCC6CFA53F622E079",
+      "boundary_crc": "0xCC6CFA53B4580162",
       "device": "xc7z020clg400-1",
       "gen_directory": "../../../../nids_system_opt.gen/sources_1/bd/design_1",
       "name": "design_1",
@@ -34,7 +34,7 @@
         }
       },
       "axis_dwidth_converter_0": "",
-      "axis_subset_converter_0": ""
+      "axis_tlast_gen_0": ""
     },
     "interface_ports": {
       "DDR": {
@@ -1949,7 +1949,7 @@
             "value": "0"
           },
           "c_sg_length_width": {
-            "value": "26"
+            "value": "23"
           }
         },
         "interface_ports": {
@@ -1989,7 +1989,7 @@
       },
       "myproject_0": {
         "vlnv": "xilinx.com:hls:myproject:1.0",
-        "ip_revision": "2114911167",
+        "ip_revision": "0",
         "xci_name": "design_1_myproject_0_0",
         "xci_path": "ip\\design_1_myproject_0_0\\design_1_myproject_0_0.xci",
         "inst_hier_path": "myproject_0"
@@ -2737,27 +2737,181 @@
           }
         }
       },
-      "axis_subset_converter_0": {
-        "vlnv": "xilinx.com:ip:axis_subset_converter:1.1",
-        "ip_revision": "29",
-        "xci_name": "design_1_axis_subset_converter_0_0",
-        "xci_path": "ip\\design_1_axis_subset_converter_0_0\\design_1_axis_subset_converter_0_0.xci",
-        "inst_hier_path": "axis_subset_converter_0",
-        "parameters": {
-          "M_HAS_TLAST": {
-            "value": "1"
+      "axis_tlast_gen_0": {
+        "vlnv": "xilinx.com:module_ref:axis_tlast_gen:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_1_axis_tlast_gen_0_0",
+        "xci_path": "ip\\design_1_axis_tlast_gen_0_0\\design_1_axis_tlast_gen_0_0.xci",
+        "inst_hier_path": "axis_tlast_gen_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "axis_tlast_gen",
+          "boundary_crc": "0x0"
+        },
+        "interface_ports": {
+          "m_axis": {
+            "mode": "Master",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "4",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_processing_system7_0_0_FCLK_CLK0",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "m_axis_tdata",
+                "direction": "O",
+                "left": "31",
+                "right": "0"
+              },
+              "TLAST": {
+                "physical_name": "m_axis_tlast",
+                "direction": "O"
+              },
+              "TVALID": {
+                "physical_name": "m_axis_tvalid",
+                "direction": "O"
+              },
+              "TREADY": {
+                "physical_name": "m_axis_tready",
+                "direction": "I"
+              }
+            }
           },
-          "M_TDATA_NUM_BYTES": {
-            "value": "4"
+          "s_axis": {
+            "mode": "Slave",
+            "vlnv_bus_definition": "xilinx.com:interface:axis:1.0",
+            "vlnv": "xilinx.com:interface:axis_rtl:1.0",
+            "parameters": {
+              "TDATA_NUM_BYTES": {
+                "value": "2",
+                "value_src": "constant"
+              },
+              "TDEST_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TID_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "TUSER_WIDTH": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TREADY": {
+                "value": "1",
+                "value_src": "constant"
+              },
+              "HAS_TSTRB": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TKEEP": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "HAS_TLAST": {
+                "value": "0",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_processing_system7_0_0_FCLK_CLK0",
+                "value_src": "default_prop"
+              }
+            },
+            "port_maps": {
+              "TDATA": {
+                "physical_name": "s_axis_tdata",
+                "direction": "I",
+                "left": "15",
+                "right": "0"
+              },
+              "TVALID": {
+                "physical_name": "s_axis_tvalid",
+                "direction": "I"
+              },
+              "TREADY": {
+                "physical_name": "s_axis_tready",
+                "direction": "O"
+              }
+            }
+          }
+        },
+        "ports": {
+          "aclk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_BUSIF": {
+                "value": "m_axis:s_axis",
+                "value_src": "constant"
+              },
+              "ASSOCIATED_RESET": {
+                "value": "aresetn",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "100000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_1_processing_system7_0_0_FCLK_CLK0",
+                "value_src": "default_prop"
+              }
+            }
           },
-          "S_TDATA_NUM_BYTES": {
-            "value": "2"
-          },
-          "TDATA_REMAP": {
-            "value": "16'b0,tdata[15:0]"
-          },
-          "TLAST_REMAP": {
-            "value": "1'b1"
+          "aresetn": {
+            "type": "rst",
+            "direction": "I",
+            "parameters": {
+              "POLARITY": {
+                "value": "ACTIVE_LOW",
+                "value_src": "constant"
+              }
+            }
           }
         }
       }
@@ -2793,16 +2947,16 @@
           "myproject_0/input_1"
         ]
       },
-      "axis_subset_converter_0_M_AXIS": {
+      "axis_tlast_gen_0_m_axis": {
         "interface_ports": [
-          "axis_subset_converter_0/M_AXIS",
-          "axi_dma_0/S_AXIS_S2MM"
+          "axi_dma_0/S_AXIS_S2MM",
+          "axis_tlast_gen_0/m_axis"
         ]
       },
       "myproject_0_layer7_out": {
         "interface_ports": [
           "myproject_0/layer7_out",
-          "axis_subset_converter_0/S_AXIS"
+          "axis_tlast_gen_0/s_axis"
         ]
       },
       "processing_system7_0_DDR": {
@@ -2848,7 +3002,7 @@
           "axi_mem_intercon/ACLK",
           "axi_mem_intercon/S01_ACLK",
           "axis_dwidth_converter_0/aclk",
-          "axis_subset_converter_0/aclk",
+          "axis_tlast_gen_0/aclk",
           "myproject_0/ap_clk"
         ]
       },
@@ -2870,7 +3024,7 @@
           "axi_mem_intercon/ARESETN",
           "axi_mem_intercon/S01_ARESETN",
           "axis_dwidth_converter_0/aresetn",
-          "axis_subset_converter_0/aresetn",
+          "axis_tlast_gen_0/aresetn",
           "myproject_0/ap_rst_n"
         ]
       },

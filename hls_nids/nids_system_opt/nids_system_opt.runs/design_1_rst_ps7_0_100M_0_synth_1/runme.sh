@@ -25,7 +25,7 @@ else
 fi
 export LD_LIBRARY_PATH
 
-HD_PWD='C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system/nids_system.runs/design_1_rst_ps7_0_100M_0_synth_1'
+HD_PWD='C:/Users/User/Downloads/EmbeddedSystem_FinalReport/hls_nids/nids_system_opt/nids_system_opt.runs/design_1_rst_ps7_0_100M_0_synth_1'
 cd "$HD_PWD"
 
 HD_LOG=runme.log

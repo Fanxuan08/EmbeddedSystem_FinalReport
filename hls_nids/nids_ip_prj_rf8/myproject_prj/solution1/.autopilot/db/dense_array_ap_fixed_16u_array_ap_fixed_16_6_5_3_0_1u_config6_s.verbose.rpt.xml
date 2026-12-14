@@ -1,0 +1,268 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s'" level="0">
+<item name = "Date">Mon Dec 14 19:06:08 2026
+</item>
+<item name = "Version">2023.2 (Build 4023990 on Oct 11 2023)</item>
+<item name = "Project">myproject_prj</item>
+<item name = "Solution">solution1 (Vivado IP Flow Target)</item>
+<item name = "Product family">zynq</item>
+<item name = "Target device">xc7z020-clg400-1</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">5.00 ns, 3.903 ns, 0.62 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">13, 14, 65.000 ns, 70.000 ns, 8, 8, loop rewind stp(delay=0 clock cycles(s))</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- ReuseLoop">13, 13, 7, 1, 1, 8, yes</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Utilization Estimates" level="0">
+<item name = "Summary"><table name="" hasTotal="1">
+<keys size="6">Name, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="DSP">-, -, -, -, -</column>
+<column name="Expression">-, -, 0, 68, -</column>
+<column name="FIFO">-, -, -, -, -</column>
+<column name="Instance">-, 2, 134, 88, -</column>
+<column name="Memory">0, -, 24, 3, -</column>
+<column name="Multiplexer">-, -, -, 560, -</column>
+<column name="Register">-, -, 973, 32, -</column>
+<specialColumn name="Available">280, 220, 106400, 53200, 0</specialColumn>
+<specialColumn name="Utilization (%)">0, ~0, 1, 1, 0</specialColumn>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="1">
+<keys size="7">Instance, Module, BRAM_18K, DSP, FF, LUT, URAM</keys>
+<column name="mul_16s_12s_26_2_1_U152">mul_16s_12s_26_2_1, 0, 1, 67, 2, 0</column>
+<column name="mul_16s_12s_26_2_1_U153">mul_16s_12s_26_2_1, 0, 1, 67, 2, 0</column>
+<column name="sparsemux_17_3_16_1_1_U150">sparsemux_17_3_16_1_1, 0, 0, 0, 42, 0</column>
+<column name="sparsemux_17_3_16_1_1_U151">sparsemux_17_3_16_1_1, 0, 0, 0, 42, 0</column>
+</table>
+</item>
+<item name = "DSP"><table name="" hasTotal="0">
+<keys size="3">Instance, Module, Expression</keys>
+</table>
+</item>
+<item name = "Memory"><table name="" hasTotal="1">
+<keys size="10">Memory, Module, BRAM_18K, FF, LUT, URAM, Words, Bits, Banks, W*Bits*Banks</keys>
+<column name="w6_U">dense_array_ap_fixed_16u_array_ap_fixed_16_6_5_3_0_1u_config6_s_w6_ROM_AUTO_1R, 0, 24, 3, 0, 16, 12, 1, 192</column>
+</table>
+</item>
+<item name = "FIFO"><table name="" hasTotal="1">
+<keys size="8">Name, BRAM_18K, FF, LUT, URAM, Depth, Bits, Size:D*B</keys>
+</table>
+</item>
+<item name = "Expression"><table name="" hasTotal="1">
+<keys size="7">Variable Name, Operation, DSP, FF, LUT, Bitwidth P0, Bitwidth P1</keys>
+<column name="add_ln53_fu_937_p2">+, 0, 0, 16, 16, 16</column>
+<column name="in_index_fu_629_p2">+, 0, 0, 11, 3, 1</column>
+<column name="res_pack_fu_941_p2">+, 0, 0, 16, 16, 16</column>
+<column name="ap_block_state3_pp0_stage0_iter1">and, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state8_pp0_stage0_iter6">and, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_110">and, 0, 0, 2, 1, 1</column>
+<column name="ap_condition_293">and, 0, 0, 2, 1, 1</column>
+<column name="icmp_ln42_fu_635_p2">icmp, 0, 0, 11, 3, 2</column>
+<column name="ap_block_pp0_stage0_01001">or, 0, 0, 2, 1, 1</column>
+<column name="ap_block_state1">or, 0, 0, 2, 1, 1</column>
+<column name="ap_enable_pp0">xor, 0, 0, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Multiplexer"><table name="" hasTotal="1">
+<keys size="5">Name, LUT, Input Size, Bits, Total Bits</keys>
+<column name="ap_NS_fsm">14, 3, 1, 3</column>
+<column name="ap_done">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter1">9, 2, 1, 2</column>
+<column name="ap_enable_reg_pp0_iter6">9, 2, 1, 2</column>
+<column name="ap_phi_mux_conv_i2_i_i_i_i_12710_phi_fu_619_p6">14, 3, 16, 48</column>
+<column name="ap_phi_mux_data_pack_64_phi_phi_fu_595_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_65_phi_phi_fu_583_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_66_phi_phi_fu_571_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_67_phi_phi_fu_559_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_68_phi_phi_fu_547_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_69_phi_phi_fu_535_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_70_phi_phi_fu_523_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_71_phi_phi_fu_511_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_72_phi_phi_fu_499_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_73_phi_phi_fu_487_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_74_phi_phi_fu_475_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_75_phi_phi_fu_463_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_76_phi_phi_fu_451_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_77_phi_phi_fu_439_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_data_pack_78_phi_phi_fu_427_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_do_init_phi_fu_172_p6">14, 3, 1, 3</column>
+<column name="ap_phi_mux_p_phi_phi_fu_607_p4">9, 2, 16, 32</column>
+<column name="ap_phi_mux_phi_ln45_phi_fu_188_p6">14, 3, 3, 9</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_64_phi_reg_591">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_65_phi_reg_579">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_66_phi_reg_567">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_67_phi_reg_555">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_68_phi_reg_543">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_69_phi_reg_531">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_70_phi_reg_519">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_71_phi_reg_507">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_72_phi_reg_495">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_73_phi_reg_483">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_74_phi_reg_471">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_75_phi_reg_459">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_76_phi_reg_447">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_77_phi_reg_435">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_78_phi_reg_423">9, 2, 16, 32</column>
+<column name="ap_phi_reg_pp0_iter2_p_phi_reg_603">9, 2, 16, 32</column>
+<column name="conv_i2_i_i_i_i_12710_reg_615">9, 2, 16, 32</column>
+<column name="data_pack_64_phi_reg_591">9, 2, 16, 32</column>
+<column name="data_pack_65_phi_reg_579">9, 2, 16, 32</column>
+<column name="data_pack_66_phi_reg_567">9, 2, 16, 32</column>
+<column name="data_pack_67_phi_reg_555">9, 2, 16, 32</column>
+<column name="data_pack_68_phi_reg_543">9, 2, 16, 32</column>
+<column name="data_pack_69_phi_reg_531">9, 2, 16, 32</column>
+<column name="data_pack_70_phi_reg_519">9, 2, 16, 32</column>
+<column name="data_pack_71_phi_reg_507">9, 2, 16, 32</column>
+<column name="data_pack_72_phi_reg_495">9, 2, 16, 32</column>
+<column name="data_pack_73_phi_reg_483">9, 2, 16, 32</column>
+<column name="data_pack_74_phi_reg_471">9, 2, 16, 32</column>
+<column name="data_pack_75_phi_reg_459">9, 2, 16, 32</column>
+<column name="data_pack_76_phi_reg_447">9, 2, 16, 32</column>
+<column name="data_pack_77_phi_reg_435">9, 2, 16, 32</column>
+<column name="data_pack_78_phi_reg_423">9, 2, 16, 32</column>
+<column name="layer5_out_blk_n">9, 2, 1, 2</column>
+<column name="layer6_out_blk_n">9, 2, 1, 2</column>
+<column name="p_phi_reg_603">9, 2, 16, 32</column>
+<column name="phi_ln45_reg_184">9, 2, 3, 6</column>
+<column name="real_start">9, 2, 1, 2</column>
+</table>
+</item>
+<item name = "Register"><table name="" hasTotal="1">
+<keys size="5">Name, FF, LUT, Bits, Const Bits</keys>
+<column name="a_4_reg_1058">16, 0, 16, 0</column>
+<column name="a_reg_1048">16, 0, 16, 0</column>
+<column name="ap_CS_fsm">2, 0, 2, 0</column>
+<column name="ap_done_reg">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter1">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter2">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter3">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter4">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter5">1, 0, 1, 0</column>
+<column name="ap_enable_reg_pp0_iter6">1, 0, 1, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_64_phi_reg_591">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_65_phi_reg_579">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_66_phi_reg_567">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_67_phi_reg_555">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_68_phi_reg_543">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_69_phi_reg_531">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_70_phi_reg_519">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_71_phi_reg_507">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_72_phi_reg_495">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_73_phi_reg_483">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_74_phi_reg_471">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_75_phi_reg_459">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_76_phi_reg_447">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_77_phi_reg_435">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_data_pack_78_phi_reg_423">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter1_p_phi_reg_603">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_64_phi_reg_591">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_65_phi_reg_579">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_66_phi_reg_567">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_67_phi_reg_555">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_68_phi_reg_543">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_69_phi_reg_531">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_70_phi_reg_519">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_71_phi_reg_507">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_72_phi_reg_495">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_73_phi_reg_483">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_74_phi_reg_471">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_75_phi_reg_459">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_76_phi_reg_447">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_77_phi_reg_435">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_data_pack_78_phi_reg_423">16, 0, 16, 0</column>
+<column name="ap_phi_reg_pp0_iter2_p_phi_reg_603">16, 0, 16, 0</column>
+<column name="conv_i2_i_i_i_i_12710_reg_615">16, 0, 16, 0</column>
+<column name="data_pack_64_phi_reg_591">16, 0, 16, 0</column>
+<column name="data_pack_65_phi_reg_579">16, 0, 16, 0</column>
+<column name="data_pack_66_phi_reg_567">16, 0, 16, 0</column>
+<column name="data_pack_67_phi_reg_555">16, 0, 16, 0</column>
+<column name="data_pack_68_phi_reg_543">16, 0, 16, 0</column>
+<column name="data_pack_69_phi_reg_531">16, 0, 16, 0</column>
+<column name="data_pack_70_phi_reg_519">16, 0, 16, 0</column>
+<column name="data_pack_71_phi_reg_507">16, 0, 16, 0</column>
+<column name="data_pack_72_phi_reg_495">16, 0, 16, 0</column>
+<column name="data_pack_73_phi_reg_483">16, 0, 16, 0</column>
+<column name="data_pack_74_phi_reg_471">16, 0, 16, 0</column>
+<column name="data_pack_75_phi_reg_459">16, 0, 16, 0</column>
+<column name="data_pack_76_phi_reg_447">16, 0, 16, 0</column>
+<column name="data_pack_77_phi_reg_435">16, 0, 16, 0</column>
+<column name="data_pack_78_phi_reg_423">16, 0, 16, 0</column>
+<column name="do_init_reg_168">1, 0, 1, 0</column>
+<column name="icmp_ln42_reg_954">1, 0, 1, 0</column>
+<column name="in_index_reg_949">3, 0, 3, 0</column>
+<column name="p_phi_reg_603">16, 0, 16, 0</column>
+<column name="phi_ln45_reg_184">3, 0, 3, 0</column>
+<column name="phi_ln45_reg_184_pp0_iter1_reg">3, 0, 3, 0</column>
+<column name="res_pack_reg_1098">16, 0, 16, 0</column>
+<column name="start_once_reg">1, 0, 1, 0</column>
+<column name="trunc_ln3_reg_1088">16, 0, 16, 0</column>
+<column name="trunc_ln53_s_reg_1093">16, 0, 16, 0</column>
+<column name="w_64_reg_1063">12, 0, 12, 0</column>
+<column name="w_reg_1053">12, 0, 12, 0</column>
+<column name="icmp_ln42_reg_954">64, 32, 1, 0</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+
+<section name = "Interface" level="0">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="6">RTL Ports, Dir, Bits, Protocol, Source Object, C Type</keys>
+<column name="ap_clk">in, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="ap_rst">in, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="ap_start">in, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="start_full_n">in, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="ap_done">out, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="ap_continue">in, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="ap_idle">out, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="ap_ready">out, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="start_out">out, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="start_write">out, 1, ap_ctrl_hs, dense&lt;array&lt;ap_fixed,16u&gt;,array&lt;ap_fixed&lt;16,6,5,3,0&gt;,1u&gt;,config6&gt;, return value</column>
+<column name="layer5_out_dout">in, 256, ap_fifo, layer5_out, pointer</column>
+<column name="layer5_out_num_data_valid">in, 2, ap_fifo, layer5_out, pointer</column>
+<column name="layer5_out_fifo_cap">in, 2, ap_fifo, layer5_out, pointer</column>
+<column name="layer5_out_empty_n">in, 1, ap_fifo, layer5_out, pointer</column>
+<column name="layer5_out_read">out, 1, ap_fifo, layer5_out, pointer</column>
+<column name="layer6_out_din">out, 16, ap_fifo, layer6_out, pointer</column>
+<column name="layer6_out_num_data_valid">in, 2, ap_fifo, layer6_out, pointer</column>
+<column name="layer6_out_fifo_cap">in, 2, ap_fifo, layer6_out, pointer</column>
+<column name="layer6_out_full_n">in, 1, ap_fifo, layer6_out, pointer</column>
+<column name="layer6_out_write">out, 1, ap_fifo, layer6_out, pointer</column>
+</table>
+</item>
+</section>
+</profile>
