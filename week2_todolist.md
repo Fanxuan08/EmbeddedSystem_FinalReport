@@ -64,15 +64,15 @@
 | :--- | :---: | :---: | :---: |
 | **Accuracy** | `0.9758` | `0.9757` | **`0.9740`** |
 | **Macro F1** | `0.5390` | `0.5318` | **`0.5616`** *(Class 0: `0.1364` / Class 1: `0.9868`)* |
-| **Single-flow 延遲 (µs)** | `327.72` | – | **`2890.30`** *(min `2833.21` / max `3888.79`, n=1000)* |
-| **Batch 平均延遲 (µs/筆)** | – | – | **`597.567`** *(總計 `11951.35 ms` / 20,000 筆)* |
+| **Single-flow 延遲 (µs)** | `327.72` | – | **`2908.13`** *(min `2796.13` / max `5085.81`, n=1000)* |
+| **Batch 平均延遲 (µs/筆)** | – | – | **`593.767`** *(總計 `11875.34 ms` / 20,000 筆)* |
 | **Speedup (Single / Batch)** | `1.00x` | – | **`0.11x`** / **`0.55x`** |
 | **HW/SW 一致率** | – | – | **`99.55%`** *(僅 `90 / 20,000` 筆因定點數邊界捨入不同)* |
 
 ### 本週延遲瓶頸分析與 Week 3 最佳化方向
 - **目前 Speedup 未超越 A9 的主因並非 FPGA 運算慢，而是軟體端 DMA 呼叫開銷：**
   1. 由於目前 `Subset Converter` 設定為**每輸出 1 筆就拉高 `TLAST = 1`**，導致 Python 端即使在 Batch 模式下也必須對 20,000 筆資料**逐筆呼叫 `recvchannel.transfer()` 與 `wait()`**（每次 PYNQ Python DMA API 呼叫約耗時 `~550–600 µs`）。
-  2. Single-flow 模式因管線深度為 3，每測 1 筆需連帶沖洗 3 筆零向量並做 4 次接收握手（`4 × ~700 µs ≈ 2890 µs`）。
+  2. Single-flow 模式因管線深度為 3，每測 1 筆需連帶沖洗 3 筆零向量並做 4 次接收握手（`4 × ~727 µs ≈ 2908 µs`）。
 - **Week 3 加速優化規劃：**
   - 將 `TLAST` 改由硬體計數器（或 HLS 內建封包長度控制）於 **整個 Batch 結束時才拉高一次**，讓 `S2MM` 單次 DMA 傳輸直接收滿 `chunk`（例如 256 或 1024 筆），即可消除絕大部分 Python DMA 呼叫開銷，大幅拉升實測吞吐量與 Speedup。
   - 視需求於 HLS 調整 `ReuseFactor`（降低運算延遲）並搭配組員優化 Class 0 分類閾值，同步提升加速倍率與 Macro F1。
@@ -95,5 +95,8 @@
         <img width="870" src="https://github.com/user-attachments/assets/761c25d3-86b7-470a-abc0-c7c64e3f44d5" alt="Vivado Implementation 詳細報告" />
       </p>
 
-- [x] **PYNQ-Z2 板端執行終端機結果**（已跑通 20,000 筆端對端測試，確認 HW/SW 一致率 `99.55%`、Macro F1 `0.5616`，*記得補存終端機截圖放進報告*）
+- [x] **PYNQ-Z2 板端執行終端機結果**（已跑通 20,000 筆端對端測試，確認 HW/SW 一致率 `99.55%`、Macro F1 `0.5616`）
+     <p align="center">
+      <img width="1041" height="841" alt="螢幕擷取畫面 2026-12-14 161938" src="https://github.com/user-attachments/assets/9264c359-502d-4d39-ad00-6a28ea0dfc36" />
+     </p>
 - [x] **GitHub 程式碼更新**（同步 `convert_new_model.py`、更新後的 `nids_driver.py`、`hw_overlay/nids_mlp.{bit,hwh}` 與本份 `todolist.md`）
